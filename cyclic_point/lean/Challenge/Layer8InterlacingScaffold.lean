@@ -1,0 +1,16 @@
+/- SPDX-License-Identifier: Apache-2.0 -/
+import CyclicPoint.Layer8.Defs
+noncomputable section
+open scoped BigOperators Matrix
+open CyclicPoint.Layer3 PG.LinearAlgebra
+namespace CyclicPoint.Layer8
+variable {N r m : ℕ}
+theorem compression_interlacing (H : Matrix (Fin N) (Fin N) ℂ) (hH : H.IsHermitian)
+    (Q : Matrix (Fin N) (Fin r) ℂ) (hQ : Qᴴ * Q = 1) (hK : (Qᴴ * H * Q).IsHermitian)
+    (j : ℕ) (hj : j < r) : topEig hK j ≤ topEig hH j := by sorry
+theorem interlacing_equality (H : Matrix (Fin N) (Fin N) ℂ) (hH : H.IsHermitian)
+    (Q : Matrix (Fin N) (Fin r) ℂ) (hQ : Qᴴ * Q = 1) (hK : (Qᴴ * H * Q).IsHermitian)
+    (hm : m ≤ r) (heq : ∀ j, j < m → topEig hK j = topEig hH j) :
+    ∃ Ψ : Matrix (Fin r) (Fin m) ℂ, Ψᴴ * Ψ = 1 ∧
+      H * (Q * Ψ) = (Q * Ψ) * Matrix.diagonal (fun j : Fin m => (topEig hH j.val : ℂ)) := by sorry
+end CyclicPoint.Layer8

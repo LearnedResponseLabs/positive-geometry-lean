@@ -1,0 +1,1531 @@
+{
+  "version": "0.2.0",
+  "source_commit": "17796556ac86d22acc3ec42e7afd2610d0b14e8e",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "a0897d3e5f00a7e5393d7e44d01b488c6f633003db193314968f328a5deb4405",
+      "bytes": 10019
+    },
+    {
+      "path": "RIGHTS.md",
+      "sha256": "446ac878ef0caeaf01f50a9d71ef9eaef684fd01f838c622a807cded8fd795cb",
+      "bytes": 523
+    },
+    {
+      "path": "checks/README.md",
+      "sha256": "e5c9222e1aaddbfa26a6dc2847e7689521e01cbf390378ba75ed7750c0620c37",
+      "bytes": 2195
+    },
+    {
+      "path": "checks/check.py",
+      "sha256": "165d9a5aa3464eca1356a0fa33cee8f2c3f7c236e06da140053190e016b85eb2",
+      "bytes": 11536
+    },
+    {
+      "path": "checks/inventory.json",
+      "sha256": "3078bae8f0f4b42284017e3e807873a65e152bbbef3ff50f5b419ea90dd3f012",
+      "bytes": 11664
+    },
+    {
+      "path": "checks/result_mapping.json",
+      "sha256": "8556211c3d23e5cfcc698ca30e7a7c4872dc690484accfeb6a76f705cd3d9b6a",
+      "bytes": 28003
+    },
+    {
+      "path": "lean/Challenge/AllRankHeadlineScaffold.lean",
+      "sha256": "3c6cdf22bb0db0ff0253356dd845c06eb4816e0a72d5089abb1ffead8321d2fa",
+      "bytes": 767
+    },
+    {
+      "path": "lean/Challenge/AllRankOddScaffold.lean",
+      "sha256": "def9ed56b94c10f90c5845a49e8d78493fdb08ab7642652f449e35f5cd9827a9",
+      "bytes": 755
+    },
+    {
+      "path": "lean/Challenge/AllRankOptionalScaffold.lean",
+      "sha256": "369804c67e352fb60bb011a5dd1495b4683ebab345c5f90650dd12d182002136",
+      "bytes": 1160
+    },
+    {
+      "path": "lean/Challenge/AllRankScaffold.lean",
+      "sha256": "5044fe91758b173f2bb33405a6f0251636f049ee56f027e8945632005466d4e7",
+      "bytes": 2524
+    },
+    {
+      "path": "lean/Challenge/AllRankSpectralScaffold.lean",
+      "sha256": "3d9b9935d33a24c37e8d2f785023bdfb8804505995b33004e594da9e2d75bc31",
+      "bytes": 868
+    },
+    {
+      "path": "lean/Challenge/AllRankValueScaffold.lean",
+      "sha256": "9127d7ea397c2457fac7d2947bb52939c3ba611af637ec8dcbeca4facc148de5",
+      "bytes": 1429
+    },
+    {
+      "path": "lean/Challenge/CyclicPointAllRank.lean",
+      "sha256": "5044fe91758b173f2bb33405a6f0251636f049ee56f027e8945632005466d4e7",
+      "bytes": 2524
+    },
+    {
+      "path": "lean/Challenge/CyclicPointAllRankHeadline.lean",
+      "sha256": "3c6cdf22bb0db0ff0253356dd845c06eb4816e0a72d5089abb1ffead8321d2fa",
+      "bytes": 767
+    },
+    {
+      "path": "lean/Challenge/CyclicPointAllRankOdd.lean",
+      "sha256": "def9ed56b94c10f90c5845a49e8d78493fdb08ab7642652f449e35f5cd9827a9",
+      "bytes": 755
+    },
+    {
+      "path": "lean/Challenge/CyclicPointAllRankOptional.lean",
+      "sha256": "369804c67e352fb60bb011a5dd1495b4683ebab345c5f90650dd12d182002136",
+      "bytes": 1160
+    },
+    {
+      "path": "lean/Challenge/CyclicPointAllRankSpectral.lean",
+      "sha256": "3d9b9935d33a24c37e8d2f785023bdfb8804505995b33004e594da9e2d75bc31",
+      "bytes": 868
+    },
+    {
+      "path": "lean/Challenge/CyclicPointAllRankValue.lean",
+      "sha256": "9127d7ea397c2457fac7d2947bb52939c3ba611af637ec8dcbeca4facc148de5",
+      "bytes": 1429
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer0.lean",
+      "sha256": "d5693c6ad3b8c5e39399c51e8dd17000b6cf8030c9cddb7b5a2506022cd55eaf",
+      "bytes": 4257
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer1.lean",
+      "sha256": "278fb9cfb24aba2af41e2bc58010bdd96f17b0c43fe0279d606d7dd93e99919b",
+      "bytes": 3535
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer2.lean",
+      "sha256": "7367b160d3d4ee8df1bf1dfa9ca18d2652e14facb6e2696f4cb435ea50a3e154",
+      "bytes": 2514
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer2Applications.lean",
+      "sha256": "e917f110de7859bc30a7b1c4492f86f206f6ee73e220a91d44f7da4abefc2750",
+      "bytes": 1342
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer3.lean",
+      "sha256": "d9e076a9758686a60dce9aac2ee6705c4c1eb775574a4d42547999fd495da803",
+      "bytes": 1353
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer3Algebra.lean",
+      "sha256": "c8c8bd294ac798ca1ac7fe517ed848de498ecd558478d49929e4388761a2da44",
+      "bytes": 2000
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer3Compound.lean",
+      "sha256": "5d399674149ada27c50652a8f5f67541329bf77252144f5cd8f7933b5ab54d14",
+      "bytes": 819
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer3Conditional.lean",
+      "sha256": "c94d664923632dd7edea63af15a211faf81a455dc8eac8b456f1b5060133de08",
+      "bytes": 1187
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer3Kernel.lean",
+      "sha256": "78b0d552d07509c42d449ae2f41c6c43937fe91b94adacf35a0578c8cffae4f7",
+      "bytes": 781
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer3bBridge.lean",
+      "sha256": "fc36609afd96360d7bea4c6866c3417c426fd23e29e5c22d50be591a438e6ab9",
+      "bytes": 1599
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer3bRankOne.lean",
+      "sha256": "ea6590511f13db49a99eeff336c44b7d3f43035cff7fa56eabfb5be38bf0115a",
+      "bytes": 586
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer3bSpectral.lean",
+      "sha256": "7c62bb59d2db485035eff32ba5b63b655f2878ede8ca140d69b735ed3a2d156a",
+      "bytes": 450
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer4.lean",
+      "sha256": "8ff6db47ca7ce1d7fef0d147213168f582d0d227c30f4bebd93afdaf719f4397",
+      "bytes": 2025
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer5.lean",
+      "sha256": "a8eb0695c9534964f03b09130a71e6414c8b05b8c15be5901e802ae70136a8a1",
+      "bytes": 170
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer5Assembly.lean",
+      "sha256": "c306a92157f9db22b04a2fb8338e4558de7187343956a269052868757ba40217",
+      "bytes": 3342
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer5Support.lean",
+      "sha256": "a79f2aa9c555dda3634fa6597f417a240c7789ac368af740f4fbbeb4c912e908",
+      "bytes": 1827
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer5Weighted.lean",
+      "sha256": "9e32250db75e10a6fa9cb1d1ce2b68321737b3a0e78b30060c9993b2dad88705",
+      "bytes": 1794
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer6.lean",
+      "sha256": "1be0d6851ab43f08da7704ed8ad7b9ce1376412766874ea300069a5e4ed15486",
+      "bytes": 3266
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer6Flagship.lean",
+      "sha256": "915582867d612b52eb2bc2a237ca04eb9468435a118d5f4cc1649167e84a8ce7",
+      "bytes": 1002
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer6Headline.lean",
+      "sha256": "912f635785bef8dd80e08990b37ee5e73602a041890d0dbcb17de04334048b47",
+      "bytes": 501
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer6Spectrum.lean",
+      "sha256": "234c8e158b8ab503648f061d41b30035ee63a116d1101ff0e1d2c2c4e83b311e",
+      "bytes": 1329
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer6Values.lean",
+      "sha256": "2e7bd14f39627f9bdf6f3dd7b39cc1fd73042fac72794f595f78543ba2b79d3b",
+      "bytes": 995
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer6Witness.lean",
+      "sha256": "b4cc2544f994dde9dbf7dd4e0529ada669bd77cb061fca79dad67de7357af373",
+      "bytes": 597
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer7.lean",
+      "sha256": "37c45f321055e285949d1950c4b7c4840a1bde1aae0780864a1cd6d31ec98619",
+      "bytes": 3064
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer7Algebra.lean",
+      "sha256": "b82cf925263bdbc6a02e3c7390c6787bfbb6834a21031296b1beb8dafa8fab19",
+      "bytes": 1284
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer7Headline.lean",
+      "sha256": "44c5d71d3206e6dd1c0bcaf4d117e1a448dd6c47a3a3f3801e90ae4357939635",
+      "bytes": 637
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer7Optional.lean",
+      "sha256": "b4eeeb13c87b75f070a719b894c72a84ad30ccad7a809112f79d6a0717717b9d",
+      "bytes": 886
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer7Roots.lean",
+      "sha256": "aacdc14d1627b5d6dc99e3b6fbc30a3d4ee2b87c64836ece928cbd79de1ed3b9",
+      "bytes": 892
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer7Value.lean",
+      "sha256": "50330f8f986fb07d9fc27f784d6eb3fa65ead2289a8b2b6f6f2e75628b2eca5f",
+      "bytes": 1364
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8.lean",
+      "sha256": "1ccf0e99b202a709b17c870caea7246bd6376c63e52b524d37961c49b9882a25",
+      "bytes": 2003
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8Headline.lean",
+      "sha256": "b612f77ec656c397c71f48108bea631c3ab02c9e7bdfe2371b8080273119bf80",
+      "bytes": 1071
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8Interlacing.lean",
+      "sha256": "4e68b1edda70da4709ba939a99d4717503e4949eee216d90dc4e7bf7a8fc145b",
+      "bytes": 898
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8Normal.lean",
+      "sha256": "71af07ee250edef26e9552a0fe2d84e884a91a87358853c049c63df2be7b3990",
+      "bytes": 380
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8Wirtinger.lean",
+      "sha256": "4efcfa856d766146dcdf27ac87aa6759bac540ddb7e40ba64f959c1f1737ed84",
+      "bytes": 1211
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8b.lean",
+      "sha256": "8c6932dcc2f9b93039a4eda9ce3d86b3e77890fecc7ac62c222d7004d17bd7d9",
+      "bytes": 5125
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8bHeadline.lean",
+      "sha256": "cb9ce43e8bfd3927b9e21b08b27053fd7f5deb757ca7546f6445033be5fe9b81",
+      "bytes": 1821
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8bReduction.lean",
+      "sha256": "62e413553809c85f23df8b17c5996a023eab01f85c695bb858f2c63bb4696701",
+      "bytes": 1015
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8bRestriction.lean",
+      "sha256": "2bdfd4dc51829bc1d139a8cd8cc0428dcc74a61098cf3250efd05624da4f05a9",
+      "bytes": 1299
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8bValues.lean",
+      "sha256": "9c9fd6c1d8bd01819df4748085229b66dc00a109c581173b9a515ce093afef16",
+      "bytes": 1265
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer8bWedge.lean",
+      "sha256": "43ef5d28d4e22d09ea4c382cbe70064cc85a651c29aef8760a1c7d97f0d5a616",
+      "bytes": 2338
+    },
+    {
+      "path": "lean/Challenge/CyclicPointLayer9.lean",
+      "sha256": "43799b48ad0f10230f536060add97bf00b80ce71ed6767fc0068923a2ea9a378",
+      "bytes": 1009
+    },
+    {
+      "path": "lean/Challenge/Layer1Scaffold.lean",
+      "sha256": "278fb9cfb24aba2af41e2bc58010bdd96f17b0c43fe0279d606d7dd93e99919b",
+      "bytes": 3535
+    },
+    {
+      "path": "lean/Challenge/Layer2ApplicationsScaffold.lean",
+      "sha256": "e917f110de7859bc30a7b1c4492f86f206f6ee73e220a91d44f7da4abefc2750",
+      "bytes": 1342
+    },
+    {
+      "path": "lean/Challenge/Layer2Scaffold.lean",
+      "sha256": "7367b160d3d4ee8df1bf1dfa9ca18d2652e14facb6e2696f4cb435ea50a3e154",
+      "bytes": 2514
+    },
+    {
+      "path": "lean/Challenge/Layer3AlgebraScaffold.lean",
+      "sha256": "c8c8bd294ac798ca1ac7fe517ed848de498ecd558478d49929e4388761a2da44",
+      "bytes": 2000
+    },
+    {
+      "path": "lean/Challenge/Layer3CompoundScaffold.lean",
+      "sha256": "5d399674149ada27c50652a8f5f67541329bf77252144f5cd8f7933b5ab54d14",
+      "bytes": 819
+    },
+    {
+      "path": "lean/Challenge/Layer3ConditionalScaffold.lean",
+      "sha256": "c94d664923632dd7edea63af15a211faf81a455dc8eac8b456f1b5060133de08",
+      "bytes": 1187
+    },
+    {
+      "path": "lean/Challenge/Layer3KernelScaffold.lean",
+      "sha256": "78b0d552d07509c42d449ae2f41c6c43937fe91b94adacf35a0578c8cffae4f7",
+      "bytes": 781
+    },
+    {
+      "path": "lean/Challenge/Layer3Scaffold.lean",
+      "sha256": "d9e076a9758686a60dce9aac2ee6705c4c1eb775574a4d42547999fd495da803",
+      "bytes": 1353
+    },
+    {
+      "path": "lean/Challenge/Layer3bBridgeScaffold.lean",
+      "sha256": "fc36609afd96360d7bea4c6866c3417c426fd23e29e5c22d50be591a438e6ab9",
+      "bytes": 1599
+    },
+    {
+      "path": "lean/Challenge/Layer3bRankOneScaffold.lean",
+      "sha256": "ea6590511f13db49a99eeff336c44b7d3f43035cff7fa56eabfb5be38bf0115a",
+      "bytes": 586
+    },
+    {
+      "path": "lean/Challenge/Layer3bSpectralScaffold.lean",
+      "sha256": "7c62bb59d2db485035eff32ba5b63b655f2878ede8ca140d69b735ed3a2d156a",
+      "bytes": 450
+    },
+    {
+      "path": "lean/Challenge/Layer4Scaffold.lean",
+      "sha256": "8ff6db47ca7ce1d7fef0d147213168f582d0d227c30f4bebd93afdaf719f4397",
+      "bytes": 2025
+    },
+    {
+      "path": "lean/Challenge/Layer5AssemblyScaffold.lean",
+      "sha256": "c306a92157f9db22b04a2fb8338e4558de7187343956a269052868757ba40217",
+      "bytes": 3342
+    },
+    {
+      "path": "lean/Challenge/Layer5Scaffold.lean",
+      "sha256": "443ca39990a3d11b5bf10060961a77909ff79cae533e08852d32cab76814429c",
+      "bytes": 161
+    },
+    {
+      "path": "lean/Challenge/Layer5SupportScaffold.lean",
+      "sha256": "a79f2aa9c555dda3634fa6597f417a240c7789ac368af740f4fbbeb4c912e908",
+      "bytes": 1827
+    },
+    {
+      "path": "lean/Challenge/Layer5WeightedScaffold.lean",
+      "sha256": "9e32250db75e10a6fa9cb1d1ce2b68321737b3a0e78b30060c9993b2dad88705",
+      "bytes": 1794
+    },
+    {
+      "path": "lean/Challenge/Layer6FlagshipScaffold.lean",
+      "sha256": "915582867d612b52eb2bc2a237ca04eb9468435a118d5f4cc1649167e84a8ce7",
+      "bytes": 1002
+    },
+    {
+      "path": "lean/Challenge/Layer6HeadlineScaffold.lean",
+      "sha256": "912f635785bef8dd80e08990b37ee5e73602a041890d0dbcb17de04334048b47",
+      "bytes": 501
+    },
+    {
+      "path": "lean/Challenge/Layer6Scaffold.lean",
+      "sha256": "1be0d6851ab43f08da7704ed8ad7b9ce1376412766874ea300069a5e4ed15486",
+      "bytes": 3266
+    },
+    {
+      "path": "lean/Challenge/Layer6SpectrumScaffold.lean",
+      "sha256": "234c8e158b8ab503648f061d41b30035ee63a116d1101ff0e1d2c2c4e83b311e",
+      "bytes": 1329
+    },
+    {
+      "path": "lean/Challenge/Layer6ValuesScaffold.lean",
+      "sha256": "2e7bd14f39627f9bdf6f3dd7b39cc1fd73042fac72794f595f78543ba2b79d3b",
+      "bytes": 995
+    },
+    {
+      "path": "lean/Challenge/Layer6WitnessScaffold.lean",
+      "sha256": "b4cc2544f994dde9dbf7dd4e0529ada669bd77cb061fca79dad67de7357af373",
+      "bytes": 597
+    },
+    {
+      "path": "lean/Challenge/Layer7AlgebraScaffold.lean",
+      "sha256": "b82cf925263bdbc6a02e3c7390c6787bfbb6834a21031296b1beb8dafa8fab19",
+      "bytes": 1284
+    },
+    {
+      "path": "lean/Challenge/Layer7HeadlineScaffold.lean",
+      "sha256": "44c5d71d3206e6dd1c0bcaf4d117e1a448dd6c47a3a3f3801e90ae4357939635",
+      "bytes": 637
+    },
+    {
+      "path": "lean/Challenge/Layer7OptionalScaffold.lean",
+      "sha256": "b4eeeb13c87b75f070a719b894c72a84ad30ccad7a809112f79d6a0717717b9d",
+      "bytes": 886
+    },
+    {
+      "path": "lean/Challenge/Layer7RootsScaffold.lean",
+      "sha256": "aacdc14d1627b5d6dc99e3b6fbc30a3d4ee2b87c64836ece928cbd79de1ed3b9",
+      "bytes": 892
+    },
+    {
+      "path": "lean/Challenge/Layer7Scaffold.lean",
+      "sha256": "37c45f321055e285949d1950c4b7c4840a1bde1aae0780864a1cd6d31ec98619",
+      "bytes": 3064
+    },
+    {
+      "path": "lean/Challenge/Layer7ValueScaffold.lean",
+      "sha256": "50330f8f986fb07d9fc27f784d6eb3fa65ead2289a8b2b6f6f2e75628b2eca5f",
+      "bytes": 1364
+    },
+    {
+      "path": "lean/Challenge/Layer8HeadlineScaffold.lean",
+      "sha256": "b612f77ec656c397c71f48108bea631c3ab02c9e7bdfe2371b8080273119bf80",
+      "bytes": 1071
+    },
+    {
+      "path": "lean/Challenge/Layer8InterlacingScaffold.lean",
+      "sha256": "4e68b1edda70da4709ba939a99d4717503e4949eee216d90dc4e7bf7a8fc145b",
+      "bytes": 898
+    },
+    {
+      "path": "lean/Challenge/Layer8NormalScaffold.lean",
+      "sha256": "71af07ee250edef26e9552a0fe2d84e884a91a87358853c049c63df2be7b3990",
+      "bytes": 380
+    },
+    {
+      "path": "lean/Challenge/Layer8Scaffold.lean",
+      "sha256": "1ccf0e99b202a709b17c870caea7246bd6376c63e52b524d37961c49b9882a25",
+      "bytes": 2003
+    },
+    {
+      "path": "lean/Challenge/Layer8WirtingerScaffold.lean",
+      "sha256": "4efcfa856d766146dcdf27ac87aa6759bac540ddb7e40ba64f959c1f1737ed84",
+      "bytes": 1211
+    },
+    {
+      "path": "lean/Challenge/Layer8bHeadlineScaffold.lean",
+      "sha256": "cb9ce43e8bfd3927b9e21b08b27053fd7f5deb757ca7546f6445033be5fe9b81",
+      "bytes": 1821
+    },
+    {
+      "path": "lean/Challenge/Layer8bReductionScaffold.lean",
+      "sha256": "62e413553809c85f23df8b17c5996a023eab01f85c695bb858f2c63bb4696701",
+      "bytes": 1015
+    },
+    {
+      "path": "lean/Challenge/Layer8bRestrictionScaffold.lean",
+      "sha256": "2bdfd4dc51829bc1d139a8cd8cc0428dcc74a61098cf3250efd05624da4f05a9",
+      "bytes": 1299
+    },
+    {
+      "path": "lean/Challenge/Layer8bScaffold.lean",
+      "sha256": "8c6932dcc2f9b93039a4eda9ce3d86b3e77890fecc7ac62c222d7004d17bd7d9",
+      "bytes": 5125
+    },
+    {
+      "path": "lean/Challenge/Layer8bValuesScaffold.lean",
+      "sha256": "9c9fd6c1d8bd01819df4748085229b66dc00a109c581173b9a515ce093afef16",
+      "bytes": 1265
+    },
+    {
+      "path": "lean/Challenge/Layer8bWedgeScaffold.lean",
+      "sha256": "43ef5d28d4e22d09ea4c382cbe70064cc85a651c29aef8760a1c7d97f0d5a616",
+      "bytes": 2338
+    },
+    {
+      "path": "lean/Challenge/Layer9Scaffold.lean",
+      "sha256": "43799b48ad0f10230f536060add97bf00b80ce71ed6767fc0068923a2ea9a378",
+      "bytes": 1009
+    },
+    {
+      "path": "lean/Challenge/Pfaffian.lean",
+      "sha256": "3cc9214609c33ab35ebb9a6a5df8abe95cde1eb129e0406b3de29964fc5180b9",
+      "bytes": 2688
+    },
+    {
+      "path": "lean/Challenge/PfaffianAlgebra.lean",
+      "sha256": "c62e502564e6a380c9d74c5305d2eba78a908db6868627fa015063bae5ad0b5b",
+      "bytes": 635
+    },
+    {
+      "path": "lean/Challenge/PfaffianAlgebraScaffold.lean",
+      "sha256": "c62e502564e6a380c9d74c5305d2eba78a908db6868627fa015063bae5ad0b5b",
+      "bytes": 635
+    },
+    {
+      "path": "lean/Challenge/PfaffianMatching.lean",
+      "sha256": "6648e0d0e2c19be5ce9aa863f426567a64098e83ed83d3c28fccd6f9d73f684a",
+      "bytes": 565
+    },
+    {
+      "path": "lean/Challenge/PfaffianMatchingScaffold.lean",
+      "sha256": "6648e0d0e2c19be5ce9aa863f426567a64098e83ed83d3c28fccd6f9d73f684a",
+      "bytes": 565
+    },
+    {
+      "path": "lean/Challenge/PfaffianScaffold.lean",
+      "sha256": "cf90098684f6c19305ab072ba3a4d8c980ce30913bd28a3eaaccd703948bf218",
+      "bytes": 1749
+    },
+    {
+      "path": "lean/Challenge/PfaffianSequence.lean",
+      "sha256": "5783bb11cba35f4305c9125d1d25f32b4a3c2ccd5aaff038abfd470f186b1dbc",
+      "bytes": 839
+    },
+    {
+      "path": "lean/Challenge/PfaffianSequenceScaffold.lean",
+      "sha256": "5783bb11cba35f4305c9125d1d25f32b4a3c2ccd5aaff038abfd470f186b1dbc",
+      "bytes": 839
+    },
+    {
+      "path": "lean/Challenge/Scaffold.lean",
+      "sha256": "d5693c6ad3b8c5e39399c51e8dd17000b6cf8030c9cddb7b5a2506022cd55eaf",
+      "bytes": 4257
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Border.lean",
+      "sha256": "67925d65c49dc43d852e6016b549252ab92ddfb71d3637d856e6032fa6eb1eed",
+      "bytes": 2771
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Defs.lean",
+      "sha256": "b746627e0aa178cc4be2a21967922e70dde445e96fbb757876b0b2782fe2715c",
+      "bytes": 594
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Gram.lean",
+      "sha256": "13294721ca33403d5ac83442ce7d2437ee17340655fb0c8d09ef1518148ff43e",
+      "bytes": 2548
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Multiset.lean",
+      "sha256": "ac54d1a1d5abfdccc744d4ae78150a43b2c4ce77171c81f53ab242f5b91f0a21",
+      "bytes": 3344
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Permutation.lean",
+      "sha256": "06e5146072d2a2228b44d74cf2fe5cf0d30814ae082da4eb174d53288367b06a",
+      "bytes": 523
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Roots.lean",
+      "sha256": "84e8e10a2d843833b9d02f96a8077c15f93144002acc30ecd7dfc68ee3dd3bb6",
+      "bytes": 5243
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Spectral.lean",
+      "sha256": "7dee5749ef22166764a9b06346a00a6aefdd93927fc24e4b6b61c86433175efd",
+      "bytes": 6157
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Triangular.lean",
+      "sha256": "2520e5dc028904d09e73fbed15e7bca10ee41073402c13d230bd4f2076dd72fb",
+      "bytes": 4966
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank/Value.lean",
+      "sha256": "679e241e7c909907202b438807539c683182a25bf289bc454dc9aef1ab9a0a0f",
+      "bytes": 3782
+    },
+    {
+      "path": "lean/CyclicPoint/AllRank.lean",
+      "sha256": "5c227ad06694d6617db934bdbcadf5b1ca2e324cc0fe916769d22b9fbc6a60b0",
+      "bytes": 218
+    },
+    {
+      "path": "lean/CyclicPoint/Basic.lean",
+      "sha256": "7bc975e3ac6e132e2e2e8315211b70aae351932042e1d9508dad949c9a1ae3d0",
+      "bytes": 2609
+    },
+    {
+      "path": "lean/CyclicPoint/Controls.lean",
+      "sha256": "da2c2852cd50351024cbe23f76f85fd964027b83e97e165e7a447e4406205632",
+      "bytes": 3423
+    },
+    {
+      "path": "lean/CyclicPoint/Defs.lean",
+      "sha256": "8d743a08f1357dbdd91f2a6a735e114c3a1434b5252203163d696ab71c5c3a31",
+      "bytes": 2879
+    },
+    {
+      "path": "lean/CyclicPoint/Endpoint.lean",
+      "sha256": "269609306572f986a6e8474bef912a031d309cdad4a91748f32f3956b43b41ab",
+      "bytes": 5147
+    },
+    {
+      "path": "lean/CyclicPoint/Layer0.lean",
+      "sha256": "422e9e1a70b70e819a9ff4130d454eeb8a9ff9e1c904631168a42378f887e626",
+      "bytes": 70
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Augmented.lean",
+      "sha256": "b1a2bd8fe45315fc18d7dda4891545ad351b84f02b26974a47747f3ddbc543b7",
+      "bytes": 2587
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Border.lean",
+      "sha256": "057426deb599c94cf047c72f3817952b47d68b345d3a6fe247f9d7076d592cc1",
+      "bytes": 3159
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Coordinates.lean",
+      "sha256": "0f5ac260062b16bd83320763a2981338f630de5eb7f7ac5312c2a97b95cf3b8f",
+      "bytes": 2745
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Defs.lean",
+      "sha256": "2564d0a97670c92888a71b88e9d277e09c30067f9470692d23415fc60e39eb44",
+      "bytes": 2778
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Disjoint.lean",
+      "sha256": "f683b2d7b7a8f9a241653221021464b75d6c12c6f249be3796518e610c3c8b0b",
+      "bytes": 5746
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Edges.lean",
+      "sha256": "885f8d0aa1209f1f7c21a232d0145ea71e3f366fde6386e2dafadc063cb86be3",
+      "bytes": 7323
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Evaluator.lean",
+      "sha256": "c9d42d3b50949604a687085c333573fd4d1111a423cf0d8c4f77b505266d2350",
+      "bytes": 1313
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Even.lean",
+      "sha256": "56eb1b947e359a9eebb2d0414959dcc5a72b4ff57f2f0dca8f522a6cbad5fdf9",
+      "bytes": 3393
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Graph.lean",
+      "sha256": "c0c5a21b809282b2cdb6e909c72095e15e1f4c68e94c98b06e441bdbb77ad7f9",
+      "bytes": 2460
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Nonnegative.lean",
+      "sha256": "92f08676269be061b1431e8e41fe27b8472ec10f3986523b44b69c719cf1a7b3",
+      "bytes": 3203
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Projection.lean",
+      "sha256": "9f0800cfef6402443335ca381a99efdf1ef37f21ecc3e14ded0bea4a11afeab3",
+      "bytes": 3696
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1/Ties.lean",
+      "sha256": "f16044d816aafd9fba4505a8258c14229027e36a6063f78dc124a9784703535c",
+      "bytes": 1978
+    },
+    {
+      "path": "lean/CyclicPoint/Layer1.lean",
+      "sha256": "1da4c51a6929c73021f98219aabf0b9f4c1ff6cc654716487782d0ac96715b2a",
+      "bytes": 136
+    },
+    {
+      "path": "lean/CyclicPoint/Layer2Applications.lean",
+      "sha256": "8ff7bad8b06b2b1701f9419715c7586dc635c33590502c555ab3d74f4e5b15f0",
+      "bytes": 3295
+    },
+    {
+      "path": "lean/CyclicPoint/Layer2Symmetry.lean",
+      "sha256": "57bff5bce77aa19d190a10def986f64c0b76f46f1d5b74efbfec4815cc5399d4",
+      "bytes": 648
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/Adjoin.lean",
+      "sha256": "b6d7e995fce1e5c0c7d5dec81637ecf301def2d35d756f3f8dc9c4e27ac15812",
+      "bytes": 5817
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/Algebra.lean",
+      "sha256": "babe7693d3797e836c5a9f7dcf178d2d35342759c6d9a3870cf319383799aa41",
+      "bytes": 4621
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/Bridge.lean",
+      "sha256": "e0d0dd9cc39302a31a4f130be09562e0b3b2805702aaa609c64383aa62645960",
+      "bytes": 5895
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/Compound.lean",
+      "sha256": "308e3225e3942af225ccf24f9fe10b0074ce333f5ce01bbd144a8940f3ca7d78",
+      "bytes": 2405
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/Defs.lean",
+      "sha256": "e421494eac3003acc7dac7ac7ca88330685674b69d5e4ce8cf3ea9bee6b3f9bf",
+      "bytes": 2951
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/EvenExist.lean",
+      "sha256": "b1eaadb3cd1c97051c154a0bcb907f093d777d51f4d5df99dac1d8fb9ad1749d",
+      "bytes": 14608
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/EvenSign.lean",
+      "sha256": "96d8c4d208c4c19c58b1d047c34b391e2b90dc84e3546ad1c46054264edf7f18",
+      "bytes": 3311
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/Kernel.lean",
+      "sha256": "da44a4ec4e359574d487af77c29ba6beabe8bf0306bdeaa8b268ff62e23d4465",
+      "bytes": 4291
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/OddExist.lean",
+      "sha256": "3d3c27c66ee009561af82a32bfe52009e3d9f767602fc67b0c5ea7a4657c0c9d",
+      "bytes": 23333
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/OddSign.lean",
+      "sha256": "80994de0fd4608bdc607af6dd6edd72136df9606c4a6706479da720079582088",
+      "bytes": 11406
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/RankOne.lean",
+      "sha256": "3dbd747c78882b1399436e1b268782c2ab2537cea691a8cba713b62e61069f20",
+      "bytes": 3708
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/Spectral.lean",
+      "sha256": "a905ed3a34412c4a1770f10635968b21bf9368a6155ac762271be9f0822c8573",
+      "bytes": 14121
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3/Uniqueness.lean",
+      "sha256": "71ce0c510d0420b0dd008588a6b9dab532148220a8a988fbc1a683f01ba5e058",
+      "bytes": 12804
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3.lean",
+      "sha256": "4122fa3f2142239097a3c7cf7991a397373bc4a7f7b2bf02d4923968f4e0f96a",
+      "bytes": 358
+    },
+    {
+      "path": "lean/CyclicPoint/Layer3Conditional.lean",
+      "sha256": "a958723145f1e2498a22d60617be5ed24c43515fba2993aa1e959534742836ba",
+      "bytes": 155
+    },
+    {
+      "path": "lean/CyclicPoint/Layer4/Defs.lean",
+      "sha256": "fd2051ad15467b2751a29d5fd7416aa4e28046859e4873bf63269ca9c098f4ae",
+      "bytes": 425
+    },
+    {
+      "path": "lean/CyclicPoint/Layer4/EvenNumerator.lean",
+      "sha256": "714baa7e3e5c1daf8d5f2899c16d3cfa474222618d008842befe27b7aab85249",
+      "bytes": 2444
+    },
+    {
+      "path": "lean/CyclicPoint/Layer4/OddNumerator.lean",
+      "sha256": "d3b572e571f1448f8b56bbff79e4b9c2885ebe7a28042ad6a80271fee4c85941",
+      "bytes": 5606
+    },
+    {
+      "path": "lean/CyclicPoint/Layer4/Sign.lean",
+      "sha256": "6b84e704a555f01c8fa2ff76f7f5004923324f77ef40de7d3f4723d48a62c59e",
+      "bytes": 942
+    },
+    {
+      "path": "lean/CyclicPoint/Layer4/Total.lean",
+      "sha256": "7517adcb7df7fd05f4cfa4575b55f1c33e556b83493f55b0e3190ff479a5e042",
+      "bytes": 554
+    },
+    {
+      "path": "lean/CyclicPoint/Layer4/Weighted.lean",
+      "sha256": "83dfe06350a4cb4002944958dae2cb3cba1757faf7c2b01afcc373acccbdd291",
+      "bytes": 2943
+    },
+    {
+      "path": "lean/CyclicPoint/Layer4.lean",
+      "sha256": "cbb49c0d4a2258caffb64efd77b98ff5c641e5d5ed897aa8c73a3d9819387f75",
+      "bytes": 148
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Adapter.lean",
+      "sha256": "e2d49ce1f3e9cc3814dc5169243dbb7ac32a64abeaff19b2b2725ae8df801a8e",
+      "bytes": 6202
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Averaging.lean",
+      "sha256": "5fc10e6fa59b3d86c77b1357856aa12a831beb8e86369eab82f39f78e91a890d",
+      "bytes": 7653
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/BlockAlgebra.lean",
+      "sha256": "01f414a8bee2b930d314c4350730a5b3fb607f466cce6e3ae850f1882c6787aa",
+      "bytes": 6497
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Border.lean",
+      "sha256": "780ada5d04fe279bde7844f74a0e4a7809a3918a503f9f560c480940726bb8f8",
+      "bytes": 2593
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Charts.lean",
+      "sha256": "2e934da30e0e542f62ac46a534ae2b2bb9ed55d22a45bca6d73b9de2a8f805c5",
+      "bytes": 4193
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Collision.lean",
+      "sha256": "1cd55b757a2aaf109e7e47ce6c2361d867cdc524fef148e452582792f98b33e3",
+      "bytes": 6805
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Defs.lean",
+      "sha256": "59d02b19f9294f5dd3f4bacf018ea6db55303b744c423381eef9c6b2b439b921",
+      "bytes": 2156
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Gauge.lean",
+      "sha256": "a4c503a920ee9c9f4040bc9c5e65aabd399b17afd232fd806547637f201e440f",
+      "bytes": 2366
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Minors.lean",
+      "sha256": "5b502aac55fe0195ffd63cbe56233fdc24370dcf75b47b6f97464beaabedbc4c",
+      "bytes": 3440
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/OddOptimization.lean",
+      "sha256": "0ab77fa624bf9e2bb247a36459c767e9d849af63081cabb8f99b2cddc5837fc3",
+      "bytes": 5279
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Optimization.lean",
+      "sha256": "5538faf98589881f30c609b0f299b722f718017039993bf5a3cbac1fe9da64de",
+      "bytes": 6887
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Reduction.lean",
+      "sha256": "33e26432c1db38272c654e784572ad583684009fe4d00e769afcfde17de33d7c",
+      "bytes": 4580
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/RowSpace.lean",
+      "sha256": "d998712585725728eacc79142f3c7b0542273ba59e23e89623a3ffe93aa01ba8",
+      "bytes": 3639
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/Shift.lean",
+      "sha256": "329fd296713a6e7a327a7a0e5049d01257d976aa839b4ad7028117a16dcea2b5",
+      "bytes": 4741
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5/ShiftMinors.lean",
+      "sha256": "b4ae8e1d317a3da43f4a0e5969f77b4ac3d727d001dec6443ee600c8d9d887b6",
+      "bytes": 7446
+    },
+    {
+      "path": "lean/CyclicPoint/Layer5.lean",
+      "sha256": "d071a804b1e1bc790ea87f3eaf19413d77679df492378584f272e606a845fdc6",
+      "bytes": 74
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Defs.lean",
+      "sha256": "25aaf036299b2114426fb0d7fb80a69c423f7a0ed1191f972eb3815bd32f7b61",
+      "bytes": 2415
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/EvenEigen.lean",
+      "sha256": "14b1b9d56c032bbcfde2c90478e75b7be5231ae048309b6b04b32ff22e92b9af",
+      "bytes": 2778
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/EvenOrtho.lean",
+      "sha256": "6dfc3ea008c9015affd1f969577858a41609a95da2f1da81da815a13f8a54606",
+      "bytes": 2947
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Flagship.lean",
+      "sha256": "ef359232f6337584b360a21f2f17e60f34c409a335bd9e9ac33d4eca0956d41b",
+      "bytes": 583
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Frames.lean",
+      "sha256": "5c2c2eb151e1a281bca521a5afb48351851e31e8eea1e0b3bbb24110a959d166",
+      "bytes": 1578
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Inner.lean",
+      "sha256": "db09aad7185f1ac44fcad9f8d66dd84de2a35ce9ddbe690ca8124a937a774bdc",
+      "bytes": 5114
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/MinorConversion.lean",
+      "sha256": "118b40926a6ce093331329a8b7d2e6eba08ae56cf1675ebecebb9441300aa368",
+      "bytes": 4043
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/MinorSquares.lean",
+      "sha256": "f8414b23a8b0037aaa98d6a02283ec2161c6a066dd238b54a8da5d6ae850ac63",
+      "bytes": 3089
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/MinorTransform.lean",
+      "sha256": "6ca632145b72a28ace874aade38e2c91e57656c35005528d9ef8beac3a2548fd",
+      "bytes": 3519
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/MinorVandermonde.lean",
+      "sha256": "f0092f4d3fd69988e49c21a2be642978cae76e01e1779ad74af0fef4094b2b8c",
+      "bytes": 2796
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Minors.lean",
+      "sha256": "0fdc5c3534b33dca9717edc7fe403c732223a60990a17aee2714c622c0ba8a6d",
+      "bytes": 2388
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Modes.lean",
+      "sha256": "07e0ec95a4a4d26d3c20d9822ab5220c90b92394ff1606614f0c4bb56342b873",
+      "bytes": 2414
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/OddEigen.lean",
+      "sha256": "4200ec9c56bf9c94bab6b545f10a34d85f2239be6994d6b55c93c37d354d0266",
+      "bytes": 2771
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/OddModes.lean",
+      "sha256": "e6a774d1fc12d658174ce43ff36fab81bb93e6adc69903a5367e4da1332020b2",
+      "bytes": 5445
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/OddOrtho.lean",
+      "sha256": "6548f64fd0f93b06a0dc70e9f378edccb013895dccf3f581e6e56a14f5ee7d29",
+      "bytes": 4249
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Optimization.lean",
+      "sha256": "2cfe5a31a50f756e69323fe6c9132e6a5025230dbc697be89e9ce4a1eec902dc",
+      "bytes": 3649
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Order.lean",
+      "sha256": "adea7e252ebdae24ef7ecd4880605580b6ec258dee382c993e541c67c2f51903",
+      "bytes": 4487
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/PairAlgebra.lean",
+      "sha256": "3b99a6ec5c4848a02a38636eadd4f30215ce5a81bf6674c1f4f1eda86592ec0b",
+      "bytes": 2222
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/PairPfaffian.lean",
+      "sha256": "2bd7427e9daaf249b0630be1ac0b7d1d31f327d663d7cac965503d8bfe2a2319",
+      "bytes": 1635
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Positivity.lean",
+      "sha256": "fc684f23f30853b65cc1703ce709eb02d0a47d50eff62ef4678ddc88792a045d",
+      "bytes": 7065
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/RankOne.lean",
+      "sha256": "527f572eb4112ca2a0343419b2ba263d5ae2f8979f47335171faf2982eafe6ef",
+      "bytes": 3225
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Signed.lean",
+      "sha256": "29c3f21ef5be656fdea5f8ff4d84b2eae0a97570791dc7d201ff190616de8a03",
+      "bytes": 2563
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Top.lean",
+      "sha256": "947785136f6a94e0874e4d0f0b9ecccef592aa0c55ede1818f71742e173206d0",
+      "bytes": 7625
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Values.lean",
+      "sha256": "240c6b074c73ef324dec82865a4936e6c1af7e417f2b0e0e95e4908e26e8c65a",
+      "bytes": 3040
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Waves.lean",
+      "sha256": "684c42f894e8bbe839bd9192091f2ea373e4d539ee94c85d45f93c766626c962",
+      "bytes": 6049
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6/Wrap.lean",
+      "sha256": "c0bbc696bbdea46ac1e17893d7d609bb202bc58553ac1be4a927bdf1db1207f1",
+      "bytes": 2345
+    },
+    {
+      "path": "lean/CyclicPoint/Layer6.lean",
+      "sha256": "39d3826cd68b7fed54e54881fe26964c6e7273fcacd80b34e1da00b994cdd2d3",
+      "bytes": 110
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Characteristic.lean",
+      "sha256": "ca413cfa3040bf2d477253b99b95a79796cf35c4707b09c8a85f823a0ef96599",
+      "bytes": 2324
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Defs.lean",
+      "sha256": "bb5621609f8838b0b6b6b1a4a7c5d4509839c8998e6e8f813f57a375a56edd00",
+      "bytes": 1056
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Gram.lean",
+      "sha256": "c8fe95d60858b50609c69bda0c09ffe182208da87d51cb2f4c97a5e702c10d94",
+      "bytes": 2055
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Minors.lean",
+      "sha256": "c696b37fbcd5ac69f401793c55854390e4c77e60729f698617b6a4ffbac8bff3",
+      "bytes": 1502
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Permutation.lean",
+      "sha256": "58ca3c987bc6c5d5eb750556b56f417339e33ed7996958fbaa1435a13a42680c",
+      "bytes": 680
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Roots.lean",
+      "sha256": "a9a1dfaae706b21ded599ceae7b8f22fa3adefe352b9d46218cfe6fd68bab97b",
+      "bytes": 3351
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Substitution.lean",
+      "sha256": "b108ebadb66b28be3af2aa8392512c1f56135d988daa3925559c2fed78556477",
+      "bytes": 1384
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Top.lean",
+      "sha256": "6bcc16106f960ec814ca7d5265579baedcf1125acc7fa329e1b20f33024fd37f",
+      "bytes": 3836
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7/Value.lean",
+      "sha256": "6a0677800694cc0928f564898761cad2cd1656f506b7ea92b0e6c0c07913beca",
+      "bytes": 3459
+    },
+    {
+      "path": "lean/CyclicPoint/Layer7.lean",
+      "sha256": "7af8d3613e8f153f00618269a80ea50f4c1916754c61b1f479e039bd77ed5dee",
+      "bytes": 74
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/AttainingFamilies.lean",
+      "sha256": "10a614ee8f11d6691a3b75fc4cc9361cac3a1fdd2a82a9c6cabb11ef5e080a94",
+      "bytes": 3039
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/BlockLift.lean",
+      "sha256": "11cf056514318f531e9067ce5b9e2bda43a88bf6c7d0a83c43c8c2dcafcb4500",
+      "bytes": 2499
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/BlockSplit.lean",
+      "sha256": "4458becc9fe012c008c0f57e1ba9e0264132c70e3e768b9c68bd061813bb2c11",
+      "bytes": 2329
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/ComplexPairs.lean",
+      "sha256": "1486a154f15131b7df738fe5ad44149424befb7fe5d9fb2e89dd22eb018003b2",
+      "bytes": 4013
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Complexification.lean",
+      "sha256": "05e9c7b2d55eaa16abb78b694f130212a25b5d1cd30555e1fb0deaf2e57b74cd",
+      "bytes": 2188
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/CompressionValues.lean",
+      "sha256": "c578c9e902f045bbb7fed08eb8f10724f5ac98f04baac3284134898bb312643d",
+      "bytes": 3170
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Conjugation.lean",
+      "sha256": "d0a2011d0acad94eb5ea8282b2db88802fd803f85191496b68d70c17f3e69031",
+      "bytes": 1923
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Defs.lean",
+      "sha256": "15e46be54dd6ab7e4f525b625958be75795a26ac1081a523812788738ec1fee1",
+      "bytes": 1953
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/EigenSupport.lean",
+      "sha256": "727c16a8cf9ee256ff3622b243fe3033d4ed818a30d00f1c697fc446f46c9e55",
+      "bytes": 4560
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Equality.lean",
+      "sha256": "1bd0c1a11c7f7aed1de55318bfcf2ef429917bf18df4af8c82dc54f1d8782855",
+      "bytes": 5634
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/EqualityValues.lean",
+      "sha256": "c3bee1e1870f47e6e92ad71f1ba85dd8f8bb2d68dd31820294db3acef9aa04d7",
+      "bytes": 3102
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Evaluation.lean",
+      "sha256": "d0c13fd735734626b8e109c4653dffc53a1e90a035a958ece4a40883a7456b0c",
+      "bytes": 1323
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Hermitian.lean",
+      "sha256": "7d794e38248d2f8b26d46a566fef6f12592bc0e17ec06dc2b6f17e6dd82f5ef7",
+      "bytes": 4946
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Interlacing.lean",
+      "sha256": "9d95ecfdcd2cc3f4fa8041bb3e56bd2b7adc4779a55df8613762fca75da4cc19",
+      "bytes": 4662
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Normal.lean",
+      "sha256": "98afc5e2a8e65abc26aeafba5411a208c74757290ac2b2642d1c1a542b64fa47",
+      "bytes": 2581
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/NormalSpectrum.lean",
+      "sha256": "82a70acf227ee11623bddaecedfd840fbdbd70cb96d67d8c6476c81e3f4ccafa",
+      "bytes": 1784
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Normalize.lean",
+      "sha256": "be40478d9c976a5b7f73c6f45df05dd36867411560e14096408df3032b3c5981",
+      "bytes": 2088
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/PairBounds.lean",
+      "sha256": "5ba838a4c17c70610b52280e4e2d20084e4ccc9c818c4dfb5f3f0688112eb446",
+      "bytes": 1378
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/PairCompression.lean",
+      "sha256": "fac3a6c9387cd5c8f65101023ad984b6421f9d960046adda2bc0cbe576d774ce",
+      "bytes": 3101
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/PairExtension.lean",
+      "sha256": "149c5991744b7bf912ff9346d9fabc3c4650f19d47b5585e1a03a5c4807d05c3",
+      "bytes": 1918
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/PairSpectrum.lean",
+      "sha256": "ada3ddb9496a6424de4cac47543daf2f955709b5ab4d4605ea43c902d420f7ff",
+      "bytes": 4058
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/PairValues.lean",
+      "sha256": "e90857fdf7ff719deae9c48548dbda9d3483469c42d3be7284fffb1ed50cd6fe",
+      "bytes": 2479
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/PlaneIdentification.lean",
+      "sha256": "8275fc07d13d32b774e869b2edd64a6d565d2e8fa9a7394d9110500e269dc3d0",
+      "bytes": 2638
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/Projection.lean",
+      "sha256": "9b6eb8535fcb5208bee5b1710910d709c839eec8bc54cf03543a94ce00111245",
+      "bytes": 2293
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/SkewPair.lean",
+      "sha256": "601ab8af1a6912a3c4f0d020bed5802c2608e98cb583ae5cd52e2f167a0d324b",
+      "bytes": 3216
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/SpectralIdentification.lean",
+      "sha256": "d080d470833b39a5d769cc1412aa8b0b34230e531abc44bdad7b1a0d80f9ba7a",
+      "bytes": 1630
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/TraceSaturation.lean",
+      "sha256": "46fd0afdd6c935908c34ab590e068def92792970077f0be9a6471a0a6dd41902",
+      "bytes": 3583
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/TwoFamilies.lean",
+      "sha256": "5ca5ba6dff5d57dd0cd497a3fdd305484f9b1a5c0e448c3dcaad026cac54b246",
+      "bytes": 2633
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/WirtingerRigid.lean",
+      "sha256": "61393c2540319b80fc4f0795848d143a6c3ed73c549a261b716cf48af2ff86e4",
+      "bytes": 3272
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8/WirtingerValue.lean",
+      "sha256": "e0e25832c797a45b63103a04650968cbc2c8ad0019b7e794c649bd4bb9fbdd51",
+      "bytes": 2929
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8.lean",
+      "sha256": "739e994c0753e70fa25c29ff8cf115ef126b163ee6dae96a28e03ffdb657e735",
+      "bytes": 229
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Boundary.lean",
+      "sha256": "1a91e241c1e71081cf85fad732ff26da2a3ab7bcc0a7c580da28bf50bddd5fa4",
+      "bytes": 1697
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Defs.lean",
+      "sha256": "702d99bf72d452288bd1eb7a45e173525ece86bdead5985ee00ee83f0531bd13",
+      "bytes": 2150
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/EvenValue.lean",
+      "sha256": "e81b1e8f22915a1031209391aaae02f7ecfe7ec5ef80cbf4a2db4580cd6e3ae3",
+      "bytes": 1171
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Exterior.lean",
+      "sha256": "22f3c7ecf2bf20db7afff022b6cb6e752c92c069996535885344cadb6fee27f0",
+      "bytes": 756
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Forms.lean",
+      "sha256": "8e1567231f94170c0453ca2a97d946fc4106eac7668c0e34f81bf0b8b44c0807",
+      "bytes": 3165
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Geometry.lean",
+      "sha256": "d6e220338ee54a1ae351c936fbe65cf339d212ac3ef4ac9a08b88f233bef48c9",
+      "bytes": 4779
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/LineFrame.lean",
+      "sha256": "deaace329b98f84f705e41e432b250de6d2e76f0a56892f88f77874ce5c4d422",
+      "bytes": 3464
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/OddValue.lean",
+      "sha256": "5d1b151a323eaf0e450dd407d63ef865c476c75dc5bda926aec159d20a46376c",
+      "bytes": 5297
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/PerpComass.lean",
+      "sha256": "ada7d8b55badd0b4c56d17af653322f1b0cc741bc3c429320ae282fbfe196917",
+      "bytes": 1503
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Projection.lean",
+      "sha256": "120a0126b2ceef60ae81aed1970146db6c3964b1e6c6da28f795e99304609752",
+      "bytes": 2984
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Reduction.lean",
+      "sha256": "80fcd1e96fdb6abc83b98f5c500efab08519bbd6329182771f4bbac2d19d8d24",
+      "bytes": 2018
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Restriction.lean",
+      "sha256": "4681a609ee2871a9f25fdf083e21846b485589d8ca46e1d236604fa2788eb1c3",
+      "bytes": 2551
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/Wedge.lean",
+      "sha256": "71eb0d52d7e0b7dc9f5c5a200278e862265c8c93bff6c8548c0a127e19cceef1",
+      "bytes": 156
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/WedgeEval.lean",
+      "sha256": "728fb3b97c2cdba61f4d7cce6e7336c663720a6d1dd9b4368fb84ac75be066f5",
+      "bytes": 2487
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/WedgePower.lean",
+      "sha256": "0958360c499c929672aa9e202a5ab6561610f9d2c2a81fab178d610bed2a80ca",
+      "bytes": 1495
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/WedgeRigid.lean",
+      "sha256": "db23426ebb7ad883aad230bfb4967ce0846ed626a047aa95fee304b06b173b4d",
+      "bytes": 2287
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/WedgeScale.lean",
+      "sha256": "c1322a9e2543b653fe6dad85d5020181c3119634520f5cd13dddde71193fe0fc",
+      "bytes": 1773
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b/WedgeValue.lean",
+      "sha256": "b198b180c8819437f3db76a1b6f1e741f928e39c58da5634bf37160b2d3c9391",
+      "bytes": 1894
+    },
+    {
+      "path": "lean/CyclicPoint/Layer8b.lean",
+      "sha256": "49752e71f6df38648ba19e836312376c98f521527670c837a32caf91c753b197",
+      "bytes": 147
+    },
+    {
+      "path": "lean/CyclicPoint/Layer9.lean",
+      "sha256": "b27d08fa6d4c774ad81b27123c3ba942c4898d07b53c0bc62ef6f81799dc5265",
+      "bytes": 2161
+    },
+    {
+      "path": "lean/CyclicPoint.lean",
+      "sha256": "a1f948941c348a693f6d4e8a2e28c37009eb099f1b6fb39a99e52188f96e5de0",
+      "bytes": 68
+    },
+    {
+      "path": "lean/LGV/Finite.lean",
+      "sha256": "4f0f7099cbd461baadd1352573ef780ae22023f1b7ef2aed1ab3b109c8f7ff87",
+      "bytes": 18189
+    },
+    {
+      "path": "lean/LGV/LICENSE",
+      "sha256": "5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+      "bytes": 11356
+    },
+    {
+      "path": "lean/LGV/Ordered.lean",
+      "sha256": "8a41ccd430e7942b9c52dce5e294c78b825a03c210a1b50a553bbc7a3d819100",
+      "bytes": 9152
+    },
+    {
+      "path": "lean/LGV/PORT_NOTE.md",
+      "sha256": "c13c5ee8309bddfc59fb1756ed100f73b6644a73575114a5620498a2c0bb412d",
+      "bytes": 542
+    },
+    {
+      "path": "lean/LGV/Quiver/Network.lean",
+      "sha256": "10d2ca7ad15d9d644ac15ad5868bd0f386de5481b9a8af4ae2bc5ab03799cbe4",
+      "bytes": 5672
+    },
+    {
+      "path": "lean/LGV/Quiver/Path.lean",
+      "sha256": "78f64ed0951cc6cd06fe179b23478e56bbf2a147b7f479b7ad8af93d770132e0",
+      "bytes": 4834
+    },
+    {
+      "path": "lean/LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "bytes": 11357
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Finite.lean",
+      "sha256": "1723dbe407ee582ccb66c1e890b1f8b4f3de5294a5e3a0ce92f0c6d11340797a",
+      "bytes": 5787
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/FiniteDefs.lean",
+      "sha256": "55555d125b1778e8f5c91aa89a6110b35bdd8801ab7124b25233a3bd638ba81f",
+      "bytes": 646
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Layer2/Algebra.lean",
+      "sha256": "effd70912c0b4144b90d082555904d43e18dafb578c353c472c5565b6ca01f52",
+      "bytes": 6723
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Layer2/Defs.lean",
+      "sha256": "5d4bcf01cc7e45a4b912a1fd93eb298284789930e3b7679e5bb2363e28814f0b",
+      "bytes": 1317
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Layer2/KernelDefs.lean",
+      "sha256": "42f876d4dfd05d868f91f054f3ed23bab49f1b432ef93514c995f72c7e753293",
+      "bytes": 1363
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Layer2/Perron.lean",
+      "sha256": "2b10003ed56f2fe3797d2764331a708dddd2a13fde47d7f9109cfffc647a86a3",
+      "bytes": 2905
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Layer2/Rayleigh.lean",
+      "sha256": "af757efdac2b9fa320e1cbea581249c70a32a6c6524946af258726910b1f0d51",
+      "bytes": 5646
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Layer2.lean",
+      "sha256": "a66d65266e20c2752ef55edb0647ee86921a5f69b8e14b981705ce39940cfb3b",
+      "bytes": 94
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/Algebra.lean",
+      "sha256": "09f527d832d598adce0bad9717358c7fb99ffda323210f75859f8f6d44fecfe7",
+      "bytes": 2254
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/Basic.lean",
+      "sha256": "fa14bca5d7c42f04b183dd69285d68d487565f7d50b536096a73d02afdd881fa",
+      "bytes": 2124
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/Covariance.lean",
+      "sha256": "3650232b45de94d0d992f628ff8fedc1625812fa72c16cbefc1bbcc56e793273",
+      "bytes": 2914
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/Form.lean",
+      "sha256": "0dfcc195ef1c09b3041894eea5fe34f15fd2017f95b53dd840e9a9c0bfbf5ab0",
+      "bytes": 4316
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/Matching.lean",
+      "sha256": "864b3e48d10150b8dd356e029c5662b63841d30383813c704d2c7c46076490e7",
+      "bytes": 3131
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/MatchingDefs.lean",
+      "sha256": "2579e9d6ed31ddb75008c85200c455cee7a4e07284834e823141b8fffbe27cdf",
+      "bytes": 1100
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/Rectangular.lean",
+      "sha256": "2169dd45ff81f4e0963a533ad95c6a0904b52e1ccda2dba11671823705282b99",
+      "bytes": 8706
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/Sequence.lean",
+      "sha256": "3208dd980d69df6a52677e6ad8a9da213c7fe7e2a0cb60e5b16b1c48be3c87f6",
+      "bytes": 3814
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/SequenceDefs.lean",
+      "sha256": "78dc8bd45ee2b1d284039d6474edbbc1c6644878b48bf02e8a1c65d8c20eb431",
+      "bytes": 619
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian/Square.lean",
+      "sha256": "3dce4b7cc893530d961614b79729f3bd4b72928b4a37df8ca6f2ee05f2bf4fe3",
+      "bytes": 8701
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/Pfaffian.lean",
+      "sha256": "1a05a43dbf9392b54d5680cf7857844c7a2afc54cdc1886f6615784741fdba15",
+      "bytes": 204
+    },
+    {
+      "path": "lean/PG/LinearAlgebra/PfaffianDefs.lean",
+      "sha256": "d75c3b35dd7dee618a2e52407732f6f6add74ff62137edb453612f62225f231d",
+      "bytes": 1018
+    },
+    {
+      "path": "lean/Release.lean",
+      "sha256": "4e688cc585674627be7fc2b7c8979476d4459a43249a168cbc3d5f2d06616898",
+      "bytes": 1069
+    },
+    {
+      "path": "lean/SOURCE_MANIFEST.json",
+      "sha256": "69433e1de68f61a17a0be0e77d1447532290e6679cc520b106ecda5693dbe1ca",
+      "bytes": 76583
+    },
+    {
+      "path": "lean/TP/CauchyBinet.lean",
+      "sha256": "d2b3437327ec0f3069634cfa28392ebb1dc5f0858d3f9d0df3878b792da27af9",
+      "bytes": 8187
+    },
+    {
+      "path": "lean/TP/Defs.lean",
+      "sha256": "39aeb3e072b017e1aebf9983cd77c93658c92260761cdc45c32fb355e22ce49b",
+      "bytes": 5937
+    },
+    {
+      "path": "lean/axioms.lean",
+      "sha256": "4e51016c42a9f0841e87eba49a93a3fd40eb68ecccf1794c08fa92b093f644f2",
+      "bytes": 9800
+    },
+    {
+      "path": "lean/comparator.json",
+      "sha256": "5a1d8c45bf4ad387c805beb192477d0528cf21955af0f86b52ef2c3634493ead",
+      "bytes": 110989
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "sha256": "32f76ad8dc2a84805a5bceef6dc40179b7c251c06a71e731a870564360fa6b52",
+      "bytes": 3569
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "sha256": "04ff8530c48f6114593c808a27fc471b5e6fdfbb1dfeb683f368bbe00b717ff5",
+      "bytes": 360
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "sha256": "62c2d9c0fc1ec4c67e151c11eff41ca004ef38e179cf9476c230406e6defedef",
+      "bytes": 29
+    },
+    {
+      "path": "lean/verification/CompareExports.lean",
+      "sha256": "0d89b2b2a66dfc74cc19a1c608be2813d2bebca8daef6a5d4e7c69a052024648",
+      "bytes": 3513
+    },
+    {
+      "path": "lean/verification/ExportDriver.lean",
+      "sha256": "2063f09591a1b1db02e017d2504a71927848bd75a298c76ce6279b7406e8adf2",
+      "bytes": 1070
+    },
+    {
+      "path": "lean/verification/Layer7Controls.lean",
+      "sha256": "0e97de639b39c6f096ce1ae96e1425b4ec01f5e4b8116494f06e4b8907e2d7d3",
+      "bytes": 2320
+    },
+    {
+      "path": "verify_manifest.py",
+      "sha256": "7545d45c6f43061fc8641fa3bc7c65e4863845c6999bb206a19492b953a9107d",
+      "bytes": 855
+    }
+  ]
+}

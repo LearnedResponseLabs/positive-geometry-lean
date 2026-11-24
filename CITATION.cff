@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the version you used (its release tag), together with the paper of the project you used."
+type: software
+title: "positive-geometry-lean: total positivity and the regular cyclic point"
+version: "0.2.0"
+authors:
+  - family-names: Guetz
+    given-names: Adam
+    affiliation: "Learned Response Labs"
+repository-code: "https://github.com/LearnedResponseLabs/positive-geometry-lean"
+license: Apache-2.0

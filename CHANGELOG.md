@@ -3,6 +3,17 @@
 This repository holds the Lean 4 formalizations of Learned Response Labs, one folder per project. This file records
 each addition, newest first. The papers' results are proof candidates pending external review.
 
+## 0.2.0 (2026-11-24): `cyclic_point`
+
+The second project: the formalization accompanying *The regular cyclic point maximizes Plücker participation on the
+positive Grassmannian* and a companion paper on collision cells, which follows. The folder `cyclic_point/` holds its
+Lean source: 193 theorem names in 68 comparison configurations, all proved, covering the conclusions listed in the
+paper's appendix. Its `README.md` gives the results by paper, the build and the checks; `MANIFEST.json` lists every
+file with its SHA-256, and `verify_manifest.py` checks them. The paper's reading edition is at
+https://learnedresponselabs.github.io/editions/cpf/; its check of these statements against the paper is in progress
+(internal certification pending). This version is not yet archived; `CITATION.cff` asks for its release tag until
+it is.
+
 ## 0.1.0 (2026-10-26): `conj43`
 
 The first project: the formalization accompanying *Galashin's Conjecture 4.3 via a convex gradient*

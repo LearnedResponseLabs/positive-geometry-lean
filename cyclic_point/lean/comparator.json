@@ -1,0 +1,3396 @@
+{
+  "cyclic_point_layer_0": {
+    "challenge_module": "Challenge.CyclicPointLayer0",
+    "solution_module": "CyclicPoint.Layer0",
+    "theorem_names": [
+      "PG.cleanBound",
+      "PG.uniformPart",
+      "PG.varianceIdentity",
+      "PG.averaging",
+      "PG.scalePart",
+      "CyclicPoint.cleanRepresentative",
+      "CyclicPoint.cleanRepresentativeBound",
+      "CyclicPoint.endpoint_minors",
+      "CyclicPoint.endpoint_count",
+      "CyclicPoint.endpoint_fullRank",
+      "CyclicPoint.endpoint_part",
+      "CyclicPoint.rowChangeMinor",
+      "CyclicPoint.rowChangePart",
+      "CyclicPoint.rankOnePart",
+      "CyclicPoint.endpoint21",
+      "CyclicPoint.signTwo",
+      "CyclicPoint.signedWrap",
+      "CyclicPoint.controls"
+    ],
+    "target_names": [
+      "PG.cleanBound",
+      "PG.uniformPart",
+      "PG.varianceIdentity",
+      "PG.averaging",
+      "PG.scalePart",
+      "CyclicPoint.cleanRepresentative",
+      "CyclicPoint.cleanRepresentativeBound",
+      "CyclicPoint.endpoint_minors",
+      "CyclicPoint.endpoint_count",
+      "CyclicPoint.endpoint_fullRank",
+      "CyclicPoint.endpoint_part",
+      "CyclicPoint.rowChangeMinor",
+      "CyclicPoint.rowChangePart",
+      "CyclicPoint.rankOnePart",
+      "CyclicPoint.endpoint21",
+      "CyclicPoint.signTwo",
+      "CyclicPoint.signedWrap",
+      "CyclicPoint.controls"
+    ],
+    "definition_names": [
+      "PG.total",
+      "PG.squares",
+      "PG.mean",
+      "PG.participation",
+      "PG.ConstantOn",
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.bases",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.distinguished",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.Transversal",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.support",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_1": {
+    "challenge_module": "Challenge.CyclicPointLayer1",
+    "solution_module": "CyclicPoint.Layer1",
+    "theorem_names": [
+      "CyclicPoint.Layer1.disjointEven",
+      "CyclicPoint.Layer1.emptyMinor",
+      "CyclicPoint.Layer1.tieIdentity",
+      "CyclicPoint.Layer1.perturbOrder",
+      "CyclicPoint.Layer1.evenNonnegative",
+      "CyclicPoint.Layer1.strictEdge",
+      "CyclicPoint.Layer1.diagonalScaling",
+      "CyclicPoint.Layer1.scalePositive",
+      "CyclicPoint.Layer1.exchangeConnected",
+      "CyclicPoint.Layer1.endpointVertices",
+      "CyclicPoint.Layer1.evenSymmetric",
+      "CyclicPoint.Layer1.borderCofactor",
+      "CyclicPoint.Layer1.borderScaling",
+      "CyclicPoint.Layer1.oddFactorization",
+      "CyclicPoint.Layer1.oddNonnegative",
+      "CyclicPoint.Layer1.oddStrictEdge",
+      "CyclicPoint.Layer1.contractionCoordinates",
+      "CyclicPoint.Layer1.projectionElimination"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer1.disjointEven",
+      "CyclicPoint.Layer1.emptyMinor",
+      "CyclicPoint.Layer1.tieIdentity",
+      "CyclicPoint.Layer1.perturbOrder",
+      "CyclicPoint.Layer1.evenNonnegative",
+      "CyclicPoint.Layer1.strictEdge",
+      "CyclicPoint.Layer1.diagonalScaling",
+      "CyclicPoint.Layer1.scalePositive",
+      "CyclicPoint.Layer1.exchangeConnected",
+      "CyclicPoint.Layer1.endpointVertices",
+      "CyclicPoint.Layer1.evenSymmetric",
+      "CyclicPoint.Layer1.borderCofactor",
+      "CyclicPoint.Layer1.borderScaling",
+      "CyclicPoint.Layer1.oddFactorization",
+      "CyclicPoint.Layer1.oddNonnegative",
+      "CyclicPoint.Layer1.oddStrictEdge",
+      "CyclicPoint.Layer1.contractionCoordinates",
+      "CyclicPoint.Layer1.projectionElimination"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer1.signEntry",
+      "CyclicPoint.Layer1.orderedSign",
+      "CyclicPoint.Layer1.belowCount",
+      "CyclicPoint.Layer1.alternating",
+      "CyclicPoint.Layer1.perturbed",
+      "CyclicPoint.Layer1.tieAverage",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.exchange",
+      "CyclicPoint.Layer1.minorScale",
+      "CyclicPoint.Layer1.starBorder",
+      "CyclicPoint.Layer1.cofactor",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.iota",
+      "CyclicPoint.Layer1.epsilon",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Bases",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.distinguished",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_2": {
+    "challenge_module": "Challenge.CyclicPointLayer2",
+    "solution_module": "PG.LinearAlgebra.Layer2",
+    "theorem_names": [
+      "PG.LinearAlgebra.rayleighMaximum",
+      "PG.LinearAlgebra.rayleighEquality",
+      "PG.LinearAlgebra.largestEigenvalue",
+      "PG.LinearAlgebra.absoluteQuadratic",
+      "PG.LinearAlgebra.absoluteEigen",
+      "PG.LinearAlgebra.strictPositivity",
+      "PG.LinearAlgebra.sumSquaresIdentity",
+      "PG.LinearAlgebra.sumSquaresEquality",
+      "PG.LinearAlgebra.symmetricPerron",
+      "PG.LinearAlgebra.conditionalTopEigenvectorSign"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.rayleighMaximum",
+      "PG.LinearAlgebra.rayleighEquality",
+      "PG.LinearAlgebra.largestEigenvalue",
+      "PG.LinearAlgebra.absoluteQuadratic",
+      "PG.LinearAlgebra.absoluteEigen",
+      "PG.LinearAlgebra.strictPositivity",
+      "PG.LinearAlgebra.sumSquaresIdentity",
+      "PG.LinearAlgebra.sumSquaresEquality",
+      "PG.LinearAlgebra.symmetricPerron",
+      "PG.LinearAlgebra.conditionalTopEigenvectorSign"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.normSq",
+      "PG.LinearAlgebra.quadratic",
+      "PG.LinearAlgebra.Eigen",
+      "PG.LinearAlgebra.Nonnegative",
+      "PG.LinearAlgebra.Positive",
+      "PG.LinearAlgebra.adjacency",
+      "PG.LinearAlgebra.Connected",
+      "PG.LinearAlgebra.RayleighMaximum",
+      "PG.LinearAlgebra.absVec",
+      "PG.LinearAlgebra.energy"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3": {
+    "challenge_module": "Challenge.CyclicPointLayer3",
+    "solution_module": "CyclicPoint.Layer3",
+    "theorem_names": [
+      "CyclicPoint.Layer3.evenExistence",
+      "CyclicPoint.Layer3.evenPositivity",
+      "CyclicPoint.Layer3.oddExistence",
+      "CyclicPoint.Layer3.oddPositivity",
+      "CyclicPoint.Layer3.topEigenspace_unique"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.evenExistence",
+      "CyclicPoint.Layer3.evenPositivity",
+      "CyclicPoint.Layer3.oddExistence",
+      "CyclicPoint.Layer3.oddPositivity",
+      "CyclicPoint.Layer3.topEigenspace_unique"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3b_bridge": {
+    "challenge_module": "Challenge.CyclicPointLayer3bBridge",
+    "solution_module": "CyclicPoint.Layer3.Bridge",
+    "theorem_names": [
+      "CyclicPoint.Layer3.skew_top_invariant",
+      "CyclicPoint.Layer3.skew_compression",
+      "CyclicPoint.Layer3.invariant_gram_det",
+      "CyclicPoint.Layer3.plucker_unit",
+      "CyclicPoint.Layer3.skew_det_nonneg",
+      "CyclicPoint.Layer3.fullFrame_sign",
+      "CyclicPoint.Layer3.fullFrame_top",
+      "CyclicPoint.Layer3.lineFrame_orthonormal"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.skew_top_invariant",
+      "CyclicPoint.Layer3.skew_compression",
+      "CyclicPoint.Layer3.invariant_gram_det",
+      "CyclicPoint.Layer3.plucker_unit",
+      "CyclicPoint.Layer3.skew_det_nonneg",
+      "CyclicPoint.Layer3.fullFrame_sign",
+      "CyclicPoint.Layer3.fullFrame_top",
+      "CyclicPoint.Layer3.lineFrame_orthonormal"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3b_spectral": {
+    "challenge_module": "Challenge.CyclicPointLayer3bSpectral",
+    "solution_module": "CyclicPoint.Layer3.Spectral",
+    "theorem_names": [
+      "CyclicPoint.Layer3.compound_gram_top_bound"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.compound_gram_top_bound"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3b_even_sign": {
+    "challenge_module": "Challenge.CyclicPointLayer3",
+    "solution_module": "CyclicPoint.Layer3",
+    "theorem_names": [
+      "CyclicPoint.Layer3.evenPositivity"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.evenPositivity"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3b_even_exist": {
+    "challenge_module": "Challenge.CyclicPointLayer3",
+    "solution_module": "CyclicPoint.Layer3",
+    "theorem_names": [
+      "CyclicPoint.Layer3.evenExistence"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.evenExistence"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3b_odd_sign": {
+    "challenge_module": "Challenge.CyclicPointLayer3",
+    "solution_module": "CyclicPoint.Layer3",
+    "theorem_names": [
+      "CyclicPoint.Layer3.oddPositivity"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.oddPositivity"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3b_rankone": {
+    "challenge_module": "Challenge.CyclicPointLayer3bRankOne",
+    "solution_module": "CyclicPoint.Layer3.RankOne",
+    "theorem_names": [
+      "CyclicPoint.Layer3.det_rankOne_update",
+      "CyclicPoint.Layer3.compound_rankOne_update"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.det_rankOne_update",
+      "CyclicPoint.Layer3.compound_rankOne_update"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3b_odd_exist": {
+    "challenge_module": "Challenge.CyclicPointLayer3",
+    "solution_module": "CyclicPoint.Layer3",
+    "theorem_names": [
+      "CyclicPoint.Layer3.oddExistence"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.oddExistence"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian": {
+    "challenge_module": "Challenge.Pfaffian",
+    "solution_module": "PG.LinearAlgebra.Pfaffian",
+    "theorem_names": [
+      "PG.LinearAlgebra.pf_zero",
+      "PG.LinearAlgebra.pf_two",
+      "PG.LinearAlgebra.pf_expand",
+      "PG.LinearAlgebra.pfDelete_strictMono",
+      "PG.LinearAlgebra.isAlt_submatrix",
+      "PG.LinearAlgebra.isAlt_congr",
+      "PG.LinearAlgebra.pf_submatrix_perm",
+      "PG.LinearAlgebra.pf_congr",
+      "PG.LinearAlgebra.pf_rect",
+      "PG.LinearAlgebra.pf_sq"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.pf_zero",
+      "PG.LinearAlgebra.pf_two",
+      "PG.LinearAlgebra.pf_expand",
+      "PG.LinearAlgebra.pfDelete_strictMono",
+      "PG.LinearAlgebra.isAlt_submatrix",
+      "PG.LinearAlgebra.isAlt_congr",
+      "PG.LinearAlgebra.pf_submatrix_perm",
+      "PG.LinearAlgebra.pf_congr",
+      "PG.LinearAlgebra.pf_rect",
+      "PG.LinearAlgebra.pf_sq"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_4": {
+    "challenge_module": "Challenge.CyclicPointLayer4",
+    "solution_module": "CyclicPoint.Layer4",
+    "theorem_names": [
+      "CyclicPoint.Layer4.signMatrix_pf",
+      "CyclicPoint.Layer4.weightedSign_pf_minor",
+      "CyclicPoint.Layer4.starSign_pf",
+      "CyclicPoint.Layer4.even_numerator",
+      "CyclicPoint.Layer4.odd_numerator",
+      "CyclicPoint.Layer4.even_numerator_quadratic",
+      "CyclicPoint.Layer4.total_eq_sum_plucker",
+      "CyclicPoint.Layer4.even_numerator_unweighted",
+      "CyclicPoint.Layer4.odd_numerator_unweighted"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer4.signMatrix_pf",
+      "CyclicPoint.Layer4.weightedSign_pf_minor",
+      "CyclicPoint.Layer4.starSign_pf",
+      "CyclicPoint.Layer4.even_numerator",
+      "CyclicPoint.Layer4.odd_numerator",
+      "CyclicPoint.Layer4.even_numerator_quadratic",
+      "CyclicPoint.Layer4.total_eq_sum_plucker",
+      "CyclicPoint.Layer4.even_numerator_unweighted",
+      "CyclicPoint.Layer4.odd_numerator_unweighted"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "CyclicPoint.Layer4.starIndex",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.border",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.plucker",
+      "CyclicPoint.bases",
+      "CyclicPoint.Layer1.compound",
+      "PG.total",
+      "TP.maxMinor"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian__basic": {
+    "challenge_module": "Challenge.Pfaffian",
+    "solution_module": "PG.LinearAlgebra.Pfaffian",
+    "theorem_names": [
+      "PG.LinearAlgebra.pf_zero",
+      "PG.LinearAlgebra.pf_two",
+      "PG.LinearAlgebra.pf_expand",
+      "PG.LinearAlgebra.pfDelete_strictMono",
+      "PG.LinearAlgebra.isAlt_submatrix",
+      "PG.LinearAlgebra.isAlt_congr"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.pf_zero",
+      "PG.LinearAlgebra.pf_two",
+      "PG.LinearAlgebra.pf_expand",
+      "PG.LinearAlgebra.pfDelete_strictMono",
+      "PG.LinearAlgebra.isAlt_submatrix",
+      "PG.LinearAlgebra.isAlt_congr"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian_algebra": {
+    "challenge_module": "Challenge.PfaffianAlgebra",
+    "solution_module": "PG.LinearAlgebra.Pfaffian.Algebra",
+    "theorem_names": [
+      "PG.LinearAlgebra.pf_diagonal",
+      "PG.LinearAlgebra.pf_map",
+      "PG.LinearAlgebra.pf_sq_two"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.pf_diagonal",
+      "PG.LinearAlgebra.pf_map",
+      "PG.LinearAlgebra.pf_sq_two"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian_matching": {
+    "challenge_module": "Challenge.PfaffianMatching",
+    "solution_module": "PG.LinearAlgebra.Pfaffian.Matching",
+    "theorem_names": [
+      "PG.LinearAlgebra.matchingVertex_bijective",
+      "PG.LinearAlgebra.pf_matching_sum"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.matchingVertex_bijective",
+      "PG.LinearAlgebra.pf_matching_sum"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "PG.LinearAlgebra.PfMatching",
+      "PG.LinearAlgebra.matchingVertex",
+      "PG.LinearAlgebra.matchingParity"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_4__coefficients": {
+    "challenge_module": "Challenge.CyclicPointLayer4",
+    "solution_module": "CyclicPoint.Layer4",
+    "theorem_names": [
+      "CyclicPoint.Layer4.signMatrix_pf",
+      "CyclicPoint.Layer4.weightedSign_pf_minor",
+      "CyclicPoint.Layer4.starSign_pf",
+      "CyclicPoint.Layer4.total_eq_sum_plucker"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer4.signMatrix_pf",
+      "CyclicPoint.Layer4.weightedSign_pf_minor",
+      "CyclicPoint.Layer4.starSign_pf",
+      "CyclicPoint.Layer4.total_eq_sum_plucker"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "CyclicPoint.Layer4.starIndex",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.border",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.plucker",
+      "CyclicPoint.bases",
+      "CyclicPoint.Layer1.compound",
+      "PG.total",
+      "TP.maxMinor"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian_sequence": {
+    "challenge_module": "Challenge.PfaffianSequence",
+    "solution_module": "PG.LinearAlgebra.Pfaffian.Sequence",
+    "theorem_names": [
+      "PG.LinearAlgebra.pf_eq_pairingRec",
+      "PG.LinearAlgebra.pairingRec_twoRow"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.pf_eq_pairingRec",
+      "PG.LinearAlgebra.pairingRec_twoRow"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "PG.LinearAlgebra.pairingRec"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian__pf_submatrix_perm": {
+    "challenge_module": "Challenge.Pfaffian",
+    "solution_module": "PG.LinearAlgebra.Pfaffian.Covariance",
+    "theorem_names": [
+      "PG.LinearAlgebra.pf_submatrix_perm"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.pf_submatrix_perm"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian__pf_congr": {
+    "challenge_module": "Challenge.Pfaffian",
+    "solution_module": "PG.LinearAlgebra.Pfaffian.Covariance",
+    "theorem_names": [
+      "PG.LinearAlgebra.pf_congr"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.pf_congr"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian__pf_rect": {
+    "challenge_module": "Challenge.Pfaffian",
+    "solution_module": "PG.LinearAlgebra.Pfaffian.Rectangular",
+    "theorem_names": [
+      "PG.LinearAlgebra.pf_rect"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.pf_rect"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "pg_pfaffian__pf_sq": {
+    "challenge_module": "Challenge.Pfaffian",
+    "solution_module": "PG.LinearAlgebra.Pfaffian.Square",
+    "theorem_names": [
+      "PG.LinearAlgebra.pf_sq"
+    ],
+    "target_names": [
+      "PG.LinearAlgebra.pf_sq"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_4__even_numerator": {
+    "challenge_module": "Challenge.CyclicPointLayer4",
+    "solution_module": "CyclicPoint.Layer4.OddNumerator",
+    "theorem_names": [
+      "CyclicPoint.Layer4.even_numerator"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer4.even_numerator"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "CyclicPoint.Layer4.starIndex",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.border",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.plucker",
+      "CyclicPoint.bases",
+      "CyclicPoint.Layer1.compound",
+      "PG.total",
+      "TP.maxMinor"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_4__odd_numerator": {
+    "challenge_module": "Challenge.CyclicPointLayer4",
+    "solution_module": "CyclicPoint.Layer4.OddNumerator",
+    "theorem_names": [
+      "CyclicPoint.Layer4.odd_numerator"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer4.odd_numerator"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "CyclicPoint.Layer4.starIndex",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.border",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.plucker",
+      "CyclicPoint.bases",
+      "CyclicPoint.Layer1.compound",
+      "PG.total",
+      "TP.maxMinor"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_4__even_numerator_quadratic": {
+    "challenge_module": "Challenge.CyclicPointLayer4",
+    "solution_module": "CyclicPoint.Layer4.OddNumerator",
+    "theorem_names": [
+      "CyclicPoint.Layer4.even_numerator_quadratic"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer4.even_numerator_quadratic"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "CyclicPoint.Layer4.starIndex",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.border",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.plucker",
+      "CyclicPoint.bases",
+      "CyclicPoint.Layer1.compound",
+      "PG.total",
+      "TP.maxMinor"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_4__even_numerator_unweighted": {
+    "challenge_module": "Challenge.CyclicPointLayer4",
+    "solution_module": "CyclicPoint.Layer4.OddNumerator",
+    "theorem_names": [
+      "CyclicPoint.Layer4.even_numerator_unweighted"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer4.even_numerator_unweighted"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "CyclicPoint.Layer4.starIndex",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.border",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.plucker",
+      "CyclicPoint.bases",
+      "CyclicPoint.Layer1.compound",
+      "PG.total",
+      "TP.maxMinor"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_4__odd_numerator_unweighted": {
+    "challenge_module": "Challenge.CyclicPointLayer4",
+    "solution_module": "CyclicPoint.Layer4.OddNumerator",
+    "theorem_names": [
+      "CyclicPoint.Layer4.odd_numerator_unweighted"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer4.odd_numerator_unweighted"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.IsAlt",
+      "PG.LinearAlgebra.pfPartner",
+      "PG.LinearAlgebra.pfDelete",
+      "PG.LinearAlgebra.pf",
+      "TP.Subset",
+      "TP.index",
+      "CyclicPoint.Layer4.starIndex",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.border",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.plucker",
+      "CyclicPoint.bases",
+      "CyclicPoint.Layer1.compound",
+      "PG.total",
+      "TP.maxMinor"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_5": {
+    "challenge_module": "Challenge.CyclicPointLayer5",
+    "solution_module": "CyclicPoint.Layer5",
+    "theorem_names": [
+      "CyclicPoint.Layer5.separated_strictMono",
+      "CyclicPoint.Layer5.collision_minor",
+      "CyclicPoint.Layer5.collisionCell_iff",
+      "CyclicPoint.Layer5.blockAveraging",
+      "CyclicPoint.Layer5.unreduce_part",
+      "CyclicPoint.Layer5.unreduce_cell",
+      "CyclicPoint.Layer5.unreduce_samePlane",
+      "CyclicPoint.Layer5.samePlane_iff_rowChange",
+      "CyclicPoint.Layer5.samePlane_of_plucker",
+      "CyclicPoint.Layer5.bordered_cauchyBinet",
+      "CyclicPoint.Layer5.weighted_even",
+      "CyclicPoint.Layer5.weighted_odd",
+      "CyclicPoint.Layer5.collision_clean",
+      "CyclicPoint.Layer5.collision_even",
+      "CyclicPoint.Layer5.collision_odd",
+      "CyclicPoint.Layer5.collision",
+      "CyclicPoint.Layer5.adjacent_collision",
+      "CyclicPoint.Layer5.part_twistedShift",
+      "CyclicPoint.Layer5.samePlane_twistedShift",
+      "CyclicPoint.Layer5.twistedShift_iterate",
+      "CyclicPoint.Layer5.collision_seam",
+      "CyclicPoint.Layer5.collision_fixed"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer5.separated_strictMono",
+      "CyclicPoint.Layer5.collision_minor",
+      "CyclicPoint.Layer5.collisionCell_iff",
+      "CyclicPoint.Layer5.blockAveraging",
+      "CyclicPoint.Layer5.unreduce_part",
+      "CyclicPoint.Layer5.unreduce_cell",
+      "CyclicPoint.Layer5.unreduce_samePlane",
+      "CyclicPoint.Layer5.samePlane_iff_rowChange",
+      "CyclicPoint.Layer5.samePlane_of_plucker",
+      "CyclicPoint.Layer5.bordered_cauchyBinet",
+      "CyclicPoint.Layer5.weighted_even",
+      "CyclicPoint.Layer5.weighted_odd",
+      "CyclicPoint.Layer5.collision_clean",
+      "CyclicPoint.Layer5.collision_even",
+      "CyclicPoint.Layer5.collision_odd",
+      "CyclicPoint.Layer5.collision",
+      "CyclicPoint.Layer5.adjacent_collision",
+      "CyclicPoint.Layer5.part_twistedShift",
+      "CyclicPoint.Layer5.samePlane_twistedShift",
+      "CyclicPoint.Layer5.twistedShift_iterate",
+      "CyclicPoint.Layer5.collision_seam",
+      "CyclicPoint.Layer5.collision_fixed"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_5_support": {
+    "challenge_module": "Challenge.CyclicPointLayer5Support",
+    "solution_module": "CyclicPoint.Layer5",
+    "theorem_names": [
+      "CyclicPoint.Layer5.separated_strictMono",
+      "CyclicPoint.Layer5.collision_minor",
+      "CyclicPoint.Layer5.collisionCell_iff",
+      "CyclicPoint.Layer5.blockAveraging",
+      "CyclicPoint.Layer5.unreduce_part",
+      "CyclicPoint.Layer5.unreduce_cell",
+      "CyclicPoint.Layer5.unreduce_samePlane"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer5.separated_strictMono",
+      "CyclicPoint.Layer5.collision_minor",
+      "CyclicPoint.Layer5.collisionCell_iff",
+      "CyclicPoint.Layer5.blockAveraging",
+      "CyclicPoint.Layer5.unreduce_part",
+      "CyclicPoint.Layer5.unreduce_cell",
+      "CyclicPoint.Layer5.unreduce_samePlane"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_5_weighted": {
+    "challenge_module": "Challenge.CyclicPointLayer5Weighted",
+    "solution_module": "CyclicPoint.Layer5",
+    "theorem_names": [
+      "CyclicPoint.Layer5.samePlane_iff_rowChange",
+      "CyclicPoint.Layer5.samePlane_of_plucker",
+      "CyclicPoint.Layer5.bordered_cauchyBinet",
+      "CyclicPoint.Layer5.weighted_even",
+      "CyclicPoint.Layer5.weighted_odd"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer5.samePlane_iff_rowChange",
+      "CyclicPoint.Layer5.samePlane_of_plucker",
+      "CyclicPoint.Layer5.bordered_cauchyBinet",
+      "CyclicPoint.Layer5.weighted_even",
+      "CyclicPoint.Layer5.weighted_odd"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_5_assembly": {
+    "challenge_module": "Challenge.CyclicPointLayer5Assembly",
+    "solution_module": "CyclicPoint.Layer5",
+    "theorem_names": [
+      "CyclicPoint.Layer5.collision_clean",
+      "CyclicPoint.Layer5.collision_even",
+      "CyclicPoint.Layer5.collision_odd",
+      "CyclicPoint.Layer5.collision",
+      "CyclicPoint.Layer5.adjacent_collision",
+      "CyclicPoint.Layer5.part_twistedShift",
+      "CyclicPoint.Layer5.samePlane_twistedShift",
+      "CyclicPoint.Layer5.twistedShift_iterate",
+      "CyclicPoint.Layer5.collision_seam",
+      "CyclicPoint.Layer5.collision_fixed"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer5.collision_clean",
+      "CyclicPoint.Layer5.collision_even",
+      "CyclicPoint.Layer5.collision_odd",
+      "CyclicPoint.Layer5.collision",
+      "CyclicPoint.Layer5.adjacent_collision",
+      "CyclicPoint.Layer5.part_twistedShift",
+      "CyclicPoint.Layer5.samePlane_twistedShift",
+      "CyclicPoint.Layer5.twistedShift_iterate",
+      "CyclicPoint.Layer5.collision_seam",
+      "CyclicPoint.Layer5.collision_fixed"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_5__collision": {
+    "challenge_module": "Challenge.CyclicPointLayer5Assembly",
+    "solution_module": "CyclicPoint.Layer5",
+    "theorem_names": [
+      "CyclicPoint.Layer5.collision"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer5.collision"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_5__adjacent_collision": {
+    "challenge_module": "Challenge.CyclicPointLayer5Assembly",
+    "solution_module": "CyclicPoint.Layer5",
+    "theorem_names": [
+      "CyclicPoint.Layer5.adjacent_collision"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer5.adjacent_collision"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_5__collision_seam": {
+    "challenge_module": "Challenge.CyclicPointLayer5Assembly",
+    "solution_module": "CyclicPoint.Layer5",
+    "theorem_names": [
+      "CyclicPoint.Layer5.collision_seam"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer5.collision_seam"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_6": {
+    "challenge_module": "Challenge.CyclicPointLayer6",
+    "solution_module": "CyclicPoint.Layer6",
+    "theorem_names": [
+      "CyclicPoint.Layer6.evenFourier_orthonormal",
+      "CyclicPoint.Layer6.evenFourier_eigen",
+      "CyclicPoint.Layer6.oddFourier_frame",
+      "CyclicPoint.Layer6.oddFourier_eigen",
+      "CyclicPoint.Layer6.evenPairs_order",
+      "CyclicPoint.Layer6.oddPairs_order",
+      "CyclicPoint.Layer6.evenFourier_top",
+      "CyclicPoint.Layer6.oddFourier_top",
+      "CyclicPoint.Layer6.even_value",
+      "CyclicPoint.Layer6.odd_value",
+      "CyclicPoint.Layer6.karp_even_frame",
+      "CyclicPoint.Layer6.karp_odd_frame",
+      "CyclicPoint.Layer6.karp_minor",
+      "CyclicPoint.Layer6.karp_positive",
+      "CyclicPoint.Layer6.karp_twistedShift",
+      "CyclicPoint.Layer6.flagship_bound",
+      "CyclicPoint.Layer6.flagship_equality",
+      "CyclicPoint.Layer6.karp_part",
+      "CyclicPoint.Layer6.flagship",
+      "CyclicPoint.Layer6.cyclicValue_self"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer6.evenFourier_orthonormal",
+      "CyclicPoint.Layer6.evenFourier_eigen",
+      "CyclicPoint.Layer6.oddFourier_frame",
+      "CyclicPoint.Layer6.oddFourier_eigen",
+      "CyclicPoint.Layer6.evenPairs_order",
+      "CyclicPoint.Layer6.oddPairs_order",
+      "CyclicPoint.Layer6.evenFourier_top",
+      "CyclicPoint.Layer6.oddFourier_top",
+      "CyclicPoint.Layer6.even_value",
+      "CyclicPoint.Layer6.odd_value",
+      "CyclicPoint.Layer6.karp_even_frame",
+      "CyclicPoint.Layer6.karp_odd_frame",
+      "CyclicPoint.Layer6.karp_minor",
+      "CyclicPoint.Layer6.karp_positive",
+      "CyclicPoint.Layer6.karp_twistedShift",
+      "CyclicPoint.Layer6.flagship_bound",
+      "CyclicPoint.Layer6.flagship_equality",
+      "CyclicPoint.Layer6.karp_part",
+      "CyclicPoint.Layer6.flagship",
+      "CyclicPoint.Layer6.cyclicValue_self"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_6_spectrum": {
+    "challenge_module": "Challenge.CyclicPointLayer6Spectrum",
+    "solution_module": "CyclicPoint.Layer6",
+    "theorem_names": [
+      "CyclicPoint.Layer6.evenFourier_orthonormal",
+      "CyclicPoint.Layer6.evenFourier_eigen",
+      "CyclicPoint.Layer6.oddFourier_frame",
+      "CyclicPoint.Layer6.oddFourier_eigen",
+      "CyclicPoint.Layer6.evenPairs_order",
+      "CyclicPoint.Layer6.oddPairs_order",
+      "CyclicPoint.Layer6.evenFourier_top",
+      "CyclicPoint.Layer6.oddFourier_top"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer6.evenFourier_orthonormal",
+      "CyclicPoint.Layer6.evenFourier_eigen",
+      "CyclicPoint.Layer6.oddFourier_frame",
+      "CyclicPoint.Layer6.oddFourier_eigen",
+      "CyclicPoint.Layer6.evenPairs_order",
+      "CyclicPoint.Layer6.oddPairs_order",
+      "CyclicPoint.Layer6.evenFourier_top",
+      "CyclicPoint.Layer6.oddFourier_top"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_6_values": {
+    "challenge_module": "Challenge.CyclicPointLayer6Values",
+    "solution_module": "CyclicPoint.Layer6",
+    "theorem_names": [
+      "CyclicPoint.Layer6.even_value",
+      "CyclicPoint.Layer6.odd_value",
+      "CyclicPoint.Layer6.karp_even_frame",
+      "CyclicPoint.Layer6.karp_odd_frame"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer6.even_value",
+      "CyclicPoint.Layer6.odd_value",
+      "CyclicPoint.Layer6.karp_even_frame",
+      "CyclicPoint.Layer6.karp_odd_frame"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_6_witness": {
+    "challenge_module": "Challenge.CyclicPointLayer6Witness",
+    "solution_module": "CyclicPoint.Layer6",
+    "theorem_names": [
+      "CyclicPoint.Layer6.karp_minor",
+      "CyclicPoint.Layer6.karp_positive",
+      "CyclicPoint.Layer6.karp_twistedShift"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer6.karp_minor",
+      "CyclicPoint.Layer6.karp_positive",
+      "CyclicPoint.Layer6.karp_twistedShift"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_6_flagship": {
+    "challenge_module": "Challenge.CyclicPointLayer6Flagship",
+    "solution_module": "CyclicPoint.Layer6",
+    "theorem_names": [
+      "CyclicPoint.Layer6.flagship_bound",
+      "CyclicPoint.Layer6.flagship_equality",
+      "CyclicPoint.Layer6.karp_part",
+      "CyclicPoint.Layer6.flagship",
+      "CyclicPoint.Layer6.cyclicValue_self"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer6.flagship_bound",
+      "CyclicPoint.Layer6.flagship_equality",
+      "CyclicPoint.Layer6.karp_part",
+      "CyclicPoint.Layer6.flagship",
+      "CyclicPoint.Layer6.cyclicValue_self"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_6_headline": {
+    "challenge_module": "Challenge.CyclicPointLayer6Headline",
+    "solution_module": "CyclicPoint.Layer6",
+    "theorem_names": [
+      "CyclicPoint.Layer6.flagship"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer6.flagship"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_7_algebra": {
+    "challenge_module": "Challenge.CyclicPointLayer7Algebra",
+    "solution_module": "CyclicPoint.Layer7",
+    "theorem_names": [
+      "CyclicPoint.Layer7.signMatrix_det",
+      "CyclicPoint.Layer7.principal_minor",
+      "CyclicPoint.Layer7.charpoly_weightedSign",
+      "CyclicPoint.Layer7.charpoly_sizes",
+      "CyclicPoint.Layer7.charpoly_rankTwo",
+      "CyclicPoint.Layer7.charpoly_gram",
+      "CyclicPoint.Layer7.rankTwoPoly_perm"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer7.signMatrix_det",
+      "CyclicPoint.Layer7.principal_minor",
+      "CyclicPoint.Layer7.charpoly_weightedSign",
+      "CyclicPoint.Layer7.charpoly_sizes",
+      "CyclicPoint.Layer7.charpoly_rankTwo",
+      "CyclicPoint.Layer7.charpoly_gram",
+      "CyclicPoint.Layer7.rankTwoPoly_perm"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_7_roots": {
+    "challenge_module": "Challenge.CyclicPointLayer7Roots",
+    "solution_module": "CyclicPoint.Layer7",
+    "theorem_names": [
+      "CyclicPoint.Layer7.rankTwoPoly_roots",
+      "CyclicPoint.Layer7.rankTwo_top"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer7.rankTwoPoly_roots",
+      "CyclicPoint.Layer7.rankTwo_top"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_7_value": {
+    "challenge_module": "Challenge.CyclicPointLayer7Value",
+    "solution_module": "CyclicPoint.Layer7",
+    "theorem_names": [
+      "CyclicPoint.Layer7.rank_two_value",
+      "CyclicPoint.Layer7.rank_two_multiset",
+      "CyclicPoint.Layer7.rankTwoPoly_ones"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer7.rank_two_value",
+      "CyclicPoint.Layer7.rank_two_multiset",
+      "CyclicPoint.Layer7.rankTwoPoly_ones"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_7_headline": {
+    "challenge_module": "Challenge.CyclicPointLayer7Headline",
+    "solution_module": "CyclicPoint.Layer7",
+    "theorem_names": [
+      "CyclicPoint.Layer7.rank_two_value"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer7.rank_two_value"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_7": {
+    "challenge_module": "Challenge.CyclicPointLayer7",
+    "solution_module": "CyclicPoint.Layer7",
+    "theorem_names": [
+      "CyclicPoint.Layer7.signMatrix_det",
+      "CyclicPoint.Layer7.principal_minor",
+      "CyclicPoint.Layer7.charpoly_weightedSign",
+      "CyclicPoint.Layer7.charpoly_sizes",
+      "CyclicPoint.Layer7.charpoly_rankTwo",
+      "CyclicPoint.Layer7.charpoly_gram",
+      "CyclicPoint.Layer7.rankTwoPoly_perm",
+      "CyclicPoint.Layer7.rankTwoPoly_roots",
+      "CyclicPoint.Layer7.rankTwo_top",
+      "CyclicPoint.Layer7.rank_two_value",
+      "CyclicPoint.Layer7.rank_two_multiset",
+      "CyclicPoint.Layer7.rankTwoPoly_ones"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer7.signMatrix_det",
+      "CyclicPoint.Layer7.principal_minor",
+      "CyclicPoint.Layer7.charpoly_weightedSign",
+      "CyclicPoint.Layer7.charpoly_sizes",
+      "CyclicPoint.Layer7.charpoly_rankTwo",
+      "CyclicPoint.Layer7.charpoly_gram",
+      "CyclicPoint.Layer7.rankTwoPoly_perm",
+      "CyclicPoint.Layer7.rankTwoPoly_roots",
+      "CyclicPoint.Layer7.rankTwo_top",
+      "CyclicPoint.Layer7.rank_two_value",
+      "CyclicPoint.Layer7.rank_two_multiset",
+      "CyclicPoint.Layer7.rankTwoPoly_ones"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_allrank": {
+    "challenge_module": "Challenge.CyclicPointAllRank",
+    "solution_module": "CyclicPoint.AllRank",
+    "theorem_names": [
+      "CyclicPoint.AllRank.charpoly_compressed_pos",
+      "CyclicPoint.AllRank.charpoly_gram_compressed",
+      "CyclicPoint.AllRank.oddRootPoly_perm",
+      "CyclicPoint.AllRank.top_value_congr",
+      "CyclicPoint.AllRank.skew_top_value_congr",
+      "CyclicPoint.AllRank.collision_multiset",
+      "CyclicPoint.AllRank.rank_three_value",
+      "CyclicPoint.AllRank.oddRootPoly_ones"
+    ],
+    "target_names": [
+      "CyclicPoint.AllRank.charpoly_compressed_pos",
+      "CyclicPoint.AllRank.charpoly_gram_compressed",
+      "CyclicPoint.AllRank.oddRootPoly_perm",
+      "CyclicPoint.AllRank.top_value_congr",
+      "CyclicPoint.AllRank.skew_top_value_congr",
+      "CyclicPoint.AllRank.collision_multiset",
+      "CyclicPoint.AllRank.rank_three_value",
+      "CyclicPoint.AllRank.oddRootPoly_ones"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly",
+      "CyclicPoint.AllRank.oddRootPoly",
+      "CyclicPoint.AllRank.theta"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_allrank_odd": {
+    "challenge_module": "Challenge.CyclicPointAllRankOdd",
+    "solution_module": "CyclicPoint.AllRank",
+    "theorem_names": [
+      "CyclicPoint.AllRank.charpoly_compressed_pos",
+      "CyclicPoint.AllRank.charpoly_gram_compressed",
+      "CyclicPoint.AllRank.oddRootPoly_perm"
+    ],
+    "target_names": [
+      "CyclicPoint.AllRank.charpoly_compressed_pos",
+      "CyclicPoint.AllRank.charpoly_gram_compressed",
+      "CyclicPoint.AllRank.oddRootPoly_perm"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly",
+      "CyclicPoint.AllRank.oddRootPoly",
+      "CyclicPoint.AllRank.theta"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_allrank_spectral": {
+    "challenge_module": "Challenge.CyclicPointAllRankSpectral",
+    "solution_module": "CyclicPoint.AllRank",
+    "theorem_names": [
+      "CyclicPoint.AllRank.top_value_congr",
+      "CyclicPoint.AllRank.skew_top_value_congr"
+    ],
+    "target_names": [
+      "CyclicPoint.AllRank.top_value_congr",
+      "CyclicPoint.AllRank.skew_top_value_congr"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly",
+      "CyclicPoint.AllRank.oddRootPoly",
+      "CyclicPoint.AllRank.theta"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_allrank_value": {
+    "challenge_module": "Challenge.CyclicPointAllRankValue",
+    "solution_module": "CyclicPoint.AllRank",
+    "theorem_names": [
+      "CyclicPoint.AllRank.collision_multiset",
+      "CyclicPoint.AllRank.rank_three_value",
+      "CyclicPoint.AllRank.oddRootPoly_ones"
+    ],
+    "target_names": [
+      "CyclicPoint.AllRank.collision_multiset",
+      "CyclicPoint.AllRank.rank_three_value",
+      "CyclicPoint.AllRank.oddRootPoly_ones"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly",
+      "CyclicPoint.AllRank.oddRootPoly",
+      "CyclicPoint.AllRank.theta"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_allrank_headline": {
+    "challenge_module": "Challenge.CyclicPointAllRankHeadline",
+    "solution_module": "CyclicPoint.AllRank",
+    "theorem_names": [
+      "CyclicPoint.AllRank.collision_multiset"
+    ],
+    "target_names": [
+      "CyclicPoint.AllRank.collision_multiset"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue",
+      "CyclicPoint.Layer7.esymm",
+      "CyclicPoint.Layer7.evenCharpoly",
+      "CyclicPoint.Layer7.rankTwoPoly",
+      "CyclicPoint.Layer7.squaredWeights",
+      "CyclicPoint.Layer7.sizes",
+      "CyclicPoint.Layer7.oddCharpoly",
+      "CyclicPoint.AllRank.oddRootPoly",
+      "CyclicPoint.AllRank.theta"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8a": {
+    "challenge_module": "Challenge.CyclicPointLayer8",
+    "solution_module": "CyclicPoint.Layer8",
+    "theorem_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists",
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists",
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8a_normal": {
+    "challenge_module": "Challenge.CyclicPointLayer8Normal",
+    "solution_module": "CyclicPoint.Layer8",
+    "theorem_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8a_interlacing": {
+    "challenge_module": "Challenge.CyclicPointLayer8Interlacing",
+    "solution_module": "CyclicPoint.Layer8",
+    "theorem_names": [
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8a_wirtinger": {
+    "challenge_module": "Challenge.CyclicPointLayer8Wirtinger",
+    "solution_module": "CyclicPoint.Layer8",
+    "theorem_names": [
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8a_headline": {
+    "challenge_module": "Challenge.CyclicPointLayer8Headline",
+    "solution_module": "CyclicPoint.Layer8",
+    "theorem_names": [
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8a_wirtinger__powerForm_eval": {
+    "challenge_module": "Challenge.CyclicPointLayer8Wirtinger",
+    "solution_module": "CyclicPoint.Layer8",
+    "theorem_names": [
+      "CyclicPoint.Layer8.powerForm_eval"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.powerForm_eval"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8b": {
+    "challenge_module": "Challenge.CyclicPointLayer8b",
+    "solution_module": "CyclicPoint.Layer8b",
+    "theorem_names": [
+      "CyclicPoint.Layer8b.wedgeOne_eval",
+      "CyclicPoint.Layer8b.wedge_line_comass",
+      "CyclicPoint.Layer8b.wedge_line_rigid",
+      "CyclicPoint.Layer8b.wedge_eta_comass",
+      "CyclicPoint.Layer8b.wedge_powerForm_perp",
+      "CyclicPoint.Layer8b.part_mul_gram",
+      "CyclicPoint.Layer8b.part_le_sq_comass",
+      "CyclicPoint.Layer8b.part_eq_sq_comass_iff",
+      "CyclicPoint.Layer8b.allOnes_even_eq",
+      "CyclicPoint.Layer8b.allOnes_odd_eq",
+      "CyclicPoint.Layer8b.comass_allOnes_even",
+      "CyclicPoint.Layer8b.comass_allOnes_odd",
+      "CyclicPoint.Layer8b.pullback_eval",
+      "CyclicPoint.Layer8b.pullback_powerForm",
+      "CyclicPoint.Layer8b.pullback_attains"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists",
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig",
+      "CyclicPoint.Layer8b.perpProj",
+      "CyclicPoint.Layer8b.OnPerp",
+      "CyclicPoint.Layer8b.IsComassPerp",
+      "CyclicPoint.Layer8b.eraseAt",
+      "CyclicPoint.Layer8b.wedgeOne",
+      "CyclicPoint.Layer8b.allOnes",
+      "CyclicPoint.Layer8b.pullback"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8b_wedge": {
+    "challenge_module": "Challenge.CyclicPointLayer8bWedge",
+    "solution_module": "CyclicPoint.Layer8b.Wedge",
+    "theorem_names": [
+      "CyclicPoint.Layer8b.wedgeOne_eval",
+      "CyclicPoint.Layer8b.wedge_line_comass",
+      "CyclicPoint.Layer8b.wedge_line_rigid",
+      "CyclicPoint.Layer8b.wedge_eta_comass",
+      "CyclicPoint.Layer8b.wedge_powerForm_perp"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists",
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig",
+      "CyclicPoint.Layer8b.perpProj",
+      "CyclicPoint.Layer8b.OnPerp",
+      "CyclicPoint.Layer8b.IsComassPerp",
+      "CyclicPoint.Layer8b.eraseAt",
+      "CyclicPoint.Layer8b.wedgeOne",
+      "CyclicPoint.Layer8b.allOnes",
+      "CyclicPoint.Layer8b.pullback"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8b_reduction": {
+    "challenge_module": "Challenge.CyclicPointLayer8bReduction",
+    "solution_module": "CyclicPoint.Layer8b.Reduction",
+    "theorem_names": [
+      "CyclicPoint.Layer8b.part_mul_gram",
+      "CyclicPoint.Layer8b.part_le_sq_comass",
+      "CyclicPoint.Layer8b.part_eq_sq_comass_iff"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists",
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig",
+      "CyclicPoint.Layer8b.perpProj",
+      "CyclicPoint.Layer8b.OnPerp",
+      "CyclicPoint.Layer8b.IsComassPerp",
+      "CyclicPoint.Layer8b.eraseAt",
+      "CyclicPoint.Layer8b.wedgeOne",
+      "CyclicPoint.Layer8b.allOnes",
+      "CyclicPoint.Layer8b.pullback"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8b_values": {
+    "challenge_module": "Challenge.CyclicPointLayer8bValues",
+    "solution_module": "CyclicPoint.Layer8b.OddValue",
+    "theorem_names": [
+      "CyclicPoint.Layer8b.allOnes_even_eq",
+      "CyclicPoint.Layer8b.allOnes_odd_eq",
+      "CyclicPoint.Layer8b.comass_allOnes_even",
+      "CyclicPoint.Layer8b.comass_allOnes_odd"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists",
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig",
+      "CyclicPoint.Layer8b.perpProj",
+      "CyclicPoint.Layer8b.OnPerp",
+      "CyclicPoint.Layer8b.IsComassPerp",
+      "CyclicPoint.Layer8b.eraseAt",
+      "CyclicPoint.Layer8b.wedgeOne",
+      "CyclicPoint.Layer8b.allOnes",
+      "CyclicPoint.Layer8b.pullback"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8b_restriction": {
+    "challenge_module": "Challenge.CyclicPointLayer8bRestriction",
+    "solution_module": "CyclicPoint.Layer8b.Restriction",
+    "theorem_names": [
+      "CyclicPoint.Layer8b.pullback_eval",
+      "CyclicPoint.Layer8b.pullback_powerForm",
+      "CyclicPoint.Layer8b.pullback_attains"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists",
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig",
+      "CyclicPoint.Layer8b.perpProj",
+      "CyclicPoint.Layer8b.OnPerp",
+      "CyclicPoint.Layer8b.IsComassPerp",
+      "CyclicPoint.Layer8b.eraseAt",
+      "CyclicPoint.Layer8b.wedgeOne",
+      "CyclicPoint.Layer8b.allOnes",
+      "CyclicPoint.Layer8b.pullback"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_8b_headline": {
+    "challenge_module": "Challenge.CyclicPointLayer8bHeadline",
+    "solution_module": "CyclicPoint.Layer8b",
+    "theorem_names": [
+      "CyclicPoint.Layer8b.wedge_line_rigid",
+      "CyclicPoint.Layer8b.comass_allOnes_even",
+      "CyclicPoint.Layer8b.comass_allOnes_odd",
+      "CyclicPoint.Layer8b.pullback_attains"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer8.skewNormalForm_exists",
+      "CyclicPoint.Layer8.compression_interlacing",
+      "CyclicPoint.Layer8.interlacing_equality",
+      "CyclicPoint.Layer8.powerForm_eval",
+      "CyclicPoint.Layer8.wirtinger_value",
+      "CyclicPoint.Layer8.wirtinger_rigid"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer8.formEval",
+      "CyclicPoint.Layer8.IsComass",
+      "CyclicPoint.Layer8.Attains",
+      "CyclicPoint.Layer8.powerForm",
+      "CyclicPoint.Layer8.SkewNormalForm",
+      "CyclicPoint.Layer8.topEig",
+      "CyclicPoint.Layer8b.perpProj",
+      "CyclicPoint.Layer8b.OnPerp",
+      "CyclicPoint.Layer8b.IsComassPerp",
+      "CyclicPoint.Layer8b.eraseAt",
+      "CyclicPoint.Layer8b.wedgeOne",
+      "CyclicPoint.Layer8b.allOnes",
+      "CyclicPoint.Layer8b.pullback"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_2_applications": {
+    "challenge_module": "Challenge.CyclicPointLayer2Applications",
+    "solution_module": "CyclicPoint.Layer2Applications",
+    "theorem_names": [
+      "CyclicPoint.Layer2.oddContractedSymmetric",
+      "CyclicPoint.Layer2.evenCompoundPerron",
+      "CyclicPoint.Layer2.oddContractedPerron"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer2.oddContractedSymmetric",
+      "CyclicPoint.Layer2.evenCompoundPerron",
+      "CyclicPoint.Layer2.oddContractedPerron"
+    ],
+    "definition_names": [
+      "PG.LinearAlgebra.normSq",
+      "PG.LinearAlgebra.quadratic",
+      "PG.LinearAlgebra.Eigen",
+      "PG.LinearAlgebra.Nonnegative",
+      "PG.LinearAlgebra.Positive",
+      "PG.LinearAlgebra.adjacency",
+      "PG.LinearAlgebra.Connected",
+      "PG.LinearAlgebra.RayleighMaximum",
+      "PG.LinearAlgebra.absVec",
+      "PG.LinearAlgebra.energy",
+      "CyclicPoint.Layer1.signEntry",
+      "CyclicPoint.Layer1.orderedSign",
+      "CyclicPoint.Layer1.belowCount",
+      "CyclicPoint.Layer1.alternating",
+      "CyclicPoint.Layer1.perturbed",
+      "CyclicPoint.Layer1.tieAverage",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.exchange",
+      "CyclicPoint.Layer1.minorScale",
+      "CyclicPoint.Layer1.starBorder",
+      "CyclicPoint.Layer1.cofactor",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.iota",
+      "CyclicPoint.Layer1.epsilon",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Bases",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.distinguished",
+      "TP.Subset",
+      "TP.index"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3_algebra": {
+    "challenge_module": "Challenge.CyclicPointLayer3Algebra",
+    "solution_module": "CyclicPoint.Layer3.Algebra",
+    "theorem_names": [
+      "CyclicPoint.Layer3.cauchyBinet_bases",
+      "CyclicPoint.Layer3.plucker_mul",
+      "CyclicPoint.Layer3.gramPlucker",
+      "CyclicPoint.Layer3.plucker_ne_zero",
+      "CyclicPoint.Layer3.columnChange",
+      "CyclicPoint.Layer3.evenPositivity_of_topCompound",
+      "CyclicPoint.Layer3.oddPositivity_of_topContracted"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.cauchyBinet_bases",
+      "CyclicPoint.Layer3.plucker_mul",
+      "CyclicPoint.Layer3.gramPlucker",
+      "CyclicPoint.Layer3.plucker_ne_zero",
+      "CyclicPoint.Layer3.columnChange",
+      "CyclicPoint.Layer3.evenPositivity_of_topCompound",
+      "CyclicPoint.Layer3.oddPositivity_of_topContracted"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3_compound": {
+    "challenge_module": "Challenge.CyclicPointLayer3Compound",
+    "solution_module": "CyclicPoint.Layer3.Compound",
+    "theorem_names": [
+      "CyclicPoint.Layer3.compound_mul",
+      "CyclicPoint.Layer3.compound_transpose",
+      "CyclicPoint.Layer3.compound_one",
+      "CyclicPoint.Layer3.compound_orthogonal"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.compound_mul",
+      "CyclicPoint.Layer3.compound_transpose",
+      "CyclicPoint.Layer3.compound_one",
+      "CyclicPoint.Layer3.compound_orthogonal"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3_kernel": {
+    "challenge_module": "Challenge.CyclicPointLayer3Kernel",
+    "solution_module": "CyclicPoint.Layer3.Kernel",
+    "theorem_names": [
+      "CyclicPoint.Layer3.projection_kills",
+      "CyclicPoint.Layer3.compressed_kills",
+      "CyclicPoint.Layer3.topGram_kernel_perp",
+      "CyclicPoint.Layer3.oddColumnsPerp"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.projection_kills",
+      "CyclicPoint.Layer3.compressed_kills",
+      "CyclicPoint.Layer3.topGram_kernel_perp",
+      "CyclicPoint.Layer3.oddColumnsPerp"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_3_conditional": {
+    "challenge_module": "Challenge.CyclicPointLayer3Conditional",
+    "solution_module": "CyclicPoint.Layer3Conditional",
+    "theorem_names": [
+      "CyclicPoint.Layer3.invariantPlucker"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer3.invariantPlucker"
+    ],
+    "definition_names": [
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pluckerOf",
+      "CyclicPoint.Layer3.columnSpace",
+      "CyclicPoint.Layer3.perpendicular",
+      "CyclicPoint.Layer3.quadratic",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.OneStrictSign",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.PairBasis",
+      "CyclicPoint.Layer3.OddPairBasis",
+      "CyclicPoint.Layer3.StrictCutoff",
+      "CyclicPoint.Layer3.firstColumns"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "cyclic_point_layer_9_nonnegative": {
+    "challenge_module": "Challenge.CyclicPointLayer9",
+    "solution_module": "CyclicPoint.Layer9",
+    "theorem_names": [
+      "CyclicPoint.Layer9.zero_minor_strict",
+      "CyclicPoint.Layer9.nonneg_bound_equality",
+      "CyclicPoint.Layer9.nonneg_boundary_strict"
+    ],
+    "target_names": [
+      "CyclicPoint.Layer9.zero_minor_strict",
+      "CyclicPoint.Layer9.nonneg_bound_equality",
+      "CyclicPoint.Layer9.nonneg_boundary_strict"
+    ],
+    "definition_names": [
+      "CyclicPoint.Bases",
+      "CyclicPoint.plucker",
+      "CyclicPoint.part",
+      "CyclicPoint.FullRowRank",
+      "CyclicPoint.PositiveMaximal",
+      "CyclicPoint.SamePlane",
+      "CyclicPoint.signMatrix",
+      "CyclicPoint.border",
+      "CyclicPoint.weightedSign",
+      "CyclicPoint.coefficient",
+      "CyclicPoint.OrderedBlocks",
+      "CyclicPoint.blockSize",
+      "CyclicPoint.endpointMatrix",
+      "CyclicPoint.twistedShift",
+      "CyclicPoint.Layer1.compound",
+      "CyclicPoint.Layer1.contracted",
+      "CyclicPoint.Layer1.normSq",
+      "CyclicPoint.Layer1.projection",
+      "CyclicPoint.Layer3.IsTopEigenspace",
+      "CyclicPoint.Layer3.gram",
+      "CyclicPoint.Layer3.compressed",
+      "CyclicPoint.Layer3.lineFrame",
+      "CyclicPoint.Layer5.Separated",
+      "CyclicPoint.Layer5.CollisionCell",
+      "CyclicPoint.Layer5.collisionMatrix",
+      "CyclicPoint.Layer5.blockMean",
+      "CyclicPoint.Layer5.blockWeights",
+      "CyclicPoint.Layer5.unreduce",
+      "CyclicPoint.Layer5.weightedPart",
+      "CyclicPoint.Layer5.SeamCell",
+      "CyclicPoint.Layer5.adjacentBlocks",
+      "TP.Subset",
+      "TP.index",
+      "TP.maxMinor",
+      "PG.participation",
+      "CyclicPoint.Layer3.Orthonormal",
+      "CyclicPoint.Layer3.pairBlock",
+      "CyclicPoint.Layer3.columnsPerp",
+      "CyclicPoint.Layer3.firstColumns",
+      "CyclicPoint.Layer6.ones",
+      "CyclicPoint.Layer6.karp",
+      "CyclicPoint.Layer6.cyclicValue",
+      "CyclicPoint.Layer6.evenPairs",
+      "CyclicPoint.Layer6.oddPairs",
+      "CyclicPoint.Layer6.evenFourier",
+      "CyclicPoint.Layer6.oddFourier",
+      "CyclicPoint.Layer6.karpMinorValue"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  }
+}

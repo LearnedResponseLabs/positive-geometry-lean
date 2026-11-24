@@ -1,7 +1,7 @@
 # positive-geometry-lean
 
 Lean 4 formalizations from [Learned Response Labs](https://learnedresponselabs.github.io), an independent research
-program on the positive Grassmannian and its critical varieties. Each folder is one project: a self-contained Lean
+program in positive geometry. Each folder is one project: a self-contained Lean
 project (with Mathlib) that accompanies a paper, with frozen statement files and the configurations that check the
 proofs against them. The papers' results are proof candidates pending external review.
 
@@ -10,9 +10,10 @@ proofs against them. The papers' results are proof candidates pending external r
 | Folder | Paper | What is formalized | Version |
 |---|---|---|---|
 | [`conj43/`](conj43/) | *Galashin's Conjecture 4.3 via a convex gradient* ([10.5281/zenodo.23676807](https://doi.org/10.5281/zenodo.23676807)) | 123 frozen statements, all proved: the combinatorial and analytic steps of the argument, the paper's lemmas of the window induction and the component reduction, an interface with Lean transcriptions of Galashin's definitions, and the main theorem in a conditional form | 0.1.0, 2026-10-26; archived as [10.5281/zenodo.23676891](https://doi.org/10.5281/zenodo.23676891) |
+| [`cyclic_point/`](cyclic_point/) | *The regular cyclic point maximizes Plücker participation on the positive Grassmannian* ([paper page](https://learnedresponselabs.github.io/papers/plucker_participation_cyclic_point.html)), and a companion paper on collision cells, to follow | 193 theorem names in 68 comparison configurations, all proved: the conclusions listed in the paper's appendix | 0.2.0, 2026-11-24; not yet archived |
 
 More projects will be added here over the coming weeks, each in a folder of its own: the total-positivity library that
-`conj43` draws on, and the general-cell dimer route. [`CHANGELOG.md`](CHANGELOG.md) records every addition.
+`conj43` and `cyclic_point` draw on, and the general-cell dimer route. [`CHANGELOG.md`](CHANGELOG.md) records every addition.
 
 ## What "checked" means here
 
@@ -25,7 +26,9 @@ More projects will be added here over the coming weeks, each in a folder of its 
 - **Reading editions.** Each released paper has a public reading edition that sets every statement of the paper beside
   the frozen Lean statement that checks it, or the source it rests on, with figures drawn from Lean's output. The
   edition for `conj43` is at
-  [learnedresponselabs.github.io/editions/clh/](https://learnedresponselabs.github.io/editions/clh/).
+  [learnedresponselabs.github.io/editions/clh/](https://learnedresponselabs.github.io/editions/clh/), and the one for
+  `cyclic_point` at [learnedresponselabs.github.io/editions/cpf/](https://learnedresponselabs.github.io/editions/cpf/)
+  (internal certification pending).
 
 How the work is produced and reviewed is described on the program's
 [About page](https://learnedresponselabs.github.io/about.html).
@@ -33,7 +36,8 @@ How the work is produced and reviewed is described on the program's
 ## Building a project
 
 Each folder pins its own toolchain and Mathlib revision, and its README gives the exact commands. For `conj43`, see
-[*Reproducing the Lean check*](conj43/README.md#reproducing-the-lean-check); its Lean project is `conj43/lean/`.
+[*Reproducing the Lean check*](conj43/README.md#reproducing-the-lean-check); its Lean project is `conj43/lean/`. For
+`cyclic_point`, see [*Build and check*](cyclic_point/README.md#build-and-check).
 
 ## Licence and citation
 
@@ -41,4 +45,5 @@ Code is under Apache-2.0 (`LICENSE`); documentation and retained reports are und
 `RIGHTS.md` lists the sources it vendors: `conj43` includes four files of Per Alexandersson's LeanLGV (Apache-2.0), in
 `conj43/lean/LGV/`.
 
-To cite a project, cite its paper and the archive DOI of the version you used; both are in the table above.
+To cite a project, cite its paper and the archive DOI of the version you used; both are in the table above. Version
+0.2.0 is not yet archived: until it is, cite its release tag, as `CITATION.cff` says.

@@ -1,0 +1,1490 @@
+{
+  "source_commit": "17796556ac86d22acc3ec42e7afd2610d0b14e8e",
+  "files": [
+    {
+      "path": "Challenge/AllRankHeadlineScaffold.lean",
+      "sha256": "3c6cdf22bb0db0ff0253356dd845c06eb4816e0a72d5089abb1ffead8321d2fa",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/AllRankHeadlineScaffold.lean"
+    },
+    {
+      "path": "Challenge/AllRankOddScaffold.lean",
+      "sha256": "def9ed56b94c10f90c5845a49e8d78493fdb08ab7642652f449e35f5cd9827a9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/AllRankOddScaffold.lean"
+    },
+    {
+      "path": "Challenge/AllRankOptionalScaffold.lean",
+      "sha256": "369804c67e352fb60bb011a5dd1495b4683ebab345c5f90650dd12d182002136",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/AllRankOptionalScaffold.lean"
+    },
+    {
+      "path": "Challenge/AllRankScaffold.lean",
+      "sha256": "5044fe91758b173f2bb33405a6f0251636f049ee56f027e8945632005466d4e7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/AllRankScaffold.lean"
+    },
+    {
+      "path": "Challenge/AllRankSpectralScaffold.lean",
+      "sha256": "3d9b9935d33a24c37e8d2f785023bdfb8804505995b33004e594da9e2d75bc31",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/AllRankSpectralScaffold.lean"
+    },
+    {
+      "path": "Challenge/AllRankValueScaffold.lean",
+      "sha256": "9127d7ea397c2457fac7d2947bb52939c3ba611af637ec8dcbeca4facc148de5",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/AllRankValueScaffold.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointAllRank.lean",
+      "sha256": "5044fe91758b173f2bb33405a6f0251636f049ee56f027e8945632005466d4e7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointAllRank.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointAllRankHeadline.lean",
+      "sha256": "3c6cdf22bb0db0ff0253356dd845c06eb4816e0a72d5089abb1ffead8321d2fa",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointAllRankHeadline.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointAllRankOdd.lean",
+      "sha256": "def9ed56b94c10f90c5845a49e8d78493fdb08ab7642652f449e35f5cd9827a9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointAllRankOdd.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointAllRankOptional.lean",
+      "sha256": "369804c67e352fb60bb011a5dd1495b4683ebab345c5f90650dd12d182002136",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointAllRankOptional.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointAllRankSpectral.lean",
+      "sha256": "3d9b9935d33a24c37e8d2f785023bdfb8804505995b33004e594da9e2d75bc31",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointAllRankSpectral.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointAllRankValue.lean",
+      "sha256": "9127d7ea397c2457fac7d2947bb52939c3ba611af637ec8dcbeca4facc148de5",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointAllRankValue.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer0.lean",
+      "sha256": "d5693c6ad3b8c5e39399c51e8dd17000b6cf8030c9cddb7b5a2506022cd55eaf",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer0.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer1.lean",
+      "sha256": "278fb9cfb24aba2af41e2bc58010bdd96f17b0c43fe0279d606d7dd93e99919b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer1.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer2.lean",
+      "sha256": "7367b160d3d4ee8df1bf1dfa9ca18d2652e14facb6e2696f4cb435ea50a3e154",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer2.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer2Applications.lean",
+      "sha256": "e917f110de7859bc30a7b1c4492f86f206f6ee73e220a91d44f7da4abefc2750",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer2Applications.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer3.lean",
+      "sha256": "d9e076a9758686a60dce9aac2ee6705c4c1eb775574a4d42547999fd495da803",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer3.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer3Algebra.lean",
+      "sha256": "c8c8bd294ac798ca1ac7fe517ed848de498ecd558478d49929e4388761a2da44",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer3Algebra.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer3Compound.lean",
+      "sha256": "5d399674149ada27c50652a8f5f67541329bf77252144f5cd8f7933b5ab54d14",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer3Compound.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer3Conditional.lean",
+      "sha256": "c94d664923632dd7edea63af15a211faf81a455dc8eac8b456f1b5060133de08",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer3Conditional.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer3Kernel.lean",
+      "sha256": "78b0d552d07509c42d449ae2f41c6c43937fe91b94adacf35a0578c8cffae4f7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer3Kernel.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer3bBridge.lean",
+      "sha256": "fc36609afd96360d7bea4c6866c3417c426fd23e29e5c22d50be591a438e6ab9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer3bBridge.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer3bRankOne.lean",
+      "sha256": "ea6590511f13db49a99eeff336c44b7d3f43035cff7fa56eabfb5be38bf0115a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer3bRankOne.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer3bSpectral.lean",
+      "sha256": "7c62bb59d2db485035eff32ba5b63b655f2878ede8ca140d69b735ed3a2d156a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer3bSpectral.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer4.lean",
+      "sha256": "8ff6db47ca7ce1d7fef0d147213168f582d0d227c30f4bebd93afdaf719f4397",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer4.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer5.lean",
+      "sha256": "a8eb0695c9534964f03b09130a71e6414c8b05b8c15be5901e802ae70136a8a1",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer5.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer5Assembly.lean",
+      "sha256": "c306a92157f9db22b04a2fb8338e4558de7187343956a269052868757ba40217",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer5Assembly.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer5Support.lean",
+      "sha256": "a79f2aa9c555dda3634fa6597f417a240c7789ac368af740f4fbbeb4c912e908",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer5Support.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer5Weighted.lean",
+      "sha256": "9e32250db75e10a6fa9cb1d1ce2b68321737b3a0e78b30060c9993b2dad88705",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer5Weighted.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer6.lean",
+      "sha256": "1be0d6851ab43f08da7704ed8ad7b9ce1376412766874ea300069a5e4ed15486",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer6.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer6Flagship.lean",
+      "sha256": "915582867d612b52eb2bc2a237ca04eb9468435a118d5f4cc1649167e84a8ce7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer6Flagship.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer6Headline.lean",
+      "sha256": "912f635785bef8dd80e08990b37ee5e73602a041890d0dbcb17de04334048b47",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer6Headline.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer6Spectrum.lean",
+      "sha256": "234c8e158b8ab503648f061d41b30035ee63a116d1101ff0e1d2c2c4e83b311e",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer6Spectrum.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer6Values.lean",
+      "sha256": "2e7bd14f39627f9bdf6f3dd7b39cc1fd73042fac72794f595f78543ba2b79d3b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer6Values.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer6Witness.lean",
+      "sha256": "b4cc2544f994dde9dbf7dd4e0529ada669bd77cb061fca79dad67de7357af373",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer6Witness.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer7.lean",
+      "sha256": "37c45f321055e285949d1950c4b7c4840a1bde1aae0780864a1cd6d31ec98619",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer7.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer7Algebra.lean",
+      "sha256": "b82cf925263bdbc6a02e3c7390c6787bfbb6834a21031296b1beb8dafa8fab19",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer7Algebra.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer7Headline.lean",
+      "sha256": "44c5d71d3206e6dd1c0bcaf4d117e1a448dd6c47a3a3f3801e90ae4357939635",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer7Headline.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer7Optional.lean",
+      "sha256": "b4eeeb13c87b75f070a719b894c72a84ad30ccad7a809112f79d6a0717717b9d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer7Optional.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer7Roots.lean",
+      "sha256": "aacdc14d1627b5d6dc99e3b6fbc30a3d4ee2b87c64836ece928cbd79de1ed3b9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer7Roots.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer7Value.lean",
+      "sha256": "50330f8f986fb07d9fc27f784d6eb3fa65ead2289a8b2b6f6f2e75628b2eca5f",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer7Value.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8.lean",
+      "sha256": "1ccf0e99b202a709b17c870caea7246bd6376c63e52b524d37961c49b9882a25",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8Headline.lean",
+      "sha256": "b612f77ec656c397c71f48108bea631c3ab02c9e7bdfe2371b8080273119bf80",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8Headline.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8Interlacing.lean",
+      "sha256": "4e68b1edda70da4709ba939a99d4717503e4949eee216d90dc4e7bf7a8fc145b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8Interlacing.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8Normal.lean",
+      "sha256": "71af07ee250edef26e9552a0fe2d84e884a91a87358853c049c63df2be7b3990",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8Normal.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8Wirtinger.lean",
+      "sha256": "4efcfa856d766146dcdf27ac87aa6759bac540ddb7e40ba64f959c1f1737ed84",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8Wirtinger.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8b.lean",
+      "sha256": "8c6932dcc2f9b93039a4eda9ce3d86b3e77890fecc7ac62c222d7004d17bd7d9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8b.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8bHeadline.lean",
+      "sha256": "cb9ce43e8bfd3927b9e21b08b27053fd7f5deb757ca7546f6445033be5fe9b81",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8bHeadline.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8bReduction.lean",
+      "sha256": "62e413553809c85f23df8b17c5996a023eab01f85c695bb858f2c63bb4696701",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8bReduction.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8bRestriction.lean",
+      "sha256": "2bdfd4dc51829bc1d139a8cd8cc0428dcc74a61098cf3250efd05624da4f05a9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8bRestriction.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8bValues.lean",
+      "sha256": "9c9fd6c1d8bd01819df4748085229b66dc00a109c581173b9a515ce093afef16",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8bValues.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer8bWedge.lean",
+      "sha256": "43ef5d28d4e22d09ea4c382cbe70064cc85a651c29aef8760a1c7d97f0d5a616",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer8bWedge.lean"
+    },
+    {
+      "path": "Challenge/CyclicPointLayer9.lean",
+      "sha256": "43799b48ad0f10230f536060add97bf00b80ce71ed6767fc0068923a2ea9a378",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/CyclicPointLayer9.lean"
+    },
+    {
+      "path": "Challenge/Layer1Scaffold.lean",
+      "sha256": "278fb9cfb24aba2af41e2bc58010bdd96f17b0c43fe0279d606d7dd93e99919b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer1Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer2ApplicationsScaffold.lean",
+      "sha256": "e917f110de7859bc30a7b1c4492f86f206f6ee73e220a91d44f7da4abefc2750",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer2ApplicationsScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer2Scaffold.lean",
+      "sha256": "7367b160d3d4ee8df1bf1dfa9ca18d2652e14facb6e2696f4cb435ea50a3e154",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer2Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer3AlgebraScaffold.lean",
+      "sha256": "c8c8bd294ac798ca1ac7fe517ed848de498ecd558478d49929e4388761a2da44",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer3AlgebraScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer3CompoundScaffold.lean",
+      "sha256": "5d399674149ada27c50652a8f5f67541329bf77252144f5cd8f7933b5ab54d14",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer3CompoundScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer3ConditionalScaffold.lean",
+      "sha256": "c94d664923632dd7edea63af15a211faf81a455dc8eac8b456f1b5060133de08",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer3ConditionalScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer3KernelScaffold.lean",
+      "sha256": "78b0d552d07509c42d449ae2f41c6c43937fe91b94adacf35a0578c8cffae4f7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer3KernelScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer3Scaffold.lean",
+      "sha256": "d9e076a9758686a60dce9aac2ee6705c4c1eb775574a4d42547999fd495da803",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer3Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer3bBridgeScaffold.lean",
+      "sha256": "fc36609afd96360d7bea4c6866c3417c426fd23e29e5c22d50be591a438e6ab9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer3bBridgeScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer3bRankOneScaffold.lean",
+      "sha256": "ea6590511f13db49a99eeff336c44b7d3f43035cff7fa56eabfb5be38bf0115a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer3bRankOneScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer3bSpectralScaffold.lean",
+      "sha256": "7c62bb59d2db485035eff32ba5b63b655f2878ede8ca140d69b735ed3a2d156a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer3bSpectralScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer4Scaffold.lean",
+      "sha256": "8ff6db47ca7ce1d7fef0d147213168f582d0d227c30f4bebd93afdaf719f4397",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer4Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer5AssemblyScaffold.lean",
+      "sha256": "c306a92157f9db22b04a2fb8338e4558de7187343956a269052868757ba40217",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer5AssemblyScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer5Scaffold.lean",
+      "sha256": "443ca39990a3d11b5bf10060961a77909ff79cae533e08852d32cab76814429c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer5Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer5SupportScaffold.lean",
+      "sha256": "a79f2aa9c555dda3634fa6597f417a240c7789ac368af740f4fbbeb4c912e908",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer5SupportScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer5WeightedScaffold.lean",
+      "sha256": "9e32250db75e10a6fa9cb1d1ce2b68321737b3a0e78b30060c9993b2dad88705",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer5WeightedScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer6FlagshipScaffold.lean",
+      "sha256": "915582867d612b52eb2bc2a237ca04eb9468435a118d5f4cc1649167e84a8ce7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer6FlagshipScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer6HeadlineScaffold.lean",
+      "sha256": "912f635785bef8dd80e08990b37ee5e73602a041890d0dbcb17de04334048b47",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer6HeadlineScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer6Scaffold.lean",
+      "sha256": "1be0d6851ab43f08da7704ed8ad7b9ce1376412766874ea300069a5e4ed15486",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer6Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer6SpectrumScaffold.lean",
+      "sha256": "234c8e158b8ab503648f061d41b30035ee63a116d1101ff0e1d2c2c4e83b311e",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer6SpectrumScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer6ValuesScaffold.lean",
+      "sha256": "2e7bd14f39627f9bdf6f3dd7b39cc1fd73042fac72794f595f78543ba2b79d3b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer6ValuesScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer6WitnessScaffold.lean",
+      "sha256": "b4cc2544f994dde9dbf7dd4e0529ada669bd77cb061fca79dad67de7357af373",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer6WitnessScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer7AlgebraScaffold.lean",
+      "sha256": "b82cf925263bdbc6a02e3c7390c6787bfbb6834a21031296b1beb8dafa8fab19",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer7AlgebraScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer7HeadlineScaffold.lean",
+      "sha256": "44c5d71d3206e6dd1c0bcaf4d117e1a448dd6c47a3a3f3801e90ae4357939635",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer7HeadlineScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer7OptionalScaffold.lean",
+      "sha256": "b4eeeb13c87b75f070a719b894c72a84ad30ccad7a809112f79d6a0717717b9d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer7OptionalScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer7RootsScaffold.lean",
+      "sha256": "aacdc14d1627b5d6dc99e3b6fbc30a3d4ee2b87c64836ece928cbd79de1ed3b9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer7RootsScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer7Scaffold.lean",
+      "sha256": "37c45f321055e285949d1950c4b7c4840a1bde1aae0780864a1cd6d31ec98619",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer7Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer7ValueScaffold.lean",
+      "sha256": "50330f8f986fb07d9fc27f784d6eb3fa65ead2289a8b2b6f6f2e75628b2eca5f",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer7ValueScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8HeadlineScaffold.lean",
+      "sha256": "b612f77ec656c397c71f48108bea631c3ab02c9e7bdfe2371b8080273119bf80",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8HeadlineScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8InterlacingScaffold.lean",
+      "sha256": "4e68b1edda70da4709ba939a99d4717503e4949eee216d90dc4e7bf7a8fc145b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8InterlacingScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8NormalScaffold.lean",
+      "sha256": "71af07ee250edef26e9552a0fe2d84e884a91a87358853c049c63df2be7b3990",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8NormalScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8Scaffold.lean",
+      "sha256": "1ccf0e99b202a709b17c870caea7246bd6376c63e52b524d37961c49b9882a25",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8WirtingerScaffold.lean",
+      "sha256": "4efcfa856d766146dcdf27ac87aa6759bac540ddb7e40ba64f959c1f1737ed84",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8WirtingerScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8bHeadlineScaffold.lean",
+      "sha256": "cb9ce43e8bfd3927b9e21b08b27053fd7f5deb757ca7546f6445033be5fe9b81",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8bHeadlineScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8bReductionScaffold.lean",
+      "sha256": "62e413553809c85f23df8b17c5996a023eab01f85c695bb858f2c63bb4696701",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8bReductionScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8bRestrictionScaffold.lean",
+      "sha256": "2bdfd4dc51829bc1d139a8cd8cc0428dcc74a61098cf3250efd05624da4f05a9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8bRestrictionScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8bScaffold.lean",
+      "sha256": "8c6932dcc2f9b93039a4eda9ce3d86b3e77890fecc7ac62c222d7004d17bd7d9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8bScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8bValuesScaffold.lean",
+      "sha256": "9c9fd6c1d8bd01819df4748085229b66dc00a109c581173b9a515ce093afef16",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8bValuesScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer8bWedgeScaffold.lean",
+      "sha256": "43ef5d28d4e22d09ea4c382cbe70064cc85a651c29aef8760a1c7d97f0d5a616",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer8bWedgeScaffold.lean"
+    },
+    {
+      "path": "Challenge/Layer9Scaffold.lean",
+      "sha256": "43799b48ad0f10230f536060add97bf00b80ce71ed6767fc0068923a2ea9a378",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Layer9Scaffold.lean"
+    },
+    {
+      "path": "Challenge/Pfaffian.lean",
+      "sha256": "3cc9214609c33ab35ebb9a6a5df8abe95cde1eb129e0406b3de29964fc5180b9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Pfaffian.lean"
+    },
+    {
+      "path": "Challenge/PfaffianAlgebra.lean",
+      "sha256": "c62e502564e6a380c9d74c5305d2eba78a908db6868627fa015063bae5ad0b5b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/PfaffianAlgebra.lean"
+    },
+    {
+      "path": "Challenge/PfaffianAlgebraScaffold.lean",
+      "sha256": "c62e502564e6a380c9d74c5305d2eba78a908db6868627fa015063bae5ad0b5b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/PfaffianAlgebraScaffold.lean"
+    },
+    {
+      "path": "Challenge/PfaffianMatching.lean",
+      "sha256": "6648e0d0e2c19be5ce9aa863f426567a64098e83ed83d3c28fccd6f9d73f684a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/PfaffianMatching.lean"
+    },
+    {
+      "path": "Challenge/PfaffianMatchingScaffold.lean",
+      "sha256": "6648e0d0e2c19be5ce9aa863f426567a64098e83ed83d3c28fccd6f9d73f684a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/PfaffianMatchingScaffold.lean"
+    },
+    {
+      "path": "Challenge/PfaffianScaffold.lean",
+      "sha256": "cf90098684f6c19305ab072ba3a4d8c980ce30913bd28a3eaaccd703948bf218",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/PfaffianScaffold.lean"
+    },
+    {
+      "path": "Challenge/PfaffianSequence.lean",
+      "sha256": "5783bb11cba35f4305c9125d1d25f32b4a3c2ccd5aaff038abfd470f186b1dbc",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/PfaffianSequence.lean"
+    },
+    {
+      "path": "Challenge/PfaffianSequenceScaffold.lean",
+      "sha256": "5783bb11cba35f4305c9125d1d25f32b4a3c2ccd5aaff038abfd470f186b1dbc",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/PfaffianSequenceScaffold.lean"
+    },
+    {
+      "path": "Challenge/Scaffold.lean",
+      "sha256": "d5693c6ad3b8c5e39399c51e8dd17000b6cf8030c9cddb7b5a2506022cd55eaf",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:Challenge/Scaffold.lean"
+    },
+    {
+      "path": "CyclicPoint.lean",
+      "sha256": "a1f948941c348a693f6d4e8a2e28c37009eb099f1b6fb39a99e52188f96e5de0",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank.lean",
+      "sha256": "5c227ad06694d6617db934bdbcadf5b1ca2e324cc0fe916769d22b9fbc6a60b0",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Border.lean",
+      "sha256": "67925d65c49dc43d852e6016b549252ab92ddfb71d3637d856e6032fa6eb1eed",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Border.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Defs.lean",
+      "sha256": "b746627e0aa178cc4be2a21967922e70dde445e96fbb757876b0b2782fe2715c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Gram.lean",
+      "sha256": "13294721ca33403d5ac83442ce7d2437ee17340655fb0c8d09ef1518148ff43e",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Gram.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Multiset.lean",
+      "sha256": "ac54d1a1d5abfdccc744d4ae78150a43b2c4ce77171c81f53ab242f5b91f0a21",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Multiset.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Permutation.lean",
+      "sha256": "06e5146072d2a2228b44d74cf2fe5cf0d30814ae082da4eb174d53288367b06a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Permutation.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Roots.lean",
+      "sha256": "84e8e10a2d843833b9d02f96a8077c15f93144002acc30ecd7dfc68ee3dd3bb6",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Roots.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Spectral.lean",
+      "sha256": "7dee5749ef22166764a9b06346a00a6aefdd93927fc24e4b6b61c86433175efd",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Spectral.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Triangular.lean",
+      "sha256": "2520e5dc028904d09e73fbed15e7bca10ee41073402c13d230bd4f2076dd72fb",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Triangular.lean"
+    },
+    {
+      "path": "CyclicPoint/AllRank/Value.lean",
+      "sha256": "679e241e7c909907202b438807539c683182a25bf289bc454dc9aef1ab9a0a0f",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/AllRank/Value.lean"
+    },
+    {
+      "path": "CyclicPoint/Basic.lean",
+      "sha256": "7bc975e3ac6e132e2e2e8315211b70aae351932042e1d9508dad949c9a1ae3d0",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Basic.lean"
+    },
+    {
+      "path": "CyclicPoint/Controls.lean",
+      "sha256": "da2c2852cd50351024cbe23f76f85fd964027b83e97e165e7a447e4406205632",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Controls.lean"
+    },
+    {
+      "path": "CyclicPoint/Defs.lean",
+      "sha256": "8d743a08f1357dbdd91f2a6a735e114c3a1434b5252203163d696ab71c5c3a31",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Endpoint.lean",
+      "sha256": "269609306572f986a6e8474bef912a031d309cdad4a91748f32f3956b43b41ab",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Endpoint.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer0.lean",
+      "sha256": "422e9e1a70b70e819a9ff4130d454eeb8a9ff9e1c904631168a42378f887e626",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer0.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1.lean",
+      "sha256": "1da4c51a6929c73021f98219aabf0b9f4c1ff6cc654716487782d0ac96715b2a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Augmented.lean",
+      "sha256": "b1a2bd8fe45315fc18d7dda4891545ad351b84f02b26974a47747f3ddbc543b7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Augmented.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Border.lean",
+      "sha256": "057426deb599c94cf047c72f3817952b47d68b345d3a6fe247f9d7076d592cc1",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Border.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Coordinates.lean",
+      "sha256": "0f5ac260062b16bd83320763a2981338f630de5eb7f7ac5312c2a97b95cf3b8f",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Coordinates.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Defs.lean",
+      "sha256": "2564d0a97670c92888a71b88e9d277e09c30067f9470692d23415fc60e39eb44",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Disjoint.lean",
+      "sha256": "f683b2d7b7a8f9a241653221021464b75d6c12c6f249be3796518e610c3c8b0b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Disjoint.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Edges.lean",
+      "sha256": "885f8d0aa1209f1f7c21a232d0145ea71e3f366fde6386e2dafadc063cb86be3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Edges.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Evaluator.lean",
+      "sha256": "c9d42d3b50949604a687085c333573fd4d1111a423cf0d8c4f77b505266d2350",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Evaluator.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Even.lean",
+      "sha256": "56eb1b947e359a9eebb2d0414959dcc5a72b4ff57f2f0dca8f522a6cbad5fdf9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Even.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Graph.lean",
+      "sha256": "c0c5a21b809282b2cdb6e909c72095e15e1f4c68e94c98b06e441bdbb77ad7f9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Graph.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Nonnegative.lean",
+      "sha256": "92f08676269be061b1431e8e41fe27b8472ec10f3986523b44b69c719cf1a7b3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Nonnegative.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Projection.lean",
+      "sha256": "9f0800cfef6402443335ca381a99efdf1ef37f21ecc3e14ded0bea4a11afeab3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Projection.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer1/Ties.lean",
+      "sha256": "f16044d816aafd9fba4505a8258c14229027e36a6063f78dc124a9784703535c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer1/Ties.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer2Applications.lean",
+      "sha256": "8ff7bad8b06b2b1701f9419715c7586dc635c33590502c555ab3d74f4e5b15f0",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer2Applications.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer2Symmetry.lean",
+      "sha256": "57bff5bce77aa19d190a10def986f64c0b76f46f1d5b74efbfec4815cc5399d4",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer2Symmetry.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3.lean",
+      "sha256": "4122fa3f2142239097a3c7cf7991a397373bc4a7f7b2bf02d4923968f4e0f96a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/Adjoin.lean",
+      "sha256": "b6d7e995fce1e5c0c7d5dec81637ecf301def2d35d756f3f8dc9c4e27ac15812",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/Adjoin.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/Algebra.lean",
+      "sha256": "babe7693d3797e836c5a9f7dcf178d2d35342759c6d9a3870cf319383799aa41",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/Algebra.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/Bridge.lean",
+      "sha256": "e0d0dd9cc39302a31a4f130be09562e0b3b2805702aaa609c64383aa62645960",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/Bridge.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/Compound.lean",
+      "sha256": "308e3225e3942af225ccf24f9fe10b0074ce333f5ce01bbd144a8940f3ca7d78",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/Compound.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/Defs.lean",
+      "sha256": "e421494eac3003acc7dac7ac7ca88330685674b69d5e4ce8cf3ea9bee6b3f9bf",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/EvenExist.lean",
+      "sha256": "b1eaadb3cd1c97051c154a0bcb907f093d777d51f4d5df99dac1d8fb9ad1749d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/EvenExist.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/EvenSign.lean",
+      "sha256": "96d8c4d208c4c19c58b1d047c34b391e2b90dc84e3546ad1c46054264edf7f18",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/EvenSign.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/Kernel.lean",
+      "sha256": "da44a4ec4e359574d487af77c29ba6beabe8bf0306bdeaa8b268ff62e23d4465",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/Kernel.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/OddExist.lean",
+      "sha256": "3d3c27c66ee009561af82a32bfe52009e3d9f767602fc67b0c5ea7a4657c0c9d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/OddExist.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/OddSign.lean",
+      "sha256": "80994de0fd4608bdc607af6dd6edd72136df9606c4a6706479da720079582088",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/OddSign.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/RankOne.lean",
+      "sha256": "3dbd747c78882b1399436e1b268782c2ab2537cea691a8cba713b62e61069f20",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/RankOne.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/Spectral.lean",
+      "sha256": "a905ed3a34412c4a1770f10635968b21bf9368a6155ac762271be9f0822c8573",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/Spectral.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3/Uniqueness.lean",
+      "sha256": "71ce0c510d0420b0dd008588a6b9dab532148220a8a988fbc1a683f01ba5e058",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3/Uniqueness.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer3Conditional.lean",
+      "sha256": "a958723145f1e2498a22d60617be5ed24c43515fba2993aa1e959534742836ba",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer3Conditional.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer4.lean",
+      "sha256": "cbb49c0d4a2258caffb64efd77b98ff5c641e5d5ed897aa8c73a3d9819387f75",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer4.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer4/Defs.lean",
+      "sha256": "fd2051ad15467b2751a29d5fd7416aa4e28046859e4873bf63269ca9c098f4ae",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer4/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer4/EvenNumerator.lean",
+      "sha256": "714baa7e3e5c1daf8d5f2899c16d3cfa474222618d008842befe27b7aab85249",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer4/EvenNumerator.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer4/OddNumerator.lean",
+      "sha256": "d3b572e571f1448f8b56bbff79e4b9c2885ebe7a28042ad6a80271fee4c85941",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer4/OddNumerator.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer4/Sign.lean",
+      "sha256": "6b84e704a555f01c8fa2ff76f7f5004923324f77ef40de7d3f4723d48a62c59e",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer4/Sign.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer4/Total.lean",
+      "sha256": "7517adcb7df7fd05f4cfa4575b55f1c33e556b83493f55b0e3190ff479a5e042",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer4/Total.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer4/Weighted.lean",
+      "sha256": "83dfe06350a4cb4002944958dae2cb3cba1757faf7c2b01afcc373acccbdd291",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer4/Weighted.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5.lean",
+      "sha256": "d071a804b1e1bc790ea87f3eaf19413d77679df492378584f272e606a845fdc6",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Adapter.lean",
+      "sha256": "e2d49ce1f3e9cc3814dc5169243dbb7ac32a64abeaff19b2b2725ae8df801a8e",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Adapter.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Averaging.lean",
+      "sha256": "5fc10e6fa59b3d86c77b1357856aa12a831beb8e86369eab82f39f78e91a890d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Averaging.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/BlockAlgebra.lean",
+      "sha256": "01f414a8bee2b930d314c4350730a5b3fb607f466cce6e3ae850f1882c6787aa",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/BlockAlgebra.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Border.lean",
+      "sha256": "780ada5d04fe279bde7844f74a0e4a7809a3918a503f9f560c480940726bb8f8",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Border.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Charts.lean",
+      "sha256": "2e934da30e0e542f62ac46a534ae2b2bb9ed55d22a45bca6d73b9de2a8f805c5",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Charts.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Collision.lean",
+      "sha256": "1cd55b757a2aaf109e7e47ce6c2361d867cdc524fef148e452582792f98b33e3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Collision.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Defs.lean",
+      "sha256": "59d02b19f9294f5dd3f4bacf018ea6db55303b744c423381eef9c6b2b439b921",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Gauge.lean",
+      "sha256": "a4c503a920ee9c9f4040bc9c5e65aabd399b17afd232fd806547637f201e440f",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Gauge.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Minors.lean",
+      "sha256": "5b502aac55fe0195ffd63cbe56233fdc24370dcf75b47b6f97464beaabedbc4c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Minors.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/OddOptimization.lean",
+      "sha256": "0ab77fa624bf9e2bb247a36459c767e9d849af63081cabb8f99b2cddc5837fc3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/OddOptimization.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Optimization.lean",
+      "sha256": "5538faf98589881f30c609b0f299b722f718017039993bf5a3cbac1fe9da64de",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Optimization.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Reduction.lean",
+      "sha256": "33e26432c1db38272c654e784572ad583684009fe4d00e769afcfde17de33d7c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Reduction.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/RowSpace.lean",
+      "sha256": "d998712585725728eacc79142f3c7b0542273ba59e23e89623a3ffe93aa01ba8",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/RowSpace.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/Shift.lean",
+      "sha256": "329fd296713a6e7a327a7a0e5049d01257d976aa839b4ad7028117a16dcea2b5",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/Shift.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer5/ShiftMinors.lean",
+      "sha256": "b4ae8e1d317a3da43f4a0e5969f77b4ac3d727d001dec6443ee600c8d9d887b6",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer5/ShiftMinors.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6.lean",
+      "sha256": "39d3826cd68b7fed54e54881fe26964c6e7273fcacd80b34e1da00b994cdd2d3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Defs.lean",
+      "sha256": "25aaf036299b2114426fb0d7fb80a69c423f7a0ed1191f972eb3815bd32f7b61",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/EvenEigen.lean",
+      "sha256": "14b1b9d56c032bbcfde2c90478e75b7be5231ae048309b6b04b32ff22e92b9af",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/EvenEigen.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/EvenOrtho.lean",
+      "sha256": "6dfc3ea008c9015affd1f969577858a41609a95da2f1da81da815a13f8a54606",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/EvenOrtho.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Flagship.lean",
+      "sha256": "ef359232f6337584b360a21f2f17e60f34c409a335bd9e9ac33d4eca0956d41b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Flagship.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Frames.lean",
+      "sha256": "5c2c2eb151e1a281bca521a5afb48351851e31e8eea1e0b3bbb24110a959d166",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Frames.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Inner.lean",
+      "sha256": "db09aad7185f1ac44fcad9f8d66dd84de2a35ce9ddbe690ca8124a937a774bdc",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Inner.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/MinorConversion.lean",
+      "sha256": "118b40926a6ce093331329a8b7d2e6eba08ae56cf1675ebecebb9441300aa368",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/MinorConversion.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/MinorSquares.lean",
+      "sha256": "f8414b23a8b0037aaa98d6a02283ec2161c6a066dd238b54a8da5d6ae850ac63",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/MinorSquares.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/MinorTransform.lean",
+      "sha256": "6ca632145b72a28ace874aade38e2c91e57656c35005528d9ef8beac3a2548fd",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/MinorTransform.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/MinorVandermonde.lean",
+      "sha256": "f0092f4d3fd69988e49c21a2be642978cae76e01e1779ad74af0fef4094b2b8c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/MinorVandermonde.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Minors.lean",
+      "sha256": "0fdc5c3534b33dca9717edc7fe403c732223a60990a17aee2714c622c0ba8a6d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Minors.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Modes.lean",
+      "sha256": "07e0ec95a4a4d26d3c20d9822ab5220c90b92394ff1606614f0c4bb56342b873",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Modes.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/OddEigen.lean",
+      "sha256": "4200ec9c56bf9c94bab6b545f10a34d85f2239be6994d6b55c93c37d354d0266",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/OddEigen.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/OddModes.lean",
+      "sha256": "e6a774d1fc12d658174ce43ff36fab81bb93e6adc69903a5367e4da1332020b2",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/OddModes.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/OddOrtho.lean",
+      "sha256": "6548f64fd0f93b06a0dc70e9f378edccb013895dccf3f581e6e56a14f5ee7d29",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/OddOrtho.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Optimization.lean",
+      "sha256": "2cfe5a31a50f756e69323fe6c9132e6a5025230dbc697be89e9ce4a1eec902dc",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Optimization.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Order.lean",
+      "sha256": "adea7e252ebdae24ef7ecd4880605580b6ec258dee382c993e541c67c2f51903",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Order.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/PairAlgebra.lean",
+      "sha256": "3b99a6ec5c4848a02a38636eadd4f30215ce5a81bf6674c1f4f1eda86592ec0b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/PairAlgebra.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/PairPfaffian.lean",
+      "sha256": "2bd7427e9daaf249b0630be1ac0b7d1d31f327d663d7cac965503d8bfe2a2319",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/PairPfaffian.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Positivity.lean",
+      "sha256": "fc684f23f30853b65cc1703ce709eb02d0a47d50eff62ef4678ddc88792a045d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Positivity.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/RankOne.lean",
+      "sha256": "527f572eb4112ca2a0343419b2ba263d5ae2f8979f47335171faf2982eafe6ef",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/RankOne.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Signed.lean",
+      "sha256": "29c3f21ef5be656fdea5f8ff4d84b2eae0a97570791dc7d201ff190616de8a03",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Signed.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Top.lean",
+      "sha256": "947785136f6a94e0874e4d0f0b9ecccef592aa0c55ede1818f71742e173206d0",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Top.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Values.lean",
+      "sha256": "240c6b074c73ef324dec82865a4936e6c1af7e417f2b0e0e95e4908e26e8c65a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Values.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Waves.lean",
+      "sha256": "684c42f894e8bbe839bd9192091f2ea373e4d539ee94c85d45f93c766626c962",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Waves.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer6/Wrap.lean",
+      "sha256": "c0bbc696bbdea46ac1e17893d7d609bb202bc58553ac1be4a927bdf1db1207f1",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer6/Wrap.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7.lean",
+      "sha256": "7af8d3613e8f153f00618269a80ea50f4c1916754c61b1f479e039bd77ed5dee",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Characteristic.lean",
+      "sha256": "ca413cfa3040bf2d477253b99b95a79796cf35c4707b09c8a85f823a0ef96599",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Characteristic.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Defs.lean",
+      "sha256": "bb5621609f8838b0b6b6b1a4a7c5d4509839c8998e6e8f813f57a375a56edd00",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Gram.lean",
+      "sha256": "c8fe95d60858b50609c69bda0c09ffe182208da87d51cb2f4c97a5e702c10d94",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Gram.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Minors.lean",
+      "sha256": "c696b37fbcd5ac69f401793c55854390e4c77e60729f698617b6a4ffbac8bff3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Minors.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Permutation.lean",
+      "sha256": "58ca3c987bc6c5d5eb750556b56f417339e33ed7996958fbaa1435a13a42680c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Permutation.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Roots.lean",
+      "sha256": "a9a1dfaae706b21ded599ceae7b8f22fa3adefe352b9d46218cfe6fd68bab97b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Roots.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Substitution.lean",
+      "sha256": "b108ebadb66b28be3af2aa8392512c1f56135d988daa3925559c2fed78556477",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Substitution.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Top.lean",
+      "sha256": "6bcc16106f960ec814ca7d5265579baedcf1125acc7fa329e1b20f33024fd37f",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Top.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer7/Value.lean",
+      "sha256": "6a0677800694cc0928f564898761cad2cd1656f506b7ea92b0e6c0c07913beca",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer7/Value.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8.lean",
+      "sha256": "739e994c0753e70fa25c29ff8cf115ef126b163ee6dae96a28e03ffdb657e735",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/AttainingFamilies.lean",
+      "sha256": "10a614ee8f11d6691a3b75fc4cc9361cac3a1fdd2a82a9c6cabb11ef5e080a94",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/AttainingFamilies.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/BlockLift.lean",
+      "sha256": "11cf056514318f531e9067ce5b9e2bda43a88bf6c7d0a83c43c8c2dcafcb4500",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/BlockLift.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/BlockSplit.lean",
+      "sha256": "4458becc9fe012c008c0f57e1ba9e0264132c70e3e768b9c68bd061813bb2c11",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/BlockSplit.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/ComplexPairs.lean",
+      "sha256": "1486a154f15131b7df738fe5ad44149424befb7fe5d9fb2e89dd22eb018003b2",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/ComplexPairs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Complexification.lean",
+      "sha256": "05e9c7b2d55eaa16abb78b694f130212a25b5d1cd30555e1fb0deaf2e57b74cd",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Complexification.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/CompressionValues.lean",
+      "sha256": "c578c9e902f045bbb7fed08eb8f10724f5ac98f04baac3284134898bb312643d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/CompressionValues.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Conjugation.lean",
+      "sha256": "d0a2011d0acad94eb5ea8282b2db88802fd803f85191496b68d70c17f3e69031",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Conjugation.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Defs.lean",
+      "sha256": "15e46be54dd6ab7e4f525b625958be75795a26ac1081a523812788738ec1fee1",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/EigenSupport.lean",
+      "sha256": "727c16a8cf9ee256ff3622b243fe3033d4ed818a30d00f1c697fc446f46c9e55",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/EigenSupport.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Equality.lean",
+      "sha256": "1bd0c1a11c7f7aed1de55318bfcf2ef429917bf18df4af8c82dc54f1d8782855",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Equality.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/EqualityValues.lean",
+      "sha256": "c3bee1e1870f47e6e92ad71f1ba85dd8f8bb2d68dd31820294db3acef9aa04d7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/EqualityValues.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Evaluation.lean",
+      "sha256": "d0c13fd735734626b8e109c4653dffc53a1e90a035a958ece4a40883a7456b0c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Evaluation.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Hermitian.lean",
+      "sha256": "7d794e38248d2f8b26d46a566fef6f12592bc0e17ec06dc2b6f17e6dd82f5ef7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Hermitian.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Interlacing.lean",
+      "sha256": "9d95ecfdcd2cc3f4fa8041bb3e56bd2b7adc4779a55df8613762fca75da4cc19",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Interlacing.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Normal.lean",
+      "sha256": "98afc5e2a8e65abc26aeafba5411a208c74757290ac2b2642d1c1a542b64fa47",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Normal.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/NormalSpectrum.lean",
+      "sha256": "82a70acf227ee11623bddaecedfd840fbdbd70cb96d67d8c6476c81e3f4ccafa",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/NormalSpectrum.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Normalize.lean",
+      "sha256": "be40478d9c976a5b7f73c6f45df05dd36867411560e14096408df3032b3c5981",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Normalize.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/PairBounds.lean",
+      "sha256": "5ba838a4c17c70610b52280e4e2d20084e4ccc9c818c4dfb5f3f0688112eb446",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/PairBounds.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/PairCompression.lean",
+      "sha256": "fac3a6c9387cd5c8f65101023ad984b6421f9d960046adda2bc0cbe576d774ce",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/PairCompression.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/PairExtension.lean",
+      "sha256": "149c5991744b7bf912ff9346d9fabc3c4650f19d47b5585e1a03a5c4807d05c3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/PairExtension.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/PairSpectrum.lean",
+      "sha256": "ada3ddb9496a6424de4cac47543daf2f955709b5ab4d4605ea43c902d420f7ff",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/PairSpectrum.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/PairValues.lean",
+      "sha256": "e90857fdf7ff719deae9c48548dbda9d3483469c42d3be7284fffb1ed50cd6fe",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/PairValues.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/PlaneIdentification.lean",
+      "sha256": "8275fc07d13d32b774e869b2edd64a6d565d2e8fa9a7394d9110500e269dc3d0",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/PlaneIdentification.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/Projection.lean",
+      "sha256": "9b6eb8535fcb5208bee5b1710910d709c839eec8bc54cf03543a94ce00111245",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/Projection.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/SkewPair.lean",
+      "sha256": "601ab8af1a6912a3c4f0d020bed5802c2608e98cb583ae5cd52e2f167a0d324b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/SkewPair.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/SpectralIdentification.lean",
+      "sha256": "d080d470833b39a5d769cc1412aa8b0b34230e531abc44bdad7b1a0d80f9ba7a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/SpectralIdentification.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/TraceSaturation.lean",
+      "sha256": "46fd0afdd6c935908c34ab590e068def92792970077f0be9a6471a0a6dd41902",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/TraceSaturation.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/TwoFamilies.lean",
+      "sha256": "5ca5ba6dff5d57dd0cd497a3fdd305484f9b1a5c0e448c3dcaad026cac54b246",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/TwoFamilies.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/WirtingerRigid.lean",
+      "sha256": "61393c2540319b80fc4f0795848d143a6c3ed73c549a261b716cf48af2ff86e4",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/WirtingerRigid.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8/WirtingerValue.lean",
+      "sha256": "e0e25832c797a45b63103a04650968cbc2c8ad0019b7e794c649bd4bb9fbdd51",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8/WirtingerValue.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b.lean",
+      "sha256": "49752e71f6df38648ba19e836312376c98f521527670c837a32caf91c753b197",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Boundary.lean",
+      "sha256": "1a91e241c1e71081cf85fad732ff26da2a3ab7bcc0a7c580da28bf50bddd5fa4",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Boundary.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Defs.lean",
+      "sha256": "702d99bf72d452288bd1eb7a45e173525ece86bdead5985ee00ee83f0531bd13",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Defs.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/EvenValue.lean",
+      "sha256": "e81b1e8f22915a1031209391aaae02f7ecfe7ec5ef80cbf4a2db4580cd6e3ae3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/EvenValue.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Exterior.lean",
+      "sha256": "22f3c7ecf2bf20db7afff022b6cb6e752c92c069996535885344cadb6fee27f0",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Exterior.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Forms.lean",
+      "sha256": "8e1567231f94170c0453ca2a97d946fc4106eac7668c0e34f81bf0b8b44c0807",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Forms.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Geometry.lean",
+      "sha256": "d6e220338ee54a1ae351c936fbe65cf339d212ac3ef4ac9a08b88f233bef48c9",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Geometry.lean, comment edited for release"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/LineFrame.lean",
+      "sha256": "deaace329b98f84f705e41e432b250de6d2e76f0a56892f88f77874ce5c4d422",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/LineFrame.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/OddValue.lean",
+      "sha256": "5d1b151a323eaf0e450dd407d63ef865c476c75dc5bda926aec159d20a46376c",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/OddValue.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/PerpComass.lean",
+      "sha256": "ada7d8b55badd0b4c56d17af653322f1b0cc741bc3c429320ae282fbfe196917",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/PerpComass.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Projection.lean",
+      "sha256": "120a0126b2ceef60ae81aed1970146db6c3964b1e6c6da28f795e99304609752",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Projection.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Reduction.lean",
+      "sha256": "80fcd1e96fdb6abc83b98f5c500efab08519bbd6329182771f4bbac2d19d8d24",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Reduction.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Restriction.lean",
+      "sha256": "4681a609ee2871a9f25fdf083e21846b485589d8ca46e1d236604fa2788eb1c3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Restriction.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/Wedge.lean",
+      "sha256": "71eb0d52d7e0b7dc9f5c5a200278e862265c8c93bff6c8548c0a127e19cceef1",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/Wedge.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/WedgeEval.lean",
+      "sha256": "728fb3b97c2cdba61f4d7cce6e7336c663720a6d1dd9b4368fb84ac75be066f5",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/WedgeEval.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/WedgePower.lean",
+      "sha256": "0958360c499c929672aa9e202a5ab6561610f9d2c2a81fab178d610bed2a80ca",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/WedgePower.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/WedgeRigid.lean",
+      "sha256": "db23426ebb7ad883aad230bfb4967ce0846ed626a047aa95fee304b06b173b4d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/WedgeRigid.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/WedgeScale.lean",
+      "sha256": "c1322a9e2543b653fe6dad85d5020181c3119634520f5cd13dddde71193fe0fc",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/WedgeScale.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer8b/WedgeValue.lean",
+      "sha256": "b198b180c8819437f3db76a1b6f1e741f928e39c58da5634bf37160b2d3c9391",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer8b/WedgeValue.lean"
+    },
+    {
+      "path": "CyclicPoint/Layer9.lean",
+      "sha256": "b27d08fa6d4c774ad81b27123c3ba942c4898d07b53c0bc62ef6f81799dc5265",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:CyclicPoint/Layer9.lean"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:LICENSE"
+    },
+    {
+      "path": "PG/LinearAlgebra/Finite.lean",
+      "sha256": "1723dbe407ee582ccb66c1e890b1f8b4f3de5294a5e3a0ce92f0c6d11340797a",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Finite.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/FiniteDefs.lean",
+      "sha256": "55555d125b1778e8f5c91aa89a6110b35bdd8801ab7124b25233a3bd638ba81f",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/FiniteDefs.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Layer2.lean",
+      "sha256": "a66d65266e20c2752ef55edb0647ee86921a5f69b8e14b981705ce39940cfb3b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Layer2.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Layer2/Algebra.lean",
+      "sha256": "effd70912c0b4144b90d082555904d43e18dafb578c353c472c5565b6ca01f52",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Layer2/Algebra.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Layer2/Defs.lean",
+      "sha256": "5d4bcf01cc7e45a4b912a1fd93eb298284789930e3b7679e5bb2363e28814f0b",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Layer2/Defs.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Layer2/KernelDefs.lean",
+      "sha256": "42f876d4dfd05d868f91f054f3ed23bab49f1b432ef93514c995f72c7e753293",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Layer2/KernelDefs.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Layer2/Perron.lean",
+      "sha256": "2b10003ed56f2fe3797d2764331a708dddd2a13fde47d7f9109cfffc647a86a3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Layer2/Perron.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Layer2/Rayleigh.lean",
+      "sha256": "af757efdac2b9fa320e1cbea581249c70a32a6c6524946af258726910b1f0d51",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Layer2/Rayleigh.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian.lean",
+      "sha256": "1a05a43dbf9392b54d5680cf7857844c7a2afc54cdc1886f6615784741fdba15",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/Algebra.lean",
+      "sha256": "09f527d832d598adce0bad9717358c7fb99ffda323210f75859f8f6d44fecfe7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/Algebra.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/Basic.lean",
+      "sha256": "fa14bca5d7c42f04b183dd69285d68d487565f7d50b536096a73d02afdd881fa",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/Basic.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/Covariance.lean",
+      "sha256": "3650232b45de94d0d992f628ff8fedc1625812fa72c16cbefc1bbcc56e793273",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/Covariance.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/Form.lean",
+      "sha256": "0dfcc195ef1c09b3041894eea5fe34f15fd2017f95b53dd840e9a9c0bfbf5ab0",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/Form.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/Matching.lean",
+      "sha256": "864b3e48d10150b8dd356e029c5662b63841d30383813c704d2c7c46076490e7",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/Matching.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/MatchingDefs.lean",
+      "sha256": "2579e9d6ed31ddb75008c85200c455cee7a4e07284834e823141b8fffbe27cdf",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/MatchingDefs.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/Rectangular.lean",
+      "sha256": "2169dd45ff81f4e0963a533ad95c6a0904b52e1ccda2dba11671823705282b99",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/Rectangular.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/Sequence.lean",
+      "sha256": "3208dd980d69df6a52677e6ad8a9da213c7fe7e2a0cb60e5b16b1c48be3c87f6",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/Sequence.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/SequenceDefs.lean",
+      "sha256": "78dc8bd45ee2b1d284039d6474edbbc1c6644878b48bf02e8a1c65d8c20eb431",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/SequenceDefs.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/Pfaffian/Square.lean",
+      "sha256": "3dce4b7cc893530d961614b79729f3bd4b72928b4a37df8ca6f2ee05f2bf4fe3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/Pfaffian/Square.lean"
+    },
+    {
+      "path": "PG/LinearAlgebra/PfaffianDefs.lean",
+      "sha256": "d75c3b35dd7dee618a2e52407732f6f6add74ff62137edb453612f62225f231d",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:PG/LinearAlgebra/PfaffianDefs.lean"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "32f76ad8dc2a84805a5bceef6dc40179b7c251c06a71e731a870564360fa6b52",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:lake-manifest.json"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "62c2d9c0fc1ec4c67e151c11eff41ca004ef38e179cf9476c230406e6defedef",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:lean-toolchain"
+    },
+    {
+      "path": "verification/ExportDriver.lean",
+      "sha256": "2063f09591a1b1db02e017d2504a71927848bd75a298c76ce6279b7406e8adf2",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:verification/ExportDriver.lean"
+    },
+    {
+      "path": "verification/Layer7Controls.lean",
+      "sha256": "0e97de639b39c6f096ce1ae96e1425b4ec01f5e4b8116494f06e4b8907e2d7d3",
+      "origin": "cyclic source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:verification/Layer7Controls.lean"
+    },
+    {
+      "path": "TP/Defs.lean",
+      "sha256": "39aeb3e072b017e1aebf9983cd77c93658c92260761cdc45c32fb355e22ce49b",
+      "origin": "total positivity source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:TP/Defs.lean"
+    },
+    {
+      "path": "LGV/Quiver/Network.lean",
+      "sha256": "10d2ca7ad15d9d644ac15ad5868bd0f386de5481b9a8af4ae2bc5ab03799cbe4",
+      "origin": "total positivity source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:LGV/Quiver/Network.lean"
+    },
+    {
+      "path": "LGV/Ordered.lean",
+      "sha256": "8a41ccd430e7942b9c52dce5e294c78b825a03c210a1b50a553bbc7a3d819100",
+      "origin": "total positivity source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:LGV/Ordered.lean"
+    },
+    {
+      "path": "LGV/Finite.lean",
+      "sha256": "4f0f7099cbd461baadd1352573ef780ae22023f1b7ef2aed1ab3b109c8f7ff87",
+      "origin": "total positivity source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:LGV/Finite.lean"
+    },
+    {
+      "path": "LGV/Quiver/Path.lean",
+      "sha256": "78f64ed0951cc6cd06fe179b23478e56bbf2a147b7f479b7ad8af93d770132e0",
+      "origin": "total positivity source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:LGV/Quiver/Path.lean"
+    },
+    {
+      "path": "TP/CauchyBinet.lean",
+      "sha256": "d2b3437327ec0f3069634cfa28392ebb1dc5f0858d3f9d0df3878b792da27af9",
+      "origin": "total positivity source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:TP/CauchyBinet.lean"
+    },
+    {
+      "path": "LGV/LICENSE",
+      "sha256": "5c9817c129b98e7bb966bca028c43c19107102ef8e03fe799bffb4354f4ef015",
+      "origin": "total positivity source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:LGV/LICENSE"
+    },
+    {
+      "path": "LGV/PORT_NOTE.md",
+      "sha256": "c13c5ee8309bddfc59fb1756ed100f73b6644a73575114a5620498a2c0bb412d",
+      "origin": "total positivity source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:LGV/PORT_NOTE.md"
+    },
+    {
+      "path": "comparator.json",
+      "sha256": "5a1d8c45bf4ad387c805beb192477d0528cf21955af0f86b52ef2c3634493ead",
+      "origin": "configuration at 17796556ac86d22acc3ec42e7afd2610d0b14e8e; independent kernel enabled"
+    },
+    {
+      "path": "verification/CompareExports.lean",
+      "sha256": "0d89b2b2a66dfc74cc19a1c608be2813d2bebca8daef6a5d4e7c69a052024648",
+      "origin": "conj43 source at 17796556ac86d22acc3ec42e7afd2610d0b14e8e:verification/CompareExports.lean, comment edited for release"
+    },
+    {
+      "path": "Release.lean",
+      "sha256": "4e688cc585674627be7fc2b7c8979476d4459a43249a168cbc3d5f2d06616898",
+      "origin": "release preparation"
+    },
+    {
+      "path": "axioms.lean",
+      "sha256": "4e51016c42a9f0841e87eba49a93a3fd40eb68ecccf1794c08fa92b093f644f2",
+      "origin": "release preparation"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "04ff8530c48f6114593c808a27fc471b5e6fdfbb1dfeb683f368bbe00b717ff5",
+      "origin": "source configuration with standalone libraries"
+    }
+  ]
+}

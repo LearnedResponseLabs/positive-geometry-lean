@@ -1,0 +1,26 @@
+name = "LeanCyclicPoint"
+version = "0.2.0"
+defaultTargets = ["Release"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "79d0395a1825a6264ad5d269e35e60537518955e"
+
+[[lean_lib]]
+name = "CyclicPoint"
+
+[[lean_lib]]
+name = "PG"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "TP"
+
+[[lean_lib]]
+name = "LGV"
+
+[[lean_lib]]
+name = "Release"

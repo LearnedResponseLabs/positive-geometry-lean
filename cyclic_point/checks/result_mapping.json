@@ -1,0 +1,867 @@
+{
+  "plucker_participation_cyclic_point": {
+    "results": [
+      {
+        "label": "thm:main",
+        "status": "proved",
+        "statements": [
+          "CyclicPoint.Layer6.flagship",
+          "CyclicPoint.Layer6.karp_part",
+          "CyclicPoint.Layer6.cyclicValue_self"
+        ],
+        "groups": {
+          "CyclicPoint.Layer6.flagship": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_flagship",
+            "cyclic_point_layer_6_headline"
+          ],
+          "CyclicPoint.Layer6.karp_part": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_flagship"
+          ],
+          "CyclicPoint.Layer6.cyclicValue_self": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_flagship"
+          ]
+        }
+      },
+      {
+        "label": "prop:comass-reduction",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer8b.part_mul_gram",
+          "CyclicPoint.Layer8b.part_le_sq_comass",
+          "CyclicPoint.Layer8b.part_eq_sq_comass_iff"
+        ],
+        "groups": {
+          "CyclicPoint.Layer8b.part_mul_gram": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_reduction"
+          ],
+          "CyclicPoint.Layer8b.part_le_sq_comass": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_reduction"
+          ],
+          "CyclicPoint.Layer8b.part_eq_sq_comass_iff": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_reduction"
+          ]
+        }
+      },
+      {
+        "label": "lem:exterior-identities",
+        "status": "proved",
+        "statements": [
+          "CyclicPoint.Layer4.signMatrix_pf",
+          "CyclicPoint.Layer8b.allOnes_even_eq",
+          "CyclicPoint.Layer8b.allOnes_odd_eq"
+        ],
+        "groups": {
+          "CyclicPoint.Layer4.signMatrix_pf": [
+            "cyclic_point_layer_4",
+            "cyclic_point_layer_4__coefficients"
+          ],
+          "CyclicPoint.Layer8b.allOnes_even_eq": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_values"
+          ],
+          "CyclicPoint.Layer8b.allOnes_odd_eq": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_values"
+          ]
+        }
+      },
+      {
+        "label": "lem:spectrum-rn",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer6.evenFourier_orthonormal",
+          "CyclicPoint.Layer6.evenFourier_eigen",
+          "CyclicPoint.Layer6.evenPairs_order",
+          "CyclicPoint.Layer6.evenFourier_top"
+        ],
+        "groups": {
+          "CyclicPoint.Layer6.evenFourier_orthonormal": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ],
+          "CyclicPoint.Layer6.evenFourier_eigen": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ],
+          "CyclicPoint.Layer6.evenPairs_order": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ],
+          "CyclicPoint.Layer6.evenFourier_top": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ]
+        }
+      },
+      {
+        "label": "lem:spectrum-eta-perp",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer6.oddFourier_frame",
+          "CyclicPoint.Layer6.oddFourier_eigen",
+          "CyclicPoint.Layer6.oddPairs_order",
+          "CyclicPoint.Layer6.oddFourier_top"
+        ],
+        "groups": {
+          "CyclicPoint.Layer6.oddFourier_frame": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ],
+          "CyclicPoint.Layer6.oddFourier_eigen": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ],
+          "CyclicPoint.Layer6.oddPairs_order": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ],
+          "CyclicPoint.Layer6.oddFourier_top": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ]
+        }
+      },
+      {
+        "label": "lem:wirtinger",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer8.skewNormalForm_exists",
+          "CyclicPoint.Layer8.compression_interlacing",
+          "CyclicPoint.Layer8.interlacing_equality",
+          "CyclicPoint.Layer8.powerForm_eval",
+          "CyclicPoint.Layer8.wirtinger_value",
+          "CyclicPoint.Layer8.wirtinger_rigid"
+        ],
+        "groups": {
+          "CyclicPoint.Layer8.skewNormalForm_exists": [
+            "cyclic_point_layer_8a",
+            "cyclic_point_layer_8a_normal"
+          ],
+          "CyclicPoint.Layer8.compression_interlacing": [
+            "cyclic_point_layer_8a",
+            "cyclic_point_layer_8a_interlacing"
+          ],
+          "CyclicPoint.Layer8.interlacing_equality": [
+            "cyclic_point_layer_8a",
+            "cyclic_point_layer_8a_interlacing",
+            "cyclic_point_layer_8a_headline"
+          ],
+          "CyclicPoint.Layer8.powerForm_eval": [
+            "cyclic_point_layer_8a",
+            "cyclic_point_layer_8a_wirtinger",
+            "cyclic_point_layer_8a_wirtinger__powerForm_eval"
+          ],
+          "CyclicPoint.Layer8.wirtinger_value": [
+            "cyclic_point_layer_8a",
+            "cyclic_point_layer_8a_wirtinger"
+          ],
+          "CyclicPoint.Layer8.wirtinger_rigid": [
+            "cyclic_point_layer_8a",
+            "cyclic_point_layer_8a_wirtinger",
+            "cyclic_point_layer_8a_headline"
+          ]
+        }
+      },
+      {
+        "label": "rem:rigidity-clause",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer8.wirtinger_rigid",
+          "CyclicPoint.Layer6.evenPairs_order",
+          "CyclicPoint.Layer6.oddPairs_order"
+        ],
+        "groups": {
+          "CyclicPoint.Layer8.wirtinger_rigid": [
+            "cyclic_point_layer_8a",
+            "cyclic_point_layer_8a_wirtinger",
+            "cyclic_point_layer_8a_headline"
+          ],
+          "CyclicPoint.Layer6.evenPairs_order": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ],
+          "CyclicPoint.Layer6.oddPairs_order": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_spectrum"
+          ]
+        }
+      },
+      {
+        "label": "lem:wedge-line",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer8b.wedgeOne_eval",
+          "CyclicPoint.Layer8b.wedge_line_comass",
+          "CyclicPoint.Layer8b.wedge_line_rigid",
+          "CyclicPoint.Layer8b.wedge_eta_comass",
+          "CyclicPoint.Layer8b.wedge_powerForm_perp"
+        ],
+        "groups": {
+          "CyclicPoint.Layer8b.wedgeOne_eval": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_wedge"
+          ],
+          "CyclicPoint.Layer8b.wedge_line_comass": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_wedge"
+          ],
+          "CyclicPoint.Layer8b.wedge_line_rigid": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_wedge",
+            "cyclic_point_layer_8b_headline"
+          ],
+          "CyclicPoint.Layer8b.wedge_eta_comass": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_wedge"
+          ],
+          "CyclicPoint.Layer8b.wedge_powerForm_perp": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_wedge"
+          ]
+        }
+      },
+      {
+        "label": "prop:comass-values",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer8b.comass_allOnes_even",
+          "CyclicPoint.Layer8b.comass_allOnes_odd"
+        ],
+        "groups": {
+          "CyclicPoint.Layer8b.comass_allOnes_even": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_values",
+            "cyclic_point_layer_8b_headline"
+          ],
+          "CyclicPoint.Layer8b.comass_allOnes_odd": [
+            "cyclic_point_layer_8b",
+            "cyclic_point_layer_8b_values",
+            "cyclic_point_layer_8b_headline"
+          ]
+        }
+      },
+      {
+        "label": "cor:signed-oriented-planes",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer6.flagship_bound",
+          "CyclicPoint.Layer6.flagship_equality"
+        ],
+        "groups": {
+          "CyclicPoint.Layer6.flagship_bound": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_flagship"
+          ],
+          "CyclicPoint.Layer6.flagship_equality": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_flagship"
+          ]
+        }
+      },
+      {
+        "label": "lem:fourier-minors",
+        "status": "proved in part",
+        "statements": [
+          "CyclicPoint.Layer6.karp_even_frame",
+          "CyclicPoint.Layer6.karp_odd_frame",
+          "CyclicPoint.Layer6.karp_minor",
+          "CyclicPoint.Layer6.karp_positive",
+          "CyclicPoint.Layer6.karp_twistedShift"
+        ],
+        "groups": {
+          "CyclicPoint.Layer6.karp_even_frame": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_values"
+          ],
+          "CyclicPoint.Layer6.karp_odd_frame": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_values"
+          ],
+          "CyclicPoint.Layer6.karp_minor": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_witness"
+          ],
+          "CyclicPoint.Layer6.karp_positive": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_witness"
+          ],
+          "CyclicPoint.Layer6.karp_twistedShift": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_witness"
+          ]
+        }
+      },
+      {
+        "label": "cor:uniqueness",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer6.flagship",
+          "CyclicPoint.Layer6.flagship_equality"
+        ],
+        "groups": {
+          "CyclicPoint.Layer6.flagship": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_flagship",
+            "cyclic_point_layer_6_headline"
+          ],
+          "CyclicPoint.Layer6.flagship_equality": [
+            "cyclic_point_layer_6",
+            "cyclic_point_layer_6_flagship"
+          ]
+        }
+      },
+      {
+        "label": "cor:tnn",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer9.nonneg_bound_equality",
+          "CyclicPoint.Layer9.nonneg_boundary_strict",
+          "CyclicPoint.Layer9.zero_minor_strict"
+        ],
+        "groups": {
+          "CyclicPoint.Layer9.nonneg_bound_equality": [
+            "cyclic_point_layer_9_nonnegative"
+          ],
+          "CyclicPoint.Layer9.nonneg_boundary_strict": [
+            "cyclic_point_layer_9_nonnegative"
+          ],
+          "CyclicPoint.Layer9.zero_minor_strict": [
+            "cyclic_point_layer_9_nonnegative"
+          ]
+        }
+      }
+    ]
+  },
+  "regular_cyclic_point_boundary": {
+    "results": [
+      {
+        "label": "thm:main",
+        "status": "not formalized",
+        "statements": [],
+        "groups": {}
+      },
+      {
+        "label": "thm:weighted-positivity",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer3.evenExistence",
+          "CyclicPoint.Layer3.evenPositivity",
+          "CyclicPoint.Layer3.oddExistence",
+          "CyclicPoint.Layer3.oddPositivity",
+          "CyclicPoint.Layer3.topEigenspace_unique"
+        ],
+        "groups": {
+          "CyclicPoint.Layer3.evenExistence": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_even_exist"
+          ],
+          "CyclicPoint.Layer3.evenPositivity": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_even_sign"
+          ],
+          "CyclicPoint.Layer3.oddExistence": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_odd_exist"
+          ],
+          "CyclicPoint.Layer3.oddPositivity": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_odd_sign"
+          ],
+          "CyclicPoint.Layer3.topEigenspace_unique": [
+            "cyclic_point_layer_3"
+          ]
+        }
+      },
+      {
+        "label": "thm:collision",
+        "status": "proved in part",
+        "statements": [
+          "CyclicPoint.Layer5.collisionCell_iff",
+          "CyclicPoint.Layer5.collision",
+          "CyclicPoint.Layer5.collision_seam",
+          "CyclicPoint.Layer5.collision_fixed",
+          "CyclicPoint.Layer5.collision_clean",
+          "CyclicPoint.Layer5.collision_even",
+          "CyclicPoint.Layer5.collision_odd"
+        ],
+        "groups": {
+          "CyclicPoint.Layer5.collisionCell_iff": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_support"
+          ],
+          "CyclicPoint.Layer5.collision": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly",
+            "cyclic_point_layer_5__collision"
+          ],
+          "CyclicPoint.Layer5.collision_seam": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly",
+            "cyclic_point_layer_5__collision_seam"
+          ],
+          "CyclicPoint.Layer5.collision_fixed": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ],
+          "CyclicPoint.Layer5.collision_clean": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ],
+          "CyclicPoint.Layer5.collision_even": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ],
+          "CyclicPoint.Layer5.collision_odd": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ]
+        }
+      },
+      {
+        "label": "thm:value",
+        "status": "proved in part",
+        "statements": [
+          "CyclicPoint.AllRank.collision_multiset",
+          "CyclicPoint.Layer5.collision_even",
+          "CyclicPoint.Layer5.collision_odd",
+          "CyclicPoint.Layer7.rank_two_value",
+          "CyclicPoint.AllRank.rank_three_value"
+        ],
+        "groups": {
+          "CyclicPoint.AllRank.collision_multiset": [
+            "cyclic_point_allrank",
+            "cyclic_point_allrank_value",
+            "cyclic_point_allrank_headline"
+          ],
+          "CyclicPoint.Layer5.collision_even": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ],
+          "CyclicPoint.Layer5.collision_odd": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ],
+          "CyclicPoint.Layer7.rank_two_value": [
+            "cyclic_point_layer_7_value",
+            "cyclic_point_layer_7_headline",
+            "cyclic_point_layer_7"
+          ],
+          "CyclicPoint.AllRank.rank_three_value": [
+            "cyclic_point_allrank",
+            "cyclic_point_allrank_value"
+          ]
+        }
+      },
+      {
+        "label": "lem:Ginv",
+        "status": "proved in part",
+        "statements": [
+          "CyclicPoint.Layer5.part_twistedShift",
+          "CyclicPoint.Layer5.samePlane_twistedShift",
+          "CyclicPoint.Layer5.twistedShift_iterate"
+        ],
+        "groups": {
+          "CyclicPoint.Layer5.part_twistedShift": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ],
+          "CyclicPoint.Layer5.samePlane_twistedShift": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ],
+          "CyclicPoint.Layer5.twistedShift_iterate": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ]
+        }
+      },
+      {
+        "label": "rem:attainment",
+        "status": "proved in part",
+        "statements": [
+          "CyclicPoint.Layer5.collision",
+          "CyclicPoint.Layer5.collision_clean"
+        ],
+        "groups": {
+          "CyclicPoint.Layer5.collision": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly",
+            "cyclic_point_layer_5__collision"
+          ],
+          "CyclicPoint.Layer5.collision_clean": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ]
+        }
+      },
+      {
+        "label": "prop:clean",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "PG.cleanBound",
+          "PG.uniformPart",
+          "CyclicPoint.cleanRepresentative",
+          "CyclicPoint.cleanRepresentativeBound",
+          "CyclicPoint.Layer5.samePlane_of_plucker"
+        ],
+        "groups": {
+          "PG.cleanBound": [
+            "cyclic_point_layer_0"
+          ],
+          "PG.uniformPart": [
+            "cyclic_point_layer_0"
+          ],
+          "CyclicPoint.cleanRepresentative": [
+            "cyclic_point_layer_0"
+          ],
+          "CyclicPoint.cleanRepresentativeBound": [
+            "cyclic_point_layer_0"
+          ],
+          "CyclicPoint.Layer5.samePlane_of_plucker": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_weighted"
+          ]
+        }
+      },
+      {
+        "label": "prop:reduction",
+        "status": "proved in part",
+        "statements": [
+          "PG.varianceIdentity",
+          "PG.averaging",
+          "CyclicPoint.Layer5.collision_minor",
+          "CyclicPoint.Layer5.blockAveraging",
+          "CyclicPoint.Layer5.unreduce_part"
+        ],
+        "groups": {
+          "PG.varianceIdentity": [
+            "cyclic_point_layer_0"
+          ],
+          "PG.averaging": [
+            "cyclic_point_layer_0"
+          ],
+          "CyclicPoint.Layer5.collision_minor": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_support"
+          ],
+          "CyclicPoint.Layer5.blockAveraging": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_support"
+          ],
+          "CyclicPoint.Layer5.unreduce_part": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_support"
+          ]
+        }
+      },
+      {
+        "label": "thm:unique",
+        "status": "proved in part",
+        "statements": [
+          "CyclicPoint.Layer5.adjacent_collision",
+          "CyclicPoint.Layer5.collision_fixed",
+          "CyclicPoint.Layer5.weighted_even",
+          "CyclicPoint.Layer5.weighted_odd"
+        ],
+        "groups": {
+          "CyclicPoint.Layer5.adjacent_collision": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly",
+            "cyclic_point_layer_5__adjacent_collision"
+          ],
+          "CyclicPoint.Layer5.collision_fixed": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_assembly"
+          ],
+          "CyclicPoint.Layer5.weighted_even": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_weighted"
+          ],
+          "CyclicPoint.Layer5.weighted_odd": [
+            "cyclic_point_layer_5",
+            "cyclic_point_layer_5_weighted"
+          ]
+        }
+      },
+      {
+        "label": "rem:positivity",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer3.evenExistence",
+          "CyclicPoint.Layer3.evenPositivity",
+          "CyclicPoint.Layer3.oddExistence",
+          "CyclicPoint.Layer3.oddPositivity"
+        ],
+        "groups": {
+          "CyclicPoint.Layer3.evenExistence": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_even_exist"
+          ],
+          "CyclicPoint.Layer3.evenPositivity": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_even_sign"
+          ],
+          "CyclicPoint.Layer3.oddExistence": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_odd_exist"
+          ],
+          "CyclicPoint.Layer3.oddPositivity": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_odd_sign"
+          ]
+        }
+      },
+      {
+        "label": "prop:positivity-k2",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer3.evenPositivity"
+        ],
+        "groups": {
+          "CyclicPoint.Layer3.evenPositivity": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_even_sign"
+          ]
+        }
+      },
+      {
+        "label": "prop:positivity-k3",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer3.oddPositivity"
+        ],
+        "groups": {
+          "CyclicPoint.Layer3.oddPositivity": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_odd_sign"
+          ]
+        }
+      },
+      {
+        "label": "prop:positivity-even",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer3.evenPositivity",
+          "CyclicPoint.Layer1.disjointEven",
+          "CyclicPoint.Layer1.tieIdentity",
+          "CyclicPoint.Layer1.evenNonnegative",
+          "CyclicPoint.Layer1.strictEdge",
+          "CyclicPoint.Layer1.exchangeConnected",
+          "CyclicPoint.Layer3.compound_gram_top_bound"
+        ],
+        "groups": {
+          "CyclicPoint.Layer3.evenPositivity": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_even_sign"
+          ],
+          "CyclicPoint.Layer1.disjointEven": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer1.tieIdentity": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer1.evenNonnegative": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer1.strictEdge": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer1.exchangeConnected": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer3.compound_gram_top_bound": [
+            "cyclic_point_layer_3b_spectral"
+          ]
+        }
+      },
+      {
+        "label": "prop:positivity-odd",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer3.oddPositivity",
+          "CyclicPoint.Layer1.contractionCoordinates",
+          "CyclicPoint.Layer1.projectionElimination",
+          "CyclicPoint.Layer1.oddFactorization",
+          "CyclicPoint.Layer1.oddNonnegative",
+          "CyclicPoint.Layer1.oddStrictEdge",
+          "CyclicPoint.Layer3.det_rankOne_update",
+          "CyclicPoint.Layer3.compound_rankOne_update"
+        ],
+        "groups": {
+          "CyclicPoint.Layer3.oddPositivity": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_odd_sign"
+          ],
+          "CyclicPoint.Layer1.contractionCoordinates": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer1.projectionElimination": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer1.oddFactorization": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer1.oddNonnegative": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer1.oddStrictEdge": [
+            "cyclic_point_layer_1"
+          ],
+          "CyclicPoint.Layer3.det_rankOne_update": [
+            "cyclic_point_layer_3b_rankone"
+          ],
+          "CyclicPoint.Layer3.compound_rankOne_update": [
+            "cyclic_point_layer_3b_rankone"
+          ]
+        }
+      },
+      {
+        "label": "lem:simple",
+        "status": "not formalized as stated",
+        "statements": [
+          "CyclicPoint.Layer3.evenExistence",
+          "CyclicPoint.Layer3.oddExistence"
+        ],
+        "groups": {
+          "CyclicPoint.Layer3.evenExistence": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_even_exist"
+          ],
+          "CyclicPoint.Layer3.oddExistence": [
+            "cyclic_point_layer_3",
+            "cyclic_point_layer_3b_odd_exist"
+          ]
+        }
+      },
+      {
+        "label": "rem:discrete",
+        "status": "not formalized",
+        "statements": [],
+        "groups": {}
+      },
+      {
+        "label": "rem:value",
+        "status": "proved in part",
+        "statements": [
+          "CyclicPoint.Layer7.rank_two_value",
+          "CyclicPoint.Layer7.rank_two_multiset"
+        ],
+        "groups": {
+          "CyclicPoint.Layer7.rank_two_value": [
+            "cyclic_point_layer_7_value",
+            "cyclic_point_layer_7_headline",
+            "cyclic_point_layer_7"
+          ],
+          "CyclicPoint.Layer7.rank_two_multiset": [
+            "cyclic_point_layer_7_value",
+            "cyclic_point_layer_7"
+          ]
+        }
+      },
+      {
+        "label": "prop:k2value",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.Layer7.charpoly_weightedSign",
+          "CyclicPoint.Layer7.charpoly_sizes",
+          "CyclicPoint.Layer7.rankTwo_top",
+          "CyclicPoint.Layer7.rank_two_value",
+          "CyclicPoint.Layer7.rank_two_multiset",
+          "CyclicPoint.Layer7.rankTwoPoly_roots"
+        ],
+        "groups": {
+          "CyclicPoint.Layer7.charpoly_weightedSign": [
+            "cyclic_point_layer_7_algebra",
+            "cyclic_point_layer_7"
+          ],
+          "CyclicPoint.Layer7.charpoly_sizes": [
+            "cyclic_point_layer_7_algebra",
+            "cyclic_point_layer_7"
+          ],
+          "CyclicPoint.Layer7.rankTwo_top": [
+            "cyclic_point_layer_7_roots",
+            "cyclic_point_layer_7"
+          ],
+          "CyclicPoint.Layer7.rank_two_value": [
+            "cyclic_point_layer_7_value",
+            "cyclic_point_layer_7_headline",
+            "cyclic_point_layer_7"
+          ],
+          "CyclicPoint.Layer7.rank_two_multiset": [
+            "cyclic_point_layer_7_value",
+            "cyclic_point_layer_7"
+          ],
+          "CyclicPoint.Layer7.rankTwoPoly_roots": [
+            "cyclic_point_layer_7_roots",
+            "cyclic_point_layer_7"
+          ]
+        }
+      },
+      {
+        "label": "prop:oddcharpoly",
+        "status": "proved in a different form",
+        "statements": [
+          "CyclicPoint.AllRank.charpoly_compressed_pos",
+          "CyclicPoint.AllRank.charpoly_gram_compressed"
+        ],
+        "groups": {
+          "CyclicPoint.AllRank.charpoly_compressed_pos": [
+            "cyclic_point_allrank",
+            "cyclic_point_allrank_odd"
+          ],
+          "CyclicPoint.AllRank.charpoly_gram_compressed": [
+            "cyclic_point_allrank",
+            "cyclic_point_allrank_odd"
+          ]
+        }
+      },
+      {
+        "label": "lem:location",
+        "status": "not formalized",
+        "statements": [],
+        "groups": {}
+      },
+      {
+        "label": "cor:k3value",
+        "status": "proved under stated hypotheses",
+        "statements": [
+          "CyclicPoint.AllRank.oddRootPoly_perm",
+          "CyclicPoint.AllRank.rank_three_value",
+          "CyclicPoint.AllRank.oddRootPoly_ones"
+        ],
+        "groups": {
+          "CyclicPoint.AllRank.oddRootPoly_perm": [
+            "cyclic_point_allrank",
+            "cyclic_point_allrank_odd"
+          ],
+          "CyclicPoint.AllRank.rank_three_value": [
+            "cyclic_point_allrank",
+            "cyclic_point_allrank_value"
+          ],
+          "CyclicPoint.AllRank.oddRootPoly_ones": [
+            "cyclic_point_allrank",
+            "cyclic_point_allrank_value"
+          ]
+        }
+      },
+      {
+        "label": "cor:qminus1",
+        "status": "not formalized",
+        "statements": [],
+        "groups": {}
+      },
+      {
+        "label": "cor:clean-iff",
+        "status": "not formalized",
+        "statements": [],
+        "groups": {}
+      }
+    ]
+  }
+}
