@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "date": "2026-12-05",
+  "fresh_local_modules": 133,
+  "axiom_roots": 61,
+  "comparison_groups": [
+    {
+      "key": "luce_tier1",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "79f0eb3939b19946d0645aea2c72b50f6a972b5eb5293a4b1fbb363f84dfdb7c",
+        "solution": "3ecd631d36a19ee34861e4431f5fc49ca04b4a03c3c47a9bb1f9cf9e6e7272aa"
+      }
+    },
+    {
+      "key": "luce_tier2",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "9940765b70e5354e2a4e5d6e324f4445442115c83352af2c9b141e998d7f2a3c",
+        "solution": "14c21d8bdcf57981f16671f24859625316b2c6671f29ba7fdfb8584e53f9ee18"
+      }
+    },
+    {
+      "key": "luce_tier3",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "6ca09d0dc0adfdd29897a6d9c1405b649ffda7f8e191493b358e87e2907aedfd",
+        "solution": "5fdf1f61073baca9456e89362e94bcf05fcd62e0894b0af9bb245be04451d887"
+      }
+    },
+    {
+      "key": "luce_twopaths_initial_law",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "ccc0499d78c1444341a4a7a2321371c381883cef3470d14e1cb6a9a73140efdf",
+        "solution": "ee36f83c56423af9407ada326d1ab094cc963b0d91727a63c28367e3d9c8425b"
+      }
+    },
+    {
+      "key": "luce_twopaths_exposure",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "7a9c8b5f4fb8b62677d446f0e0544469e03706cc6ae06f87edfb077884ed3c34",
+        "solution": "64fb1cd2ff4ec97bbe5c2ea27dbc24d2941055e49863a90115410ae2d154dd4d"
+      }
+    },
+    {
+      "key": "luce_twopaths_marked_paths",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "2d6bddc6c815041f545acc752888d34f252cbd7a5534601f3c0e697a6d403cd3",
+        "solution": "ed9a1dba8cf9b9ff745869a4bcabac22d8dc97cf6282b44739fe58b5875df1ce"
+      }
+    },
+    {
+      "key": "luce_twopaths_exceptional_events",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "bd0ecb346454e460580972d209b8e4eb67e54e31e92fcd26ac49160123e570e6",
+        "solution": "b3815e79f363cbfc08d28c24734b5ab494f51db097480287677cc6be4f25de55"
+      }
+    },
+    {
+      "key": "luce_twopaths_finite_core",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "283e54b091f67f787d6c85d915bb617e7641c8cc8119f29d4b9dacba28d7825c",
+        "solution": "391100e79088942bf74e31615eb4e97f74434b4ba2b46a9aafee35a35b518c9b"
+      }
+    },
+    {
+      "key": "luce_twopaths_assembly",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "79acb5ef538fefd6a322b77ccc1e5a8a75c945a87c9232e6ddff614e41ec1e2c",
+        "solution": "63611a634ee84d593337d2b48292a99cd086e1caa7a05e98c26b51fb6fd0a58e"
+      }
+    },
+    {
+      "key": "luce_corner",
+      "passed": true,
+      "default_accepts": true,
+      "nanoda_accepts": true,
+      "export_sha256": {
+        "challenge": "ed008b480ca319a1dd3e8a9645732cb2d317bc93854b1fd08a9789493b80e32d",
+        "solution": "a37e66ebaff2a5b93602b8fb1dd43ee0e1c10496ed2ea73a091f5ab5075e8946"
+      }
+    }
+  ],
+  "refusal_controls": [
+    {
+      "control": "sorry",
+      "passed": true
+    },
+    {
+      "control": "statement",
+      "passed": true
+    },
+    {
+      "control": "missing_nanoda",
+      "passed": true
+    },
+    {
+      "control": "definition",
+      "passed": true
+    },
+    {
+      "control": "two_paths_shadow",
+      "passed": true
+    }
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "seconds": 1927.886848152004,
+  "toolchain": "leanprover/lean4:v4.33.0-rc1",
+  "dependency_revisions": {
+    "mathlib": "79d0395a1825a6264ad5d269e35e60537518955e",
+    "plausible": "b1c4a69a7e247ab7df20460212001673d74f08c0",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "importGraph": "18a90119a5d316358fde6c86e0ca24e59212e32c",
+    "proofwidgets": "b1436dc749e722c9920036b52cdc43b3451d0b69",
+    "aesop": "57d3325be72a842920813bcb40f96a6f7393c185",
+    "Qq": "ee41917ae11d38479fb8fb24745f7ca4bf0a784d",
+    "batteries": "31a49105f960721073a9adfc82b261f5d0f2ce1e",
+    "Cli": "da07ca808b6718cb2aed14dba154e5a08b8f8ecf"
+  },
+  "dependencies_rebuilt_from_source": false,
+  "checking_tools": {
+    "comparator_revision": "c3903e1ed0148a32cd39510707c632dc4d265514",
+    "lean4export_revision": "af5aa64bb914c3c2c781f378088dbd38acf4f804",
+    "nanoda": {
+      "revision": "3a2407216ee84a75f9e1aead6803d0578be06ae7",
+      "version": "0.4.19",
+      "binary_sha256": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5",
+      "scope": "Existing binary, not rebuilt in release preparation"
+    }
+  },
+  "verification_method": "Fresh offline local compilation, axiom inventory, export correspondence, default Lean kernel and nanoda.",
+  "reference_correspondence": {
+    "selected_solution_exports": 10,
+    "all_solution_exports_byte_identical": true,
+    "challenge_exports_byte_identical": 9,
+    "challenge_exports_exact_semantic_comparison": 1,
+    "qualification": "One reference challenge differs only in two source-location arguments of a deliberate placeholder proof; selected statement types and definition bodies match. The portable run exports match all twenty previously accepted candidate exports byte for byte."
+  },
+  "trusted_inputs": "Prebuilt dependency objects and checking tools. This run did not independently rebuild those dependencies.",
+  "limits": "One CPU, 10 GiB service memory/no swap, 80 service tasks, six-hour service deadline; 30 minutes per call. Ordinary trusted-code execution, not hostile-code isolation.",
+  "coverage": "18 full numbered cycles statements: 8 outright and 10 from explicit premises; additionally Proposition 9.2(b). No new premise is discharged by packaging."
+}

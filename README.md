@@ -12,6 +12,8 @@ proofs against them. The papers' results are proof candidates pending external r
 | [`conj43/`](conj43/) | *Galashin's Conjecture 4.3 via a convex gradient* ([10.5281/zenodo.23676807](https://doi.org/10.5281/zenodo.23676807)) | 123 frozen statements, all proved: the combinatorial and analytic steps of the argument, the paper's lemmas of the window induction and the component reduction, an interface with Lean transcriptions of Galashin's definitions, and the main theorem in a conditional form | 0.1.0, 2026-10-26; archived as [10.5281/zenodo.23676891](https://doi.org/10.5281/zenodo.23676891) |
 | [`cyclic_point/`](cyclic_point/) | *The regular cyclic point maximizes Plücker participation on the positive Grassmannian* ([paper page](https://learnedresponselabs.github.io/papers/plucker_participation_cyclic_point.html)), and a companion paper on collision cells, to follow | 193 theorem names in 68 comparison configurations, all proved: the conclusions listed in the paper's appendix | 0.2.0, 2026-11-24; not yet archived |
 
+| [`luce/`](luce/) | *Cycles of Luce Permutations Along a Temperature Path* and *Total Variation and Excedances of Luce Permutations Along a Temperature Path* | 62 Lean statement definitions; 18 full cycles statements proved (8 outright, 10 from stated premises), plus Proposition 9.2(b); 61 verification roots in 10 dual-kernel groups | 0.4.0, 2026-12-05; not yet archived |
+
 More projects will be added here over the coming weeks, each in a folder of its own: the total-positivity library that
 `conj43` and `cyclic_point` draw on, and the general-cell dimer route. [`CHANGELOG.md`](CHANGELOG.md) records every addition.
 
@@ -28,7 +30,7 @@ More projects will be added here over the coming weeks, each in a folder of its 
   edition for `conj43` is at
   [learnedresponselabs.github.io/editions/clh/](https://learnedresponselabs.github.io/editions/clh/), and the one for
   `cyclic_point` at [learnedresponselabs.github.io/editions/cpf/](https://learnedresponselabs.github.io/editions/cpf/)
-  (internal certification pending).
+  (internal certification pending). The [Luce edition](https://learnedresponselabs.github.io/editions/luce/) presents all 58 numbered cycles statements, with explicit formal-coverage qualifications.
 
 How the work is produced and reviewed is described on the program's
 [About page](https://learnedresponselabs.github.io/about.html).
@@ -45,5 +47,6 @@ Code is under Apache-2.0 (`LICENSE`); documentation and retained reports are und
 `RIGHTS.md` lists the sources it vendors: `conj43` includes four files of Per Alexandersson's LeanLGV (Apache-2.0), in
 `conj43/lean/LGV/`.
 
-To cite a project, cite its paper and the archive DOI of the version you used; both are in the table above. Version
-0.2.0 is not yet archived: until it is, cite its release tag, as `CITATION.cff` says.
+To cite a project, cite its paper and the archive DOI of the version you used; both are in the table above. Versions 0.2.0 and 0.4.0 are not yet archived: until they are, cite the release tag used, as `CITATION.cff` says.
+
+For Luce, see [Reproducing the Lean checks](luce/VERIFYING.md).

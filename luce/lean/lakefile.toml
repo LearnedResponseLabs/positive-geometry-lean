@@ -1,0 +1,15 @@
+name = "lean_luce"
+version = "0.1.0"
+defaultTargets = ["LuceCycles"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "79d0395a1825a6264ad5d269e35e60537518955e"
+
+[[lean_lib]]
+name = "LuceCycles"
+globs = ["LuceCycles", "LuceCycles.+"]
+
+[[lean_lib]]
+name = "Challenge"

@@ -1,0 +1,327 @@
+{
+  "luce_tier1": {
+    "challenge_module": "Challenge.Tier1",
+    "solution_module": "LuceCycles.Tier1.Proofs",
+    "theorem_names": [
+      "LuceCycles.Tier1.lem_bernoulli_holds",
+      "LuceCycles.Tier1.lem_centring_holds",
+      "LuceCycles.Tier1.thm_micro_of_scale",
+      "LuceCycles.Tier1.cor_window_of_scale",
+      "LuceCycles.Tier1.cor_pd_regime_of",
+      "LuceCycles.Tier1.thm_largest_a_of_tail"
+    ],
+    "definition_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true,
+    "claim_boundary": "The listed proof declarations are checked against their stated types; cited premises remain assumptions."
+  },
+  "luce_tier2": {
+    "challenge_module": "Challenge.Tier2",
+    "solution_module": "LuceCycles.Tier2.Proofs",
+    "target_names": [
+      "LuceCycles.Tier2.lem_block_holds",
+      "LuceCycles.Tier2.lem_holdback_holds",
+      "LuceCycles.Tier2.lem_final_holds",
+      "LuceCycles.Tier2.lem_switch_holds",
+      "LuceCycles.Tier2.lem_block_witness",
+      "LuceCycles.Tier2.lem_holdback_witness",
+      "LuceCycles.Tier2.lem_final_witness",
+      "LuceCycles.Tier2.lem_switch_witness"
+    ],
+    "theorem_names": [
+      "LuceCycles.Tier2.lem_block_holds",
+      "LuceCycles.Tier2.lem_holdback_holds",
+      "LuceCycles.Tier2.lem_final_holds",
+      "LuceCycles.Tier2.lem_switch_holds",
+      "LuceCycles.Tier2.lem_block_witness",
+      "LuceCycles.Tier2.lem_holdback_witness",
+      "LuceCycles.Tier2.lem_final_witness",
+      "LuceCycles.Tier2.lem_switch_witness"
+    ],
+    "definition_names": [
+      "LuceCycles.Tier2.lem_block_hypotheses",
+      "LuceCycles.Tier2.lem_holdback_hypotheses",
+      "LuceCycles.Tier2.lem_final_hypotheses",
+      "LuceCycles.Tier2.lem_switch_hypotheses"
+    ],
+    "refuted_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true
+  },
+  "luce_tier3": {
+    "challenge_module": "Challenge.Tier3",
+    "solution_module": "LuceCycles.Tier3.Proofs",
+    "target_names": [
+      "LuceCycles.Tier3.lem_multiswitch_holds",
+      "LuceCycles.Tier3.lem_multiswitch_witness",
+      "LuceCycles.Tier3.thm_largest_of",
+      "LuceCycles.Tier3.thm_scale_of",
+      "LuceCycles.Tier3.thm_odd_of_prop_odd",
+      "LuceCycles.Tier3.prop_corner_of_final",
+      "LuceCycles.Tier3.thm_tail_of",
+      "LuceCycles.Tier3.cor_odd_tail_of",
+      "LuceCycles.Tier3.prop_odd_b_of_comparison",
+      "LuceCycles.Tier3.thm_nodust_of_bound"
+    ],
+    "theorem_names": [
+      "LuceCycles.Tier3.lem_multiswitch_holds",
+      "LuceCycles.Tier3.lem_multiswitch_witness",
+      "LuceCycles.Tier3.thm_largest_of",
+      "LuceCycles.Tier3.thm_scale_of",
+      "LuceCycles.Tier3.thm_odd_of_prop_odd",
+      "LuceCycles.Tier3.prop_corner_of_final",
+      "LuceCycles.Tier3.thm_tail_of",
+      "LuceCycles.Tier3.cor_odd_tail_of",
+      "LuceCycles.Tier3.prop_odd_b_of_comparison",
+      "LuceCycles.Tier3.thm_nodust_of_bound"
+    ],
+    "definition_names": [
+      "LuceCycles.Tier3.prop_odd_b",
+      "LuceCycles.Tier3.lem_multiswitch_hypotheses"
+    ],
+    "refuted_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true
+  },
+  "luce_twopaths_initial_law": {
+    "challenge_module": "Challenge.TwoPaths",
+    "solution_module": "LuceCycles.Verification.TwoPaths",
+    "target_names": [
+      "LuceCycles.TwoPaths.deadline_fibres_of",
+      "LuceCycles.TwoPaths.chance_eq_sum_fibres",
+      "LuceCycles.TwoPaths.two_paths_asymptotics"
+    ],
+    "theorem_names": [
+      "LuceCycles.TwoPaths.deadline_fibres_of",
+      "LuceCycles.TwoPaths.chance_eq_sum_fibres",
+      "LuceCycles.TwoPaths.two_paths_asymptotics"
+    ],
+    "definition_names": [
+      "LuceCycles.TwoPaths.DeadlineFibresOf",
+      "LuceCycles.TwoPaths.ChanceEqSumFibres",
+      "LuceCycles.TwoPaths.TwoPathsAsymptotics"
+    ],
+    "refuted_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true
+  },
+  "luce_twopaths_exposure": {
+    "challenge_module": "Challenge.TwoPaths",
+    "solution_module": "LuceCycles.Verification.TwoPaths",
+    "target_names": [
+      "LuceCycles.TwoPaths.schedule_consistency",
+      "LuceCycles.TwoPaths.good_intervals_order",
+      "LuceCycles.TwoPaths.window_node_law",
+      "LuceCycles.TwoPaths.window_tests_observable",
+      "LuceCycles.TwoPaths.query_uniformity",
+      "LuceCycles.TwoPaths.specified_answer_bound",
+      "LuceCycles.TwoPaths.singleton_answer_bound",
+      "LuceCycles.TwoPaths.avoidance_bound",
+      "LuceCycles.TwoPaths.padded_lower_bound",
+      "LuceCycles.TwoPaths.conditional_chain",
+      "LuceCycles.TwoPaths.opportunity_sum",
+      "LuceCycles.TwoPaths.first_stop_partition"
+    ],
+    "theorem_names": [
+      "LuceCycles.TwoPaths.schedule_consistency",
+      "LuceCycles.TwoPaths.good_intervals_order",
+      "LuceCycles.TwoPaths.window_node_law",
+      "LuceCycles.TwoPaths.window_tests_observable",
+      "LuceCycles.TwoPaths.query_uniformity",
+      "LuceCycles.TwoPaths.specified_answer_bound",
+      "LuceCycles.TwoPaths.singleton_answer_bound",
+      "LuceCycles.TwoPaths.avoidance_bound",
+      "LuceCycles.TwoPaths.padded_lower_bound",
+      "LuceCycles.TwoPaths.conditional_chain",
+      "LuceCycles.TwoPaths.opportunity_sum",
+      "LuceCycles.TwoPaths.first_stop_partition"
+    ],
+    "definition_names": [
+      "LuceCycles.TwoPaths.ScheduleConsistency",
+      "LuceCycles.TwoPaths.GoodIntervalsOrder",
+      "LuceCycles.TwoPaths.WindowNodeLaw",
+      "LuceCycles.TwoPaths.WindowTestsObservable",
+      "LuceCycles.TwoPaths.QueryUniformity",
+      "LuceCycles.TwoPaths.SpecifiedAnswerBound",
+      "LuceCycles.TwoPaths.SingletonAnswerBound",
+      "LuceCycles.TwoPaths.AvoidanceBound",
+      "LuceCycles.TwoPaths.PaddedLowerBound",
+      "LuceCycles.TwoPaths.ConditionalChain",
+      "LuceCycles.TwoPaths.OpportunitySum",
+      "LuceCycles.TwoPaths.FirstStopPartition"
+    ],
+    "refuted_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  },
+  "luce_twopaths_marked_paths": {
+    "challenge_module": "Challenge.TwoPaths",
+    "solution_module": "LuceCycles.Verification.TwoPaths",
+    "target_names": [
+      "LuceCycles.TwoPaths.head_tail_update",
+      "LuceCycles.TwoPaths.marked_incoming_geometry",
+      "LuceCycles.TwoPaths.not_same_cycle_of_closed_singleton",
+      "LuceCycles.TwoPaths.closure_before_merger",
+      "LuceCycles.TwoPaths.switch_half",
+      "LuceCycles.TwoPaths.merger_needs_opportunity",
+      "LuceCycles.TwoPaths.jumps_le",
+      "LuceCycles.TwoPaths.successes_le_incidences",
+      "LuceCycles.TwoPaths.live_primary_head_count",
+      "LuceCycles.TwoPaths.ending_switch_fast_first",
+      "LuceCycles.TwoPaths.fast_last_prescriptions",
+      "LuceCycles.TwoPaths.ending_switch_fast_last"
+    ],
+    "theorem_names": [
+      "LuceCycles.TwoPaths.head_tail_update",
+      "LuceCycles.TwoPaths.marked_incoming_geometry",
+      "LuceCycles.TwoPaths.not_same_cycle_of_closed_singleton",
+      "LuceCycles.TwoPaths.closure_before_merger",
+      "LuceCycles.TwoPaths.switch_half",
+      "LuceCycles.TwoPaths.merger_needs_opportunity",
+      "LuceCycles.TwoPaths.jumps_le",
+      "LuceCycles.TwoPaths.successes_le_incidences",
+      "LuceCycles.TwoPaths.live_primary_head_count",
+      "LuceCycles.TwoPaths.ending_switch_fast_first",
+      "LuceCycles.TwoPaths.fast_last_prescriptions",
+      "LuceCycles.TwoPaths.ending_switch_fast_last"
+    ],
+    "definition_names": [
+      "LuceCycles.TwoPaths.HeadTailUpdate",
+      "LuceCycles.TwoPaths.MarkedIncomingGeometry",
+      "LuceCycles.TwoPaths.NotSameCycleOfClosedSingleton",
+      "LuceCycles.TwoPaths.ClosureBeforeMerger",
+      "LuceCycles.TwoPaths.SwitchHalf",
+      "LuceCycles.TwoPaths.MergerNeedsOpportunity",
+      "LuceCycles.TwoPaths.JumpsLe",
+      "LuceCycles.TwoPaths.SuccessesLeIncidences",
+      "LuceCycles.TwoPaths.LivePrimaryHeadCount",
+      "LuceCycles.TwoPaths.EndingSwitchFastFirst",
+      "LuceCycles.TwoPaths.FastLastPrescriptions",
+      "LuceCycles.TwoPaths.EndingSwitchFastLast"
+    ],
+    "refuted_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true
+  },
+  "luce_twopaths_exceptional_events": {
+    "challenge_module": "Challenge.TwoPaths",
+    "solution_module": "LuceCycles.Verification.TwoPaths",
+    "target_names": [
+      "LuceCycles.TwoPaths.schedule_guard_of_supply",
+      "LuceCycles.TwoPaths.tests_pass_of_good",
+      "LuceCycles.TwoPaths.good_starts_markov"
+    ],
+    "theorem_names": [
+      "LuceCycles.TwoPaths.schedule_guard_of_supply",
+      "LuceCycles.TwoPaths.tests_pass_of_good",
+      "LuceCycles.TwoPaths.good_starts_markov"
+    ],
+    "definition_names": [
+      "LuceCycles.TwoPaths.ScheduleGuardOfSupply",
+      "LuceCycles.TwoPaths.TestsPassOfGood",
+      "LuceCycles.TwoPaths.GoodStartsMarkov"
+    ],
+    "refuted_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true
+  },
+  "luce_twopaths_finite_core": {
+    "challenge_module": "Challenge.TwoPaths",
+    "solution_module": "LuceCycles.Verification.TwoPaths",
+    "target_names": [
+      "LuceCycles.TwoPaths.live_interval_answer_bound",
+      "LuceCycles.TwoPaths.good_interval_conditional",
+      "LuceCycles.TwoPaths.good_intervals_chain",
+      "LuceCycles.TwoPaths.finite_core"
+    ],
+    "theorem_names": [
+      "LuceCycles.TwoPaths.live_interval_answer_bound",
+      "LuceCycles.TwoPaths.good_interval_conditional",
+      "LuceCycles.TwoPaths.good_intervals_chain",
+      "LuceCycles.TwoPaths.finite_core"
+    ],
+    "definition_names": [
+      "LuceCycles.TwoPaths.LiveIntervalAnswerBound",
+      "LuceCycles.TwoPaths.GoodIntervalConditional",
+      "LuceCycles.TwoPaths.GoodIntervalsChain",
+      "LuceCycles.TwoPaths.FiniteCore"
+    ],
+    "refuted_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true
+  },
+  "luce_twopaths_assembly": {
+    "challenge_module": "Challenge.TwoPaths",
+    "solution_module": "LuceCycles.Verification.TwoPaths",
+    "target_names": [
+      "LuceCycles.TwoPaths.two_paths_core",
+      "LuceCycles.TwoPaths.lem_twopaths_of"
+    ],
+    "theorem_names": [
+      "LuceCycles.TwoPaths.two_paths_core",
+      "LuceCycles.TwoPaths.lem_twopaths_of"
+    ],
+    "definition_names": [
+      "LuceCycles.TwoPaths.TwoPathsCore",
+      "LuceCycles.TwoPaths.LemTwoPathsOf",
+      "LuceCycles.Statements.lem_deadlines",
+      "LuceCycles.Statements.lem_supply",
+      "LuceCycles.Statements.lem_twopaths"
+    ],
+    "refuted_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "enable_nanoda": true
+  },
+  "luce_corner": {
+    "challenge_module": "Challenge.Corner",
+    "solution_module": "LuceCycles.Verification.Corner",
+    "theorem_names": [
+      "LuceCycles.Verification.prop_corner_holds"
+    ],
+    "definition_names": [
+      "LuceCycles.Statements.prop_corner"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "enable_nanoda": true
+  }
+}

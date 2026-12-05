@@ -1,0 +1,902 @@
+{
+  "paper_results": 63,
+  "lean_statements": 62,
+  "results": [
+    {
+      "id": "thm-scale",
+      "label": "thm:scale",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.1",
+      "title": "Cycle scale",
+      "lean_name": "LuceCycles.Statements.thm_scale",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier3.thm_scale_of",
+      "antecedents": [
+        "lem-bounded-spectrum",
+        "lem-bands",
+        "lem-forward",
+        "lem-comparison",
+        "lem-fixed-width"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier3.thm_scale_of"
+      ]
+    },
+    {
+      "id": "thm-pd",
+      "label": "thm:pd",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.2",
+      "title": "Poisson–Dirichlet side",
+      "lean_name": "LuceCycles.Statements.thm_pd",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "thm-micro",
+      "label": "thm:micro",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.3",
+      "title": "Microscopic side",
+      "lean_name": "LuceCycles.Statements.thm_micro",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier1.thm_micro_of_scale",
+      "antecedents": [
+        "thm-scale"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier1.thm_micro_of_scale"
+      ]
+    },
+    {
+      "id": "thm-odd",
+      "label": "thm:odd",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.4",
+      "title": "Odd cycles with the fast labels last",
+      "lean_name": "LuceCycles.Statements.thm_odd",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier3.thm_odd_of_prop_odd",
+      "antecedents": [
+        "prop-odd"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier3.thm_odd_of_prop_odd"
+      ]
+    },
+    {
+      "id": "thm-parity",
+      "label": "thm:parity",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.5",
+      "title": "Parity limits with the fast labels last",
+      "lean_name": "LuceCycles.Statements.thm_parity",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "cor-odd-tail",
+      "label": "cor:odd-tail",
+      "paper": "cycles",
+      "kind": "corollary",
+      "number": "2.6",
+      "title": "The odd mass",
+      "lean_name": "LuceCycles.Statements.cor_odd_tail",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier3.cor_odd_tail_of",
+      "antecedents": [
+        "lem-directional",
+        "lem-bounded-tails",
+        "lem-comparison",
+        "thm-parity"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier3.cor_odd_tail_of"
+      ]
+    },
+    {
+      "id": "cor-window",
+      "label": "cor:window",
+      "paper": "cycles",
+      "kind": "corollary",
+      "number": "2.7",
+      "title": "The critical window",
+      "lean_name": "LuceCycles.Statements.cor_window",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier1.cor_window_of_scale",
+      "antecedents": [
+        "thm-scale"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier1.cor_window_of_scale"
+      ]
+    },
+    {
+      "id": "thm-window",
+      "label": "thm:window",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.8",
+      "title": "No Poisson–Dirichlet limit in the window",
+      "lean_name": "LuceCycles.Statements.thm_window",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "cor-pd-regime",
+      "label": "cor:pd-regime",
+      "paper": "cycles",
+      "kind": "corollary",
+      "number": "2.9",
+      "title": "The Poisson–Dirichlet regime",
+      "lean_name": "LuceCycles.Statements.cor_pd_regime",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier1.cor_pd_regime_of",
+      "antecedents": [
+        "thm-pd",
+        "thm-micro",
+        "thm-window",
+        "prop-frozen"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier1.cor_pd_regime_of"
+      ]
+    },
+    {
+      "id": "thm-nodust",
+      "label": "thm:nodust",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.10",
+      "title": "No dust in the critical window",
+      "lean_name": "LuceCycles.Statements.thm_nodust",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier3.thm_nodust_of_bound",
+      "antecedents": [
+        "lem-nodust-bound"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier3.thm_nodust_of_bound"
+      ],
+      "formalization_note": "The Lean prefactor C and onset n0 may depend on the slope sequence and arrangement. The paper uses C_kappa; sequence-uniform prefactor dependence is not established by this formal statement."
+    },
+    {
+      "id": "thm-tail",
+      "label": "thm:tail",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.11",
+      "title": "Exponential tail",
+      "lean_name": "LuceCycles.Statements.thm_tail",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier3.thm_tail_of",
+      "antecedents": [
+        "lem-directional",
+        "lem-bounded-tails",
+        "lem-comparison"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier3.thm_tail_of"
+      ]
+    },
+    {
+      "id": "thm-largest",
+      "label": "thm:largest",
+      "paper": "cycles",
+      "kind": "theorem",
+      "number": "2.12",
+      "title": "The largest cycle above the threshold",
+      "lean_name": "LuceCycles.Statements.thm_largest",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.Tier3.thm_largest_of",
+      "antecedents": [
+        "thm-tail",
+        "lem-lb-bounded",
+        "lem-lb-w2"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier3.thm_largest_of"
+      ]
+    },
+    {
+      "id": "lem-exposure",
+      "label": "lem:exposure",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "3.1",
+      "title": "Exposure",
+      "lean_name": "LuceCycles.Statements.lem_exposure",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-bernoulli",
+      "label": "lem:bernoulli",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "3.3",
+      "title": "",
+      "lean_name": "LuceCycles.Statements.lem_bernoulli",
+      "status": "proved outright",
+      "proof_term": "LuceCycles.Tier1.lem_bernoulli_holds",
+      "antecedents": [],
+      "verification_roots": [
+        "LuceCycles.Tier1.lem_bernoulli_holds"
+      ]
+    },
+    {
+      "id": "lem-centring",
+      "label": "lem:centring",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "3.4",
+      "title": "Rank centring",
+      "lean_name": "LuceCycles.Statements.lem_centring",
+      "status": "proved outright",
+      "proof_term": "LuceCycles.Tier1.lem_centring_holds",
+      "antecedents": [],
+      "verification_roots": [
+        "LuceCycles.Tier1.lem_centring_holds"
+      ]
+    },
+    {
+      "id": "prop-lag",
+      "label": "prop:lag",
+      "paper": "cycles",
+      "kind": "proposition",
+      "number": "3.5",
+      "title": "",
+      "lean_name": "LuceCycles.Statements.prop_lag",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-cond-assign",
+      "label": "lem:cond-assign",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "4.1",
+      "title": "Conditional assignments",
+      "lean_name": "LuceCycles.Statements.lem_cond_assign",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-block",
+      "label": "lem:block",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "4.2",
+      "title": "Completing a block with external paths",
+      "lean_name": "LuceCycles.Statements.lem_block",
+      "status": "proved outright",
+      "proof_term": "LuceCycles.Tier2.lem_block_holds",
+      "antecedents": [],
+      "verification_roots": [
+        "LuceCycles.Tier2.lem_block_holds"
+      ]
+    },
+    {
+      "id": "lem-holdback",
+      "label": "lem:holdback",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "4.3",
+      "title": "Holding back slots",
+      "lean_name": "LuceCycles.Statements.lem_holdback",
+      "status": "proved outright",
+      "proof_term": "LuceCycles.Tier2.lem_holdback_holds",
+      "antecedents": [],
+      "verification_roots": [
+        "LuceCycles.Tier2.lem_holdback_holds"
+      ]
+    },
+    {
+      "id": "lem-final",
+      "label": "lem:final",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "4.4",
+      "title": "The final matching",
+      "lean_name": "LuceCycles.Statements.lem_final",
+      "status": "proved outright",
+      "proof_term": "LuceCycles.Tier2.lem_final_holds",
+      "antecedents": [],
+      "verification_roots": [
+        "LuceCycles.Tier2.lem_final_holds"
+      ]
+    },
+    {
+      "id": "lem-weighted",
+      "label": "lem:weighted",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "4.5",
+      "title": "Weighted uniform completion",
+      "lean_name": "LuceCycles.Statements.lem_weighted",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-bins",
+      "label": "lem:bins",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "5.1",
+      "title": "Bin estimates",
+      "lean_name": "LuceCycles.Statements.lem_bins",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-external",
+      "label": "lem:external",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "5.2",
+      "title": "Abundant external slots",
+      "lean_name": "LuceCycles.Statements.lem_external",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "prop-central",
+      "label": "prop:central",
+      "paper": "cycles",
+      "kind": "proposition",
+      "number": "5.3",
+      "title": "",
+      "lean_name": "LuceCycles.Statements.prop_central",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-holes",
+      "label": "lem:holes",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "6.1",
+      "title": "Conditional hole assignments",
+      "lean_name": "LuceCycles.Statements.lem_holes",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-encounters",
+      "label": "lem:encounters",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "6.2",
+      "title": "Encounters with a new vertex",
+      "lean_name": "LuceCycles.Statements.lem_encounters",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-irregular",
+      "label": "lem:irregular",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "6.3",
+      "title": "Frequency of irregular steps",
+      "lean_name": "LuceCycles.Statements.lem_irregular",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-forward",
+      "label": "lem:forward",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "6.4",
+      "title": "Forward survival, fast first",
+      "lean_name": "LuceCycles.Statements.lem_forward",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-bounded-spectrum",
+      "label": "lem:bounded-spectrum",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "7.1",
+      "title": "Bounded spectrum",
+      "lean_name": "LuceCycles.Statements.lem_bounded_spectrum",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-bands",
+      "label": "lem:bands",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "7.2",
+      "title": "Local bands",
+      "lean_name": "LuceCycles.Statements.lem_bands",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-twocolour",
+      "label": "lem:twocolour",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "8.1",
+      "title": "The two-colour law",
+      "lean_name": "LuceCycles.Statements.lem_twocolour",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-comparison",
+      "label": "lem:comparison",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "8.2",
+      "title": "Comparison with the two-colour law",
+      "lean_name": "LuceCycles.Statements.lem_comparison",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-fixed-width",
+      "label": "lem:fixed-width",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "9.1",
+      "title": "Fixed-width upper bounds",
+      "lean_name": "LuceCycles.Statements.lem_fixed_width",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "prop-odd",
+      "label": "prop:odd",
+      "paper": "cycles",
+      "kind": "proposition",
+      "number": "9.2",
+      "title": "",
+      "lean_name": "LuceCycles.Statements.prop_odd",
+      "status": "partially proved",
+      "proof_term": "LuceCycles.Tier3.prop_odd_b_of_comparison",
+      "antecedents": [
+        "lem-comparison"
+      ],
+      "verification_roots": [
+        "LuceCycles.Tier3.prop_odd_b_of_comparison"
+      ],
+      "part": "b"
+    },
+    {
+      "id": "prop-corner",
+      "label": "prop:corner",
+      "paper": "cycles",
+      "kind": "proposition",
+      "number": "9.3",
+      "title": "",
+      "lean_name": "LuceCycles.Statements.prop_corner",
+      "status": "proved outright",
+      "proof_term": "LuceCycles.Tier3.prop_corner_of_final LuceCycles.Tier2.lem_final_holds",
+      "antecedents": [],
+      "verification_roots": [
+        "LuceCycles.Verification.prop_corner_holds"
+      ]
+    },
+    {
+      "id": "lem-deadlines",
+      "label": "lem:deadlines",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.1",
+      "title": "Matching with deadlines",
+      "lean_name": "LuceCycles.Statements.lem_deadlines",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-switch",
+      "label": "lem:switch",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.2",
+      "title": "The exact switch",
+      "lean_name": "LuceCycles.Statements.lem_switch",
+      "status": "proved outright",
+      "proof_term": "LuceCycles.Tier2.lem_switch_holds",
+      "antecedents": [],
+      "verification_roots": [
+        "LuceCycles.Tier2.lem_switch_holds"
+      ]
+    },
+    {
+      "id": "lem-multiswitch",
+      "label": "lem:multiswitch",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.3",
+      "title": "Several eligible paths",
+      "lean_name": "LuceCycles.Statements.lem_multiswitch",
+      "status": "proved outright",
+      "proof_term": "LuceCycles.Tier3.lem_multiswitch_holds",
+      "antecedents": [],
+      "verification_roots": [
+        "LuceCycles.Tier3.lem_multiswitch_holds"
+      ]
+    },
+    {
+      "id": "lem-clocks",
+      "label": "lem:clocks",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.4",
+      "title": "Clock estimates",
+      "lean_name": "LuceCycles.Statements.lem_clocks",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-supply",
+      "label": "lem:supply",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.5",
+      "title": "Supply of singletons",
+      "lean_name": "LuceCycles.Statements.lem_supply",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-twopaths",
+      "label": "lem:twopaths",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.6",
+      "title": "Two marked paths",
+      "lean_name": "LuceCycles.Statements.lem_twopaths",
+      "status": "derived from stated premises",
+      "proof_term": "LuceCycles.TwoPaths.lem_twopaths_of",
+      "antecedents": [
+        "lem-deadlines",
+        "lem-supply"
+      ],
+      "verification_roots": [
+        "LuceCycles.TwoPaths.lem_twopaths_of"
+      ]
+    },
+    {
+      "id": "prop-nocut",
+      "label": "prop:nocut",
+      "paper": "cycles",
+      "kind": "proposition",
+      "number": "10.7",
+      "title": "",
+      "lean_name": "LuceCycles.Statements.prop_nocut",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-nodust-completion",
+      "label": "lem:nodust-completion",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.8",
+      "title": "Weighted completion",
+      "lean_name": "LuceCycles.Statements.lem_nodust_completion",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-nodust-parts",
+      "label": "lem:nodust-parts",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.9",
+      "title": "Completing matching parts",
+      "lean_name": "LuceCycles.Statements.lem_nodust_parts",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-nodust-holdback",
+      "label": "lem:nodust-holdback",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.10",
+      "title": "Holding back, with other parts unexposed",
+      "lean_name": "LuceCycles.Statements.lem_nodust_holdback",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-nodust-external",
+      "label": "lem:nodust-external",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.11",
+      "title": "External slots in a region",
+      "lean_name": "LuceCycles.Statements.lem_nodust_external",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-nodust-residual",
+      "label": "lem:nodust-residual",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.12",
+      "title": "Reduction to residual matchings",
+      "lean_name": "LuceCycles.Statements.lem_nodust_residual",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-nodust-bound",
+      "label": "lem:nodust-bound",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "10.13",
+      "title": "The dust bound",
+      "lean_name": "LuceCycles.Statements.lem_nodust_bound",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-freq",
+      "label": "lem:freq",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "11.1",
+      "title": "Exponential frequency bound",
+      "lean_name": "LuceCycles.Statements.lem_freq",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-directional",
+      "label": "lem:directional",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "11.2",
+      "title": "Directional tails",
+      "lean_name": "LuceCycles.Statements.lem_directional",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-bounded-tails",
+      "label": "lem:bounded-tails",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "11.3",
+      "title": "Exponential tails at bounded width",
+      "lean_name": "LuceCycles.Statements.lem_bounded_tails",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "prop-frozen",
+      "label": "prop:frozen",
+      "paper": "cycles",
+      "kind": "proposition",
+      "number": "11.4",
+      "title": "The frozen side",
+      "lean_name": "LuceCycles.Statements.prop_frozen",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-lb-bounded",
+      "label": "lem:lb-bounded",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "11.5",
+      "title": "Logarithmic lower bound at bounded width",
+      "lean_name": "LuceCycles.Statements.lem_lb_bounded",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-local",
+      "label": "lem:local",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "11.6",
+      "title": "Local comparison",
+      "lean_name": "LuceCycles.Statements.lem_local",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "lem-lb-w2",
+      "label": "lem:lb-w2",
+      "paper": "cycles",
+      "kind": "lemma",
+      "number": "11.7",
+      "title": "Order $d^{-2}$",
+      "lean_name": "LuceCycles.Statements.lem_lb_w2",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "hyp-local",
+      "label": "hyp:local",
+      "paper": "cycles",
+      "kind": "hypothesis",
+      "number": "11.8",
+      "title": "Local long cycles",
+      "lean_name": "LuceCycles.Statements.hyp_local",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "prop-reduction",
+      "label": "prop:reduction",
+      "paper": "cycles",
+      "kind": "proposition",
+      "number": "11.9",
+      "title": "",
+      "lean_name": "LuceCycles.Statements.prop_reduction",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "conj-largest",
+      "label": "conj:largest",
+      "paper": "cycles",
+      "kind": "conjecture",
+      "number": "11.10",
+      "title": "Largest-cycle lower bound",
+      "lean_name": "LuceCycles.Statements.conj_largest",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "thm-tv",
+      "label": "thm:tv",
+      "paper": "tv_excedances",
+      "kind": "theorem",
+      "number": "2.1",
+      "title": "Total-variation profile",
+      "lean_name": "LuceCycles.Statements.thm_tv",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "prop-mallows-tv",
+      "label": "prop:mallows-tv",
+      "paper": "tv_excedances",
+      "kind": "proposition",
+      "number": "2.2",
+      "title": "Mallows",
+      "lean_name": "LuceCycles.Statements.prop_mallows_tv",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "thm-exc",
+      "label": "thm:exc",
+      "paper": "tv_excedances",
+      "kind": "theorem",
+      "number": "3.1",
+      "title": "Excedance profile",
+      "lean_name": "LuceCycles.Statements.thm_exc",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "prop-exc-zero",
+      "label": "prop:exc-zero",
+      "paper": "tv_excedances",
+      "kind": "proposition",
+      "number": "3.2",
+      "title": "The small-$d$ limit",
+      "lean_name": "LuceCycles.Statements.prop_exc_zero",
+      "status": "stated only",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    },
+    {
+      "id": "prop-fix",
+      "label": "prop:fix",
+      "paper": "tv_excedances",
+      "kind": "proposition",
+      "number": "3.5",
+      "title": "Fixed points with the fast labels last",
+      "lean_name": null,
+      "status": "not formalized",
+      "proof_term": null,
+      "antecedents": [],
+      "verification_roots": null
+    }
+  ]
+}

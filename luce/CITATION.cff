@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying papers and identify the source bundle by its manifest SHA-256."
+type: software
+title: "Luce permutations: formal statements and conditional proofs"
+authors:
+  - family-names: Guetz
+    given-names: Adam
+license: Apache-2.0
