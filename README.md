@@ -10,9 +10,9 @@ proofs against them. The papers' results are proof candidates pending external r
 | Folder | Paper | What is formalized | Version |
 |---|---|---|---|
 | [`conj43/`](conj43/) | *Galashin's Conjecture 4.3 via a convex gradient* ([10.5281/zenodo.23676807](https://doi.org/10.5281/zenodo.23676807)) | 123 frozen statements, all proved: the combinatorial and analytic steps of the argument, the paper's lemmas of the window induction and the component reduction, an interface with Lean transcriptions of Galashin's definitions, and the main theorem in a conditional form | 0.1.0, 2026-10-26; archived as [10.5281/zenodo.23676891](https://doi.org/10.5281/zenodo.23676891) |
-| [`cyclic_point/`](cyclic_point/) | *The regular cyclic point maximizes Plücker participation on the positive Grassmannian* ([paper page](https://learnedresponselabs.github.io/papers/plucker_participation_cyclic_point.html)), and a companion paper on collision cells, to follow | 193 theorem names in 68 comparison configurations, all proved: the conclusions listed in the paper's appendix | 0.2.0, 2026-11-24; not yet archived |
+| [`cyclic_point/`](cyclic_point/) | *The regular cyclic point maximizes Plücker participation on the positive Grassmannian* ([10.5281/zenodo.25026343](https://doi.org/10.5281/zenodo.25026343)), and a companion paper on collision cells, to follow | 193 theorem names in 68 comparison configurations, all proved: the conclusions listed in the paper's appendix | 0.2.0, 2026-11-24; archived as [10.5281/zenodo.25099104](https://doi.org/10.5281/zenodo.25099104) |
 
-| [`luce/`](luce/) | *Cycles of Luce Permutations Along a Temperature Path* and *Total Variation and Excedances of Luce Permutations Along a Temperature Path* | 62 Lean statement definitions; 18 full cycles statements proved (8 outright, 10 from stated premises), plus Proposition 9.2(b); 61 verification roots in 10 dual-kernel groups | 0.4.0, 2026-12-05; not yet archived |
+| [`luce/`](luce/) | *Cycles of Luce Permutations Along a Temperature Path* ([10.5281/zenodo.24910727](https://doi.org/10.5281/zenodo.24910727)) and *Total Variation and Excedances of Luce Permutations Along a Temperature Path* | 62 Lean statement definitions; 18 full cycles statements proved (8 outright, 10 from stated premises), plus Proposition 9.2(b); 61 verification roots in 10 dual-kernel groups | 0.4.0, 2026-12-05; archived as [10.5281/zenodo.25107936](https://doi.org/10.5281/zenodo.25107936) |
 
 More projects will be added here over the coming weeks, each in a folder of its own: the total-positivity library that
 `conj43` and `cyclic_point` draw on, and the general-cell dimer route. [`CHANGELOG.md`](CHANGELOG.md) records every addition.
@@ -47,6 +47,9 @@ Code is under Apache-2.0 (`LICENSE`); documentation and retained reports are und
 `RIGHTS.md` lists the sources it vendors: `conj43` includes four files of Per Alexandersson's LeanLGV (Apache-2.0), in
 `conj43/lean/LGV/`.
 
-To cite a project, cite its paper and the archive DOI of the version you used; both are in the table above. Versions 0.2.0 and 0.4.0 are not yet archived: until they are, cite the release tag used, as `CITATION.cff` says.
+To cite a project, cite its paper and the archive DOI of the version you used; both are in the table above. Each archive holds
+the whole repository at that version's tag. [10.5281/zenodo.25099103](https://doi.org/10.5281/zenodo.25099103) always resolves to
+the latest version; version 0.1.0 is the `conj43` source supplement,
+[10.5281/zenodo.23676891](https://doi.org/10.5281/zenodo.23676891).
 
 For Luce, see [Reproducing the Lean checks](luce/VERIFYING.md).

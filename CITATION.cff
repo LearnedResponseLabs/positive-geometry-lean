@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the version you used (its release tag), together with the paper of the project you used."
+message: "If you use this software, please cite the archived version you used (its Zenodo DOI), together with the paper of the project you used."
 type: software
 title: "positive-geometry-lean: positive geometry and Luce permutations"
 version: "0.4.0"
@@ -9,3 +9,17 @@ authors:
     affiliation: "Learned Response Labs"
 repository-code: "https://github.com/LearnedResponseLabs/positive-geometry-lean"
 license: Apache-2.0
+doi: 10.5281/zenodo.25107936
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25099103
+    description: "All versions (resolves to the latest)"
+  - type: doi
+    value: 10.5281/zenodo.25107936
+    description: "Version 0.4.0"
+  - type: doi
+    value: 10.5281/zenodo.25099104
+    description: "Version 0.2.0"
+  - type: doi
+    value: 10.5281/zenodo.23676891
+    description: "Version 0.1.0 (the conj43 source supplement)"

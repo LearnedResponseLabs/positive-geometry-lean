@@ -3,6 +3,14 @@
 This repository holds the Lean 4 formalizations of Learned Response Labs, one folder per project. This file records
 each addition, newest first. The papers' results are proof candidates pending external review.
 
+## Archive DOIs (2026-12-11)
+
+Versions 0.2.0 and 0.4.0 are now archived on Zenodo, each as the whole repository at its tag:
+[10.5281/zenodo.25099104](https://doi.org/10.5281/zenodo.25099104) and
+[10.5281/zenodo.25107936](https://doi.org/10.5281/zenodo.25107936); all versions:
+[10.5281/zenodo.25099103](https://doi.org/10.5281/zenodo.25099103). Version 0.1.0's `conj43` is archived as
+[10.5281/zenodo.23676891](https://doi.org/10.5281/zenodo.23676891). No code changed.
+
 ## 0.4.0 (2026-12-05): `luce`
 
 The formal library now includes the conditional derivation of Lemma 10.6 and its supporting TwoPaths development. Coverage is eighteen full numbered cycles statements: eight outright and ten from stated premises, plus Proposition 9.2(b). Lemma 10.6 assumes the Lean statements of Lemmas 10.1 and 10.5; the latter packages clock estimates with singleton supply. Both premises remain unproved.
