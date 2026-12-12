@@ -9,10 +9,11 @@ relaxedAutoImplicit = false
 weak.linter.mathlibStandardSet = true
 maxSynthPendingDepth = 3
 
+# Mathlib comes through PaperLib at the pinned revision (tag v4.36.0); see lake-manifest.json.
 [[require]]
-name = "mathlib"
-scope = "leanprover-community"
-rev = "v4.33.0-rc1"
+name = "PaperLib"
+git = "https://github.com/google-deepmind/formal-papers"
+rev = "e40841e338ca701766205118b02a9f4339ceef94"
 
 [[lean_lib]]
 name = "Conj43"
@@ -27,7 +28,7 @@ name = "LGV"
 name = "TP"
 
 [[lean_lib]]
-name = "TPAdapter"
+name = "TPLoops"
 
 [[lean_lib]]
-name = "TPLoops"
+name = "DimerRoute"

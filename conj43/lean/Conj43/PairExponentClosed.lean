@@ -1,6 +1,5 @@
 /-
-Conj43/PairExponentClosed.lean — the necklace-row exponent of a pair in closed form (reading-edition note for
-statement S19).
+Conj43/PairExponentClosed.lean — the necklace-row exponent of a pair in closed form.
 
 On necklace rows both misalignment terms of `pairExponent` vanish (`misUD_support_empty`, `misDU_support_empty`:
 the paper's eq:L1 and eq:L2), so only the crossing terms remain, and on a crossing t → h the exponent is −1 exactly on

@@ -18,12 +18,13 @@
       "Conj43.restrict_coloop_fixed",
       "Conj43.fixture_two_components"
     ],
+    "definition_names": [],
     "permitted_axioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "reduction_square": {
     "challenge_module": "Challenge.ReductionSquare",
@@ -31,11 +32,12 @@
     "theorem_names": [
       "Conj43.reduction_homeomorphism_iff"
     ],
+    "definition_names": [],
     "permitted_axioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   }
 }

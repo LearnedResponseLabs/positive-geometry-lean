@@ -8,6 +8,7 @@ import LGV.Ordered
 import LGV.Quiver.Path
 import Mathlib.Combinatorics.Quiver.Path.Vertices
 import Mathlib.Combinatorics.Quiver.Path.Weight
+import PaperLib.Combinatorics.Network.GesselViennot
 
 /-!
 # Finite ranked quiver networks
@@ -16,6 +17,12 @@ This file turns a finite quiver with a strictly decreasing vertex rank into the
 abstract finite path network used by `LGV.Finite`. It also defines the standard
 vertex-disjointness relation and records the path-weight algebra used by a
 tail swap.
+
+PaperLib rebase, stage C6: `VertexDisjoint` and `SignedVertexDisjoint` are TauCeti's
+`AreVertexDisjoint` and `IsNonIntersecting` for the arrow family `fun x y => x ⟶ y` of the quiver,
+under the old names. Each equals its former definition (frozen as
+`TP.Old.LGV.RankedQuiverNetwork.X` in `TP/Old/C6Defs.lean`; `X_eq_old` in `TP/C6DefsEqOld.lean`);
+the former bodies are the lemmas `X_eq_old_body` below.
 -/
 
 namespace LGV
@@ -90,14 +97,22 @@ def vertexFinset [DecidableEq V] {a b : V}
     x ∈ vertexFinset p ↔ x ∈ p.vertices := by
   simp [vertexFinset]
 
-/-- Two paths are vertex-disjoint when their complete vertex sets are disjoint. -/
+/-- Two paths are vertex-disjoint when their complete vertex sets are disjoint: TauCeti's
+`AreVertexDisjoint` for the arrow family of the quiver. -/
 def VertexDisjoint [DecidableEq V] {a b c d : V}
     (p : Quiver.Path a b) (q : Quiver.Path c d) : Prop :=
-  Disjoint (vertexFinset p) (vertexFinset q)
+  TauCeti.AreVertexDisjoint (Q := fun x y : V => x ⟶ y) p q
+
+/-- Stage C6: the former body of `VertexDisjoint`, the disjointness of the two vertex sets. -/
+theorem VertexDisjoint_eq_old_body [DecidableEq V] {a b c d : V}
+    (p : Quiver.Path a b) (q : Quiver.Path c d) :
+    VertexDisjoint p q ↔ Disjoint (vertexFinset p) (vertexFinset q) :=
+  List.disjoint_toFinset_iff_disjoint.symm
 
 theorem vertexDisjoint_comm [DecidableEq V] {a b c d : V}
     (p : Quiver.Path a b) (q : Quiver.Path c d) :
     VertexDisjoint p q ↔ VertexDisjoint q p := by
+  rw [VertexDisjoint_eq_old_body, VertexDisjoint_eq_old_body]
   exact disjoint_comm
 
 @[simp] theorem not_vertexDisjoint_iff [DecidableEq V] {a b c d : V}
@@ -106,22 +121,33 @@ theorem vertexDisjoint_comm [DecidableEq V] {a b c d : V}
   simp only [VertexDisjoint, Finset.not_disjoint_iff]
   simp [vertexFinset]
 
-/-- Pairwise vertex-disjointness, expressed through the abstract ordered LGV API. -/
+/-- Pairwise vertex-disjointness: TauCeti's `IsNonIntersecting` of the family's paths, which are
+TauCeti's path tuple from the sources to the sinks by definition. -/
 def SignedVertexDisjoint [Monoid R] [Fintype V] [DecidableEq V]
     [∀ a b : V, Fintype (a ⟶ b)]
     {n : ℕ} (N : RankedQuiverNetwork R V (Fin n))
     (family : N.toFinitePathNetwork.SignedPathFamily) : Prop :=
-  FinitePathNetwork.SignedPairwiseDisjoint N.toFinitePathNetwork
-    (fun p q => VertexDisjoint p q) family
+  TauCeti.IsNonIntersecting (Q := fun x y : V => x ⟶ y) (A := N.source) (B := N.sink)
+    (σ := family.1) family.2
 
+/-- Stage C6: the former body of `SignedVertexDisjoint`, through the abstract ordered LGV API. -/
+theorem SignedVertexDisjoint_eq_old_body [Monoid R] [Fintype V] [DecidableEq V]
+    [∀ a b : V, Fintype (a ⟶ b)]
+    {n : ℕ} (N : RankedQuiverNetwork R V (Fin n))
+    (family : N.toFinitePathNetwork.SignedPathFamily) :
+    SignedVertexDisjoint N family ↔ FinitePathNetwork.SignedPairwiseDisjoint N.toFinitePathNetwork
+      (fun p q => VertexDisjoint p q) family :=
+  Iff.rfl
+
+/-- Decided through the former body: the vertex sets of distinct paths are disjoint finsets. -/
 instance instDecidablePredSignedVertexDisjoint [Monoid R]
     [Fintype V] [DecidableEq V] [∀ a b : V, Fintype (a ⟶ b)] {n : ℕ}
     (N : RankedQuiverNetwork R V (Fin n)) :
-    DecidablePred N.SignedVertexDisjoint := by
-  intro family
-  unfold SignedVertexDisjoint FinitePathNetwork.SignedPairwiseDisjoint
-    FinitePathNetwork.PairwiseDisjoint VertexDisjoint vertexFinset
-  infer_instance
+    DecidablePred N.SignedVertexDisjoint := fun family =>
+  decidable_of_iff (∀ i j : Fin n, i ≠ j →
+      Disjoint (vertexFinset (family.2 i)) (vertexFinset (family.2 j)))
+    ((forall₂_congr fun _ _ => imp_congr_right fun _ => (VertexDisjoint_eq_old_body _ _).symm).trans
+      (SignedVertexDisjoint_eq_old_body N family).symm)
 
 /-- Swapping the two tails of paths meeting at `x` preserves their combined
 multiplicative weight. -/

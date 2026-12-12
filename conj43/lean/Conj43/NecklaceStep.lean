@@ -1,6 +1,5 @@
 /-
-Conj43/NecklaceStep.lean — the Grassmann necklace recursion without its guard (reading-edition note
-for statement S14).
+Conj43/NecklaceStep.lean — the Grassmann necklace recursion without its guard.
 
 `necklaceAux` follows the census script: the step from row i to row i+1 is guarded by `i < n` and by
 `i ∈ prior`. Below, the membership guard is shown to hold at every step, so the recursion is the

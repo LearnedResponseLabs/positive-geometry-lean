@@ -43,8 +43,7 @@ theorem gradient_shift_core (F : LooplessBAP n) (θ s : Fin n → ℝ)
     (hs : ∀ p q, SameComponent F p q → s p = s q) :
     gradientMap F (θ + s) = gradientMap F θ := by
   unfold gradientMap
-  congr 1
-  funext j
+  refine congrArg _ (funext fun j => ?_)
   congr 2
   exact delta_shift_core F θ s hs _ _ ((l5_mem_crossEdges F _ _).mp (List.get_mem _ j))
 

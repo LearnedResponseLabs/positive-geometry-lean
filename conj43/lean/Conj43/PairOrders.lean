@@ -1,6 +1,5 @@
 /-
-Conj43/PairOrders.lean — the six cyclic orders of two strands' endpoints (reading-edition note for
-interface item INT1).
+Conj43/PairOrders.lean — the six cyclic orders of two strands' endpoints.
 
 For labels p ≠ q, write E_p = entryPos F p (the entry b⁺ of the strand ending at p), X_p = exitPos p
 (its exit b⁻), and likewise E_q, X_q. These four positions are distinct, so they occur clockwise in

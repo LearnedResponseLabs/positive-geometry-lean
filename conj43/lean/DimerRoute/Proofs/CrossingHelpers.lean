@@ -1,5 +1,5 @@
 /- SPDX-License-Identifier: Apache-2.0 -/
-import TP.CrossingAdapterDefs
+import DimerRoute.Defs.CrossingAdapterDefs
 import Conj43.InterfaceCrossingProofs
 
 namespace TP

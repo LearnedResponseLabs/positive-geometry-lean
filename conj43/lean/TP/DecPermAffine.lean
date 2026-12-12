@@ -24,8 +24,8 @@ theorem int_emod_bounds (z : ℤ) {m : ℕ} (hm : 0 < m) :
 
 /-! ### Bounded affine permutations -/
 
-theorem BddAffPerm.ext' {g g' : BddAffPerm n} (h : g.f = g'.f) : g = g' := by
-  cases g; cases g'; cases h; rfl
+theorem BddAffPerm.ext' {g g' : BddAffPerm n} (h : g.f = g'.f) : g = g' :=
+  PaperLib.BoundedAffinePerm.ext fun i => congrFun h i
 
 theorem BddAffPerm.periodic_mul (g : BddAffPerm n) (j q : ℤ) :
     g.f (j + q * n) = g.f j + q * n := by
@@ -74,20 +74,11 @@ theorem BddAffPerm.toFun_injective (g : BddAffPerm n) : Function.Injective g.toF
   simp at hij'
   exact_mod_cast hij'
 
-/-- The decorated permutation of a bounded affine permutation. -/
-noncomputable def BddAffPerm.decPerm (g : BddAffPerm n) : DecPerm n where
-  perm := Equiv.ofBijective g.toFun (Finite.injective_iff_bijective.mp g.toFun_injective)
-  white := Finset.univ.filter fun i : Fin n => g.f ((i : ℕ) : ℤ) = ((i : ℕ) : ℤ) + n
-  white_fixed := by
-    intro i hi
-    have hi' := (Finset.mem_filter.mp hi).2
-    apply Fin.ext
-    show (g.toFun i : ℕ) = i
-    have h := g.val_toFun i
-    rw [hi'] at h
-    have hn : 0 < n := Nat.lt_of_le_of_lt (Nat.zero_le _) i.isLt
-    rw [int_emod_eq_of_bounds (c := 1) (by have := i.isLt; omega) (by have := i.isLt; omega)] at h
-    omega
+/-- The decorated permutation of a bounded affine permutation.
+Stage C4a of the PaperLib rebase: PaperLib's `(DecoratedPerm.equivBoundedAffinePerm n).symm g`;
+`BddAffPerm.decPerm_perm` and `BddAffPerm.decPerm_white` give the earlier body's two fields. -/
+noncomputable def BddAffPerm.decPerm (g : BddAffPerm n) : DecPerm n :=
+  (PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n).symm g
 
 /-! ### The affine lift of a decorated permutation -/
 
@@ -111,18 +102,77 @@ theorem DecPerm.windowLift_emod (π : DecPerm n) (i : Fin n) :
   · have : (π.perm i : ℕ) = i := by omega
     rw [int_emod_eq_of_bounds (c := 0) (by omega) (by omega), this]; ring
 
-/-- The affine lift: the window values extended by `f(z + n) = f(z) + n`. -/
+/-- The affine lift: the window values extended by `f(z + n) = f(z) + n`.
+Stage C4a of the PaperLib rebase: PaperLib's `DecoratedPerm.equivBoundedAffinePerm n π`;
+`DecPerm.affine_eq_old_body` is the earlier body. -/
 noncomputable def DecPerm.affine (π : DecPerm n) (z : ℤ) : ℤ :=
-  if h : 0 < n then
-    π.windowLift ⟨(z % (n : ℤ)).toNat, by
-      have := int_emod_bounds z h
-      omega⟩ + n * (z / n)
-  else z
+  PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n π z
+
+/-- PaperLib's private `equivBoundedAffinePerm_apply_fin` (`DecoratedPerm.lean` line 671), proved again
+as stage A did (`TPBridge.equivBAP_apply_fin`), with PaperLib's private `window` written out. -/
+theorem equivBoundedAffinePerm_apply_fin (σ : PaperLib.Matroid.DecoratedPerm n) (i : Fin n) :
+    PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n σ ((i : ℕ) : ℤ) =
+      if σ.toPerm i < i ∨ σ.col i = -1 then ((σ.toPerm i : ℕ) : ℤ) + n
+      else ((σ.toPerm i : ℕ) : ℤ) := by
+  have hn : n ≠ 0 := i.pos.ne'
+  haveI : NeZero n := ⟨hn⟩
+  simp [PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm, hn]
+  rfl
+
+/-- The window values of PaperLib's affine lift are `windowLift` (stage A's `bridge_windowLift`). -/
+theorem DecPerm.windowLift_eq_equiv (π : DecPerm n) (i : Fin n) :
+    π.windowLift i = PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n π ((i : ℕ) : ℤ) := by
+  rw [equivBoundedAffinePerm_apply_fin, DecPerm.windowLift]
+  simp only [← DecPerm.mem_white, Fin.lt_def]
+  symm
+  by_cases h1 : (i : ℕ) < π.perm i
+  · have hw : i ∉ π.white := fun hw => by rw [π.white_fixed i hw] at h1; omega
+    have hn2 : ¬((π.perm i : ℕ) < i ∨ i ∈ π.white) := by
+      rintro (h | h)
+      · omega
+      · exact hw h
+    rw [if_neg hn2, if_pos h1]
+  · by_cases h2 : (π.perm i : ℕ) < i
+    · rw [if_pos (Or.inl h2), if_neg h1, if_pos h2]
+    · have hfix : π.perm i = i := Fin.ext (by omega)
+      rw [if_neg h1, if_neg h2]
+      by_cases hw : i ∈ π.white
+      · rw [if_pos (Or.inr hw), if_pos hw, hfix]
+      · have hn2 : ¬((π.perm i : ℕ) < i ∨ i ∈ π.white) := by
+          rintro (h | h)
+          · omega
+          · exact hw h
+        rw [if_neg hn2, if_neg hw, hfix]
+
+/-- The earlier body of `DecPerm.affine` (stage A's `bridge_affine`). -/
+theorem DecPerm.affine_eq_old_body (π : DecPerm n) (z : ℤ) :
+    π.affine z =
+      if h : 0 < n then
+        π.windowLift ⟨(z % (n : ℤ)).toNat, by
+          have := int_emod_bounds z h
+          omega⟩ + n * (z / n)
+      else z := by
+  rcases Nat.eq_zero_or_pos n with hn | hn
+  · subst hn
+    rw [dif_neg (lt_irrefl 0)]
+    have h1 := (PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm 0 π).self_le_apply z
+    have h2 := (PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm 0 π).apply_le_add_nat z
+    push_cast at h2
+    unfold DecPerm.affine
+    omega
+  · rw [dif_pos hn]
+    have hn' : (0 : ℤ) < n := by exact_mod_cast hn
+    have hr : ((z % (n : ℤ)).toNat : ℤ) = z % n := Int.toNat_of_nonneg (Int.emod_nonneg _ hn'.ne')
+    have hz : z = (((z % (n : ℤ)).toNat : ℕ) : ℤ) + (z / n) * n := by
+      rw [hr, mul_comm]; exact (Int.emod_add_mul_ediv z n).symm
+    rw [DecPerm.windowLift_eq_equiv]
+    unfold DecPerm.affine
+    conv_lhs => rw [hz, PaperLib.BoundedAffinePerm.apply_add_mul]
+    ring
 
 theorem DecPerm.affine_eq (π : DecPerm n) (hn : 0 < n) (z : ℤ) (r : Fin n) (q : ℤ)
     (hz : z = ((r : ℕ) : ℤ) + n * q) : π.affine z = π.windowLift r + n * q := by
-  unfold DecPerm.affine
-  rw [dif_pos hn]
+  rw [DecPerm.affine_eq_old_body, dif_pos hn]
   have hr := r.isLt
   have hmod : z % (n : ℤ) = ((r : ℕ) : ℤ) := by
     rw [hz, int_emod_eq_of_bounds (c := q) (by linarith) (by linarith)]; ring
@@ -153,7 +203,7 @@ theorem exists_window (hn : 0 < n) (z : ℤ) : ∃ (r : Fin n) (q : ℤ), z = ((
 theorem DecPerm.affine_injective (π : DecPerm n) : Function.Injective π.affine := by
   intro z w h
   rcases Nat.eq_zero_or_pos n with hn | hn
-  · unfold DecPerm.affine at h; rw [dif_neg (by omega), dif_neg (by omega)] at h; exact h
+  · simp only [DecPerm.affine_eq_old_body] at h; rw [dif_neg (by omega), dif_neg (by omega)] at h; exact h
   obtain ⟨r, q, hz⟩ := exists_window hn z
   obtain ⟨s, p, hw⟩ := exists_window hn w
   rw [π.affine_eq hn z r q hz, π.affine_eq hn w s p hw] at h
@@ -178,7 +228,7 @@ theorem DecPerm.affine_injective (π : DecPerm n) : Function.Injective π.affine
 theorem DecPerm.affine_surjective (π : DecPerm n) : Function.Surjective π.affine := by
   intro y
   rcases Nat.eq_zero_or_pos n with hn | hn
-  · refine ⟨y, ?_⟩; unfold DecPerm.affine; rw [dif_neg (by omega)]
+  · refine ⟨y, ?_⟩; rw [DecPerm.affine_eq_old_body, dif_neg (by omega)]
   obtain ⟨s, p, hy⟩ := exists_window hn y
   set t := π.perm⁻¹ s with ht
   have hpt : π.perm t = s := perm_apply_inv_self π.perm s
@@ -193,7 +243,7 @@ theorem DecPerm.affine_surjective (π : DecPerm n) : Function.Surjective π.affi
 
 theorem DecPerm.affine_bounds (π : DecPerm n) (z : ℤ) : z ≤ π.affine z ∧ π.affine z ≤ z + n := by
   rcases Nat.eq_zero_or_pos n with hn | hn
-  · unfold DecPerm.affine; rw [dif_neg (by omega)]; omega
+  · rw [DecPerm.affine_eq_old_body, dif_neg (by omega)]; omega
   obtain ⟨r, q, hz⟩ := exists_window hn z
   rw [π.affine_eq hn z r q hz]
   have := π.windowLift_bounds r
@@ -201,92 +251,65 @@ theorem DecPerm.affine_bounds (π : DecPerm n) (z : ℤ) : z ≤ π.affine z ∧
 
 theorem DecPerm.affine_periodic (π : DecPerm n) (z : ℤ) : π.affine (z + n) = π.affine z + n := by
   rcases Nat.eq_zero_or_pos n with hn | hn
-  · unfold DecPerm.affine; rw [dif_neg (by omega), dif_neg (by omega)]
+  · simp only [DecPerm.affine_eq_old_body]; rw [dif_neg (by omega), dif_neg (by omega)]
   obtain ⟨r, q, hz⟩ := exists_window hn z
   rw [π.affine_eq hn z r q hz, π.affine_eq hn (z + n) r (q + 1) (by rw [hz]; ring)]
   ring
 
-/-- The bounded affine permutation of a decorated permutation. -/
-noncomputable def DecPerm.toBddAffPerm (π : DecPerm n) : BddAffPerm n where
-  f := π.affine
-  bijective := ⟨π.affine_injective, π.affine_surjective⟩
-  periodic := π.affine_periodic
-  self_le := fun z => (π.affine_bounds z).1
-  le_add := fun z => (π.affine_bounds z).2
+/-- The bounded affine permutation of a decorated permutation.
+Stage C4a of the PaperLib rebase: PaperLib's `DecoratedPerm.equivBoundedAffinePerm n π`, whose function
+is `DecPerm.affine` (by definition). -/
+noncomputable def DecPerm.toBddAffPerm (π : DecPerm n) : BddAffPerm n :=
+  PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n π
 
 /-! ### The two round trips -/
 
-theorem BddAffPerm.decPerm_perm (g : BddAffPerm n) (i : Fin n) :
-    (g.decPerm.perm i : Fin n) = g.toFun i := rfl
-
 theorem BddAffPerm.windowLift_decPerm (g : BddAffPerm n) (i : Fin n) :
     g.decPerm.windowLift i = g.f ((i : ℕ) : ℤ) := by
-  have hn : 0 < n := Nat.lt_of_le_of_lt (Nat.zero_le _) i.isLt
+  rw [DecPerm.windowLift_eq_equiv]
+  exact congrFun (congrArg DFunLike.coe
+    ((PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n).apply_symm_apply g)) _
+
+/-- The permutation of `BddAffPerm.decPerm`: the earlier body's field `perm`
+(`Equiv.ofBijective g.toFun _`). -/
+theorem BddAffPerm.decPerm_perm (g : BddAffPerm n) (i : Fin n) :
+    (g.decPerm.perm i : Fin n) = g.toFun i := by
+  apply Fin.ext
+  have h1 := g.decPerm.windowLift_emod i
+  rw [g.windowLift_decPerm] at h1
+  have h2 := g.val_toFun i
+  exact_mod_cast h1.symm.trans h2.symm
+
+/-- The white points of `BddAffPerm.decPerm`: the earlier body's field `white`. -/
+theorem BddAffPerm.decPerm_white (g : BddAffPerm n) :
+    g.decPerm.white = Finset.univ.filter fun i : Fin n => g.f ((i : ℕ) : ℤ) = ((i : ℕ) : ℤ) + n := by
+  ext i
+  rw [Finset.mem_filter, ← g.windowLift_decPerm]
   have hi := i.isLt
-  have hlo := g.self_le ((i : ℕ) : ℤ)
-  have hhi := g.le_add ((i : ℕ) : ℤ)
-  have hp := g.val_toFun i
-  have hw : i ∈ g.decPerm.white ↔ g.f ((i : ℕ) : ℤ) = ((i : ℕ) : ℤ) + n := by
-    show i ∈ Finset.univ.filter _ ↔ _
-    rw [Finset.mem_filter]
-    exact ⟨fun h => h.2, fun h => ⟨Finset.mem_univ _, h⟩⟩
+  have hp := (g.decPerm.perm i).isLt
   unfold DecPerm.windowLift
-  rw [g.decPerm_perm]
-  set a := g.f ((i : ℕ) : ℤ) with ha
-  by_cases hlt : a < n
-  · rw [int_emod_eq_of_bounds (c := 0) (by omega) (by omega)] at hp
-    split_ifs with h1 h2 h3 <;> (try rw [hw] at h3) <;> omega
-  · rw [int_emod_eq_of_bounds (c := 1) (by omega) (by omega)] at hp
-    split_ifs with h1 h2 h3 <;> (try rw [hw] at h3) <;> omega
+  constructor
+  · intro hw
+    refine ⟨Finset.mem_univ _, ?_⟩
+    rw [g.decPerm.white_fixed i hw, if_neg (lt_irrefl _), if_neg (lt_irrefl _), if_pos hw]
+  · rintro ⟨-, h⟩
+    split_ifs at h with ha hb hc
+    · omega
+    · omega
+    · exact hc
+    · omega
 
-theorem BddAffPerm.toBddAffPerm_decPerm (g : BddAffPerm n) : g.decPerm.toBddAffPerm = g := by
-  apply BddAffPerm.ext'
-  funext z
-  show g.decPerm.affine z = g.f z
-  rcases Nat.eq_zero_or_pos n with hn | hn
-  · unfold DecPerm.affine; rw [dif_neg (by omega)]
-    have := g.self_le z; have := g.le_add z; omega
-  obtain ⟨r, q, hz⟩ := exists_window hn z
-  rw [g.decPerm.affine_eq hn z r q hz, g.windowLift_decPerm, hz,
-    show ((r : ℕ) : ℤ) + n * q = ((r : ℕ) : ℤ) + q * n by ring, g.periodic_mul]
-  ring
+theorem BddAffPerm.toBddAffPerm_decPerm (g : BddAffPerm n) : g.decPerm.toBddAffPerm = g :=
+  (PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n).apply_symm_apply g
 
-theorem DecPerm.decPerm_toBddAffPerm (π : DecPerm n) : π.toBddAffPerm.decPerm = π := by
-  apply DecPerm.ext'
-  · funext i
-    apply Fin.ext
-    show (π.toBddAffPerm.toFun i : ℕ) = π.perm i
-    have h := π.toBddAffPerm.val_toFun i
-    have h2 : π.toBddAffPerm.f ((i : ℕ) : ℤ) = π.windowLift i := π.affine_window i
-    rw [h2, π.windowLift_emod] at h
-    exact_mod_cast h
-  · ext i
-    show i ∈ Finset.univ.filter _ ↔ _
-    rw [Finset.mem_filter]
-    have h2 : π.toBddAffPerm.f ((i : ℕ) : ℤ) = π.windowLift i := π.affine_window i
-    rw [h2]
-    have hi := i.isLt
-    have hp := (π.perm i).isLt
-    have hn : 0 < n := by omega
-    unfold DecPerm.windowLift
-    constructor
-    · rintro ⟨-, h⟩
-      split_ifs at h with ha hb hc
-      · omega
-      · omega
-      · exact hc
-      · omega
-    · intro hw
-      have hfix := π.white_fixed i hw
-      refine ⟨Finset.mem_univ _, ?_⟩
-      rw [hfix, if_neg (lt_irrefl _), if_neg (lt_irrefl _), if_pos hw]
+theorem DecPerm.decPerm_toBddAffPerm (π : DecPerm n) : π.toBddAffPerm.decPerm = π :=
+  (PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n).symm_apply_apply π
 
-/-- The bijection between bounded affine permutations and decorated permutations. -/
-noncomputable def bddAffPermEquiv : BddAffPerm n ≃ DecPerm n where
-  toFun := BddAffPerm.decPerm
-  invFun := DecPerm.toBddAffPerm
-  left_inv := BddAffPerm.toBddAffPerm_decPerm
-  right_inv := DecPerm.decPerm_toBddAffPerm
+/-- The bijection between bounded affine permutations and decorated permutations.
+Stage C4a of the PaperLib rebase: PaperLib's `(DecoratedPerm.equivBoundedAffinePerm n).symm`, whose two maps
+are `BddAffPerm.decPerm` and `DecPerm.toBddAffPerm` (by definition). -/
+noncomputable def bddAffPermEquiv : BddAffPerm n ≃ DecPerm n :=
+  (PaperLib.Matroid.DecoratedPerm.equivBoundedAffinePerm n).symm
 
 theorem bddAffPerm_equiv :
     ∃ e : BddAffPerm n ≃ DecPerm n,
@@ -294,6 +317,6 @@ theorem bddAffPerm_equiv :
       (∀ g, (e g).white =
         Finset.univ.filter fun i : Fin n => g.f ((i : ℕ) : ℤ) = ((i : ℕ) : ℤ) + n) ∧
       (∀ π (i : Fin n), (e.symm π).f ((i : ℕ) : ℤ) = π.windowLift i) :=
-  ⟨bddAffPermEquiv, fun _ _ => rfl, fun _ => rfl, fun π i => π.affine_window i⟩
+  ⟨bddAffPermEquiv, fun g i => g.decPerm_perm i, fun g => g.decPerm_white, fun π i => π.affine_window i⟩
 
 end TP

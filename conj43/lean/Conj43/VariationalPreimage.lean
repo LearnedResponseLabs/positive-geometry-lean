@@ -1,6 +1,5 @@
 /-
-Conj43/VariationalPreimage.lean — inverting the gradient is minimizing (reading-edition corollary of S59 and S60,
-added at the author's request on 2026-10-22).
+Conj43/VariationalPreimage.lean — inverting the gradient is minimizing.
 
 For a target `y` in the image of the gradient on the slice `θ_p = a_p` at the component anchors, exactly one point of
 the slice has gradient `y`, and that point is the unique minimizer of `Ψ(z) − y·z` over the slice (the paper's

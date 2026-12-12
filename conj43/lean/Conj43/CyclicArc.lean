@@ -56,7 +56,7 @@ theorem negPos_eq {m v : ℕ} (h0 : 0 < v) (hv : v < m) : negPos m v = m - v := 
 /-! ### Half-open cyclic arcs on the row circle ℤ/n -/
 
 /-- `r ∈ (s, x]` cyclically on ℤ/n, 0-based, in the STRICT regime `s ≠ x`
-(the predicate is empty when `s = x`). House style: `step`-arithmetic. -/
+(the predicate is empty when `s = x`). The proof uses `step` arithmetic. -/
 def inArcN (n s x r : ℕ) : Prop :=
   0 < step n s r ∧ step n s r ≤ step n s x
 

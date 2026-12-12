@@ -3,6 +3,27 @@
 This repository holds the Lean 4 formalizations of Learned Response Labs, one folder per project. This file records
 each addition, newest first. The papers' results are proof candidates pending external review.
 
+## 0.5.0 (2026-12-12): `conj43` on Lean 4.36
+
+The folder `conj43/` now holds exactly the files of the paper's source supplement version 2026-12-12
+([10.5281/zenodo.25117389](https://doi.org/10.5281/zenodo.25117389)), replacing version 2026-10-26:
+
+- **Lean 4.36.0.** The project moves from Lean 4.33.0-rc1 to Lean 4.36.0 and fetches Mathlib through the PaperLib
+  library; `lean/lake-manifest.json` pins the exact revisions.
+- **133 frozen statements, all proved** (123 before). The ten new ones formalize the additions to the paper's section
+  6: the sharp constant grows with the cycle length, so it is at least $\tan\eta/3$; a Laplacian sandwich and an
+  inverse-Lipschitz bound that name no partition; and, for the directed triangle, that both constants are attained,
+  that the inverse bound is exact, and that the inverse is not uniformly continuous on the gradient image of the
+  chamber. Three statements not named in the paper check that the hypotheses of the shift, the sandwich and the
+  inverse-Lipschitz bound can hold together.
+- **The crossing adapter** now comes from the general-cell dimer route (`lean/DimerRoute/`), where it moved; its
+  frozen statement is unchanged apart from its import path.
+- `lean/SOURCE_MANIFEST.json` lists every file's origin and the files that differ from their source revision (build
+  files, configurations and comment-only edits).
+
+Every Comparator group was re-judged on Lean 4.36 with six checkers, and a fresh build from the archive passed. The
+paper's results remain proof candidates pending external review.
+
 ## Archive DOIs (2026-12-11)
 
 Versions 0.2.0 and 0.4.0 are now archived on Zenodo, each as the whole repository at its tag:

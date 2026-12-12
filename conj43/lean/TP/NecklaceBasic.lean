@@ -34,7 +34,7 @@ theorem cycPos_eq (r i : Fin n) :
     cycPos r i = if (r : ℕ) ≤ i then (i : ℕ) - r else (i : ℕ) + n - r := by
   have hi := i.isLt
   have hr := r.isLt
-  unfold cycPos
+  rw [cycPos_eq_old_body]
   split_ifs with h
   · rw [show (i : ℕ) + n - r = ((i : ℕ) - r) + n by omega, Nat.add_mod_right,
       Nat.mod_eq_of_lt (by omega)]

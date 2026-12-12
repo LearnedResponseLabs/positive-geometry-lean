@@ -17,7 +17,7 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "enable_nanoda": false,
+  "enable_nanoda": true,
   "crossing": {
     "challenge_module": "Challenge.InterfaceCrossing",
     "solution_module": "Conj43.InterfaceCrossingProofs",
@@ -31,7 +31,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "solution_module_v2": "Conj43.InterfaceProofs",
   "chords": {
@@ -48,7 +48,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "refined": {
     "challenge_module": "Challenge.InterfaceRefined",
@@ -68,7 +68,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "exponent": {
     "challenge_module": "Challenge.InterfaceExponent",
@@ -84,7 +84,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "count": {
     "challenge_module": "Challenge.PartitionCount",
@@ -99,7 +99,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "count_advance": {
     "challenge_module": "Challenge.ExtensionsCount",
@@ -114,7 +114,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "sharp_cot": {
     "challenge_module": "Challenge.ExtensionsSharp",
@@ -135,7 +135,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "sandwich": {
     "challenge_module": "Challenge.ExtensionsSandwich",
@@ -153,7 +153,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "shift": {
     "challenge_module": "Challenge.ExtensionsShift",
@@ -177,7 +177,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
   "extensions_lipschitz": {
     "challenge_module": "Challenge.ExtensionsLipschitz",
@@ -200,7 +200,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "enable_nanoda": false
+    "enable_nanoda": true
   },
  "gradient_preimage": {
   "challenge_module": "Challenge.GradientPreimage",
@@ -214,7 +214,7 @@
    "Classical.choice",
    "Quot.sound"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": true
  },
   "window_lemmas": {
   "challenge_module": "Challenge.WindowLemmas",
@@ -238,7 +238,7 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": true
 },
  "necklace_embedding": {
   "challenge_module": "Challenge.NecklaceEmbedding",
@@ -263,6 +263,66 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "enable_nanoda": false
-}
+  "enable_nanoda": true
+},
+ "extensions_nonvacuous": {
+  "challenge_module": "Challenge.ExtensionsNonvacuous",
+  "solution_module": "Conj43.ExtensionsNonvacuous",
+  "theorem_names": [
+    "Conj43.shift_hypotheses_nonvacuous",
+    "Conj43.sandwich_hypotheses_nonvacuous",
+    "Conj43.lipschitz_hypotheses_nonvacuous"
+  ],
+  "definition_names": [
+    "Conj43.crossEdges",
+    "Conj43.CrossEdge",
+    "Conj43.cycleEdges",
+    "Conj43.winding",
+    "Conj43.delta",
+    "Conj43.graphLaplacian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+},
+ "extensions_universal": {
+  "challenge_module": "Challenge.ExtensionsUniversal",
+  "solution_module": "Conj43.ExtensionsUniversal",
+  "theorem_names": [
+   "Conj43.kappaStar_lt_succ",
+   "Conj43.kappaStar_three",
+   "Conj43.tan_div_three_le_kappaStar",
+   "Conj43.universal_laplacian_sandwich",
+   "Conj43.universal_inverse_lipschitz",
+   "Conj43.triangle_lam",
+   "Conj43.triangle_sandwich_attained",
+   "Conj43.triangle_inverse_lipschitz_exact",
+   "Conj43.triangle_inverse_order_pair",
+   "Conj43.triangle_not_uniformly_continuous"
+  ],
+  "definition_names": [
+   "Conj43.triangleBAP",
+   "Conj43.marginSet",
+   "Conj43.kappaStar",
+   "Conj43.graphLaplacian",
+   "Conj43.hessianMatrix",
+   "Conj43.necklaceGradient",
+   "Conj43.euclidNorm",
+   "Conj43.quotNorm",
+   "Conj43.ComponentShift",
+   "Conj43.delta",
+   "Conj43.CrossEdge",
+   "Conj43.crossEdges",
+   "Conj43.Admissible"
+  ],
+  "permitted_axioms": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "enable_nanoda": true
+ }
 }

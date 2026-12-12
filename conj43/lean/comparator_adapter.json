@@ -1,6 +1,6 @@
 {
-  "challenge_module": "Challenge.CrossingAdapter",
-  "solution_module": "TPAdapter.Crossing",
+  "challenge_module": "DimerRoute.Challenge.CrossingAdapter",
+  "solution_module": "DimerRoute.Proofs.Crossing",
   "theorem_names": [
     "TP.decCrossEdge_iff",
     "TP.decCrossEdges_eq",
@@ -12,5 +12,5 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": true
 }

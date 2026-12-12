@@ -1,20 +1,75 @@
 {
-  "source_commit": "a18aa43f17ecc9bdb5746fba34664f93d3273a43",
-  "source_tag": "lean-conj43-supplement-2026-10-26",
-  "last_statement_commit": "a18aa43f17ecc9bdb5746fba34664f93d3273a43",
-  "export_scope": "From the Lake package Conj43: all Lean modules (including the frozen challenge statements), the Comparator configurations, driver, axiom-report entry point, build configuration, license, and the retained coloop definition-check report. From the companion package LeanTP: the decorated-permutation adapter with its import closure, fourteen modules (definitions, proofs, frozen challenge and its scaffold), four of them its vendored port of LeanLGV (Apache-2.0, Per Alexandersson) with that port's license and port note; and the loop deletion, eight modules (definitions, proofs, the root module TPLoops, frozen challenge and its scaffold) with its Comparator configuration comparator_loops.json. All are exactly as in the tagged source commit, which is also the last commit that changed a Lean statement or proof, except the two files listed under export_edits: the build configuration gains four library entries for the LeanTP modules, and comparator_adapter.json is the adapter's entry of the LeanTP Comparator configuration. Python checkers that depend on files outside the archive and development notes are omitted.",
+  "source_commit": "92eda165f9d2384873dc02c999a01f4742fea535",
+  "export_scope": "From the Lake package Conj43: all Lean modules (including the frozen statement files), the Comparator configurations, driver, axiom-report entry point, toolchain file, license, and the retained coloop definition-check report. From the companion package LeanTP: the vendored port of LeanLGV (Apache-2.0, Per Alexandersson) with its license and port note, the definitions of decorated permutations and necklaces, and the loop deletion (five modules, the root module TPLoops, frozen statement file and scaffold, Comparator configuration). From the companion package LeanDimerRoute: the decorated-permutation adapter (definitions, two proof modules, frozen statement file and scaffold). All are exactly as at the source commit except the files listed under export_edits.",
   "export_edits": [
     {
       "path": "lakefile.toml",
-      "sha256_at_source_commit": "a99d15d31d44a5065a372af21faef6be807d113e3dc1f2b76609ca2485d8cb7a",
-      "sha256_exported": "1ebca6abcad23de532e22a7d9c0cc0ce3928ae1f05e0de87ebda8eedb8eee801",
-      "change": "appends the library entries LGV, TP, TPAdapter and TPLoops, so that Lake builds the modules taken from LeanTP in this tree"
+      "sha256_of_Conj43_lakefile": "d6c8a43082de53881e5f93820e46b8f0741d32b6ebd811bcc271bebd446f4695",
+      "change": "the Mathlib requirement is replaced by the companion package's PaperLib requirement (Mathlib comes through it at the same revision), and one library entry is added for each exported root: LGV, TP, TPLoops, DimerRoute"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256_of_LeanTP_manifest": "375d3bb493b951d437f7628b3b914fdddba90d96f0c7c943d29be7673c36ec7a",
+      "change": "the companion package's manifest, with the root package renamed Conj43"
     },
     {
       "path": "comparator_adapter.json",
-      "derived_from": "comparator_necklace.json of LeanTP at the source commit",
-      "sha256_of_source_file": "ece7219e1893a65842a0a8cce3ea23a8de1ae963783c7aed0402d7cf1f995731",
-      "change": "its crossing_adapter entry, as a configuration of its own"
+      "sha256_of_source_file": "d6f9398e15498e32666e9425bdc6c1e5431d8d4bd8efbe09c0d355ae56d31cf8",
+      "change": "the crossing_adapter entry of LeanDimerRoute's comparator_crossing_adapter.json, as a configuration of its own"
+    },
+    {
+      "path": "LGV/PORT_NOTE.md",
+      "sha256_at_source_commit": "c13c5ee8309bddfc59fb1756ed100f73b6644a73575114a5620498a2c0bb412d",
+      "from_package": "LeanTP",
+      "change": "comment or documentation text only"
+    },
+    {
+      "path": "Challenge/ExtensionsNonvacuous.lean",
+      "sha256_at_source_commit": "646460fe2e499c4d5b27b69ba5579ea32d2231377a49f5fffee2f02b4855b590",
+      "from_package": "Conj43",
+      "change": "comment or documentation text only"
+    },
+    {
+      "path": "Challenge/ExtensionsNonvacuousScaffold.lean",
+      "sha256_at_source_commit": "646460fe2e499c4d5b27b69ba5579ea32d2231377a49f5fffee2f02b4855b590",
+      "from_package": "Conj43",
+      "change": "comment or documentation text only"
+    },
+    {
+      "path": "Conj43/VariationalPreimage.lean",
+      "sha256_at_source_commit": "be75245a82e3272cd21d0cd6c047f54faae3dd0febdac0492d6ac6893c49411e",
+      "from_package": "Conj43",
+      "change": "comment or documentation text only"
+    },
+    {
+      "path": "Conj43/CyclicArc.lean",
+      "sha256_at_source_commit": "74efe98b7e2d13e1d8e3dbbfdc9d52ef1a193396e47e7dbfad65c99809386cae",
+      "from_package": "Conj43",
+      "change": "comment or documentation text only"
+    },
+    {
+      "path": "Conj43/Clockwise4Forms.lean",
+      "sha256_at_source_commit": "56868d334713e350786ae66dc73605715827ca255514fd81e0c1488fcba970b9",
+      "from_package": "Conj43",
+      "change": "comment or documentation text only"
+    },
+    {
+      "path": "Conj43/NecklaceStep.lean",
+      "sha256_at_source_commit": "5be3fef945c4308d74b8c2edb06b3880b95a09915c38d0e309d36211369ef98c",
+      "from_package": "Conj43",
+      "change": "comment or documentation text only"
+    },
+    {
+      "path": "Conj43/PairExponentClosed.lean",
+      "sha256_at_source_commit": "aa2c9dd9f28928dc128ad830699815990698fcc68a8d463938d81aa5672805d8",
+      "from_package": "Conj43",
+      "change": "comment or documentation text only"
+    },
+    {
+      "path": "Conj43/PairOrders.lean",
+      "sha256_at_source_commit": "4176dd4b2c7fcbabb2a520146d66464d85bdc3ff9e9638c0d0f72053a4ea79e2",
+      "from_package": "Conj43",
+      "change": "comment or documentation text only"
     }
   ],
   "files": [
@@ -22,16 +77,6 @@
       "path": "Challenge/Conj43.lean",
       "sha256": "c0c5fcaed7ba0980e11664860252a7dbb4a6e06d79c4b40a50f35638b8af005b",
       "from": "Conj43"
-    },
-    {
-      "path": "Challenge/CrossingAdapter.lean",
-      "sha256": "07f6b98528bd01a2e20ec37f082b8367a1fcca4ad901d8402846330e3b4503a2",
-      "from": "LeanTP"
-    },
-    {
-      "path": "Challenge/CrossingAdapterScaffold.lean",
-      "sha256": "07f6b98528bd01a2e20ec37f082b8367a1fcca4ad901d8402846330e3b4503a2",
-      "from": "LeanTP"
     },
     {
       "path": "Challenge/ExtensionsCount.lean",
@@ -52,6 +97,16 @@
       "path": "Challenge/ExtensionsLipschitzScaffold.lean",
       "sha256": "5d3ebe9d9430c154485771913ab58284414b90e2a38fc6b9791ea6a00b2f02d0",
       "from": "Conj43"
+    },
+    {
+      "path": "Challenge/ExtensionsNonvacuous.lean",
+      "sha256": "b4b8c3401b9fd53d963065d5dcc57dc792d602ecab1d37a1d6158246899ad2a2",
+      "from": "derived"
+    },
+    {
+      "path": "Challenge/ExtensionsNonvacuousScaffold.lean",
+      "sha256": "b4b8c3401b9fd53d963065d5dcc57dc792d602ecab1d37a1d6158246899ad2a2",
+      "from": "derived"
     },
     {
       "path": "Challenge/ExtensionsSandwich.lean",
@@ -81,6 +136,16 @@
     {
       "path": "Challenge/ExtensionsShiftScaffold.lean",
       "sha256": "e68c59f1604d20b2d6be69e98b0cf195da26ca915c6df5e118cd9043cfdfb617",
+      "from": "Conj43"
+    },
+    {
+      "path": "Challenge/ExtensionsUniversal.lean",
+      "sha256": "520fdc1b09c00dfc1d1f51c1364afd2a4256d1543d76e7fd549151d653a6e9fd",
+      "from": "Conj43"
+    },
+    {
+      "path": "Challenge/ExtensionsUniversalScaffold.lean",
+      "sha256": "520fdc1b09c00dfc1d1f51c1364afd2a4256d1543d76e7fd549151d653a6e9fd",
       "from": "Conj43"
     },
     {
@@ -200,8 +265,8 @@
     },
     {
       "path": "Conj43/Clockwise4Forms.lean",
-      "sha256": "56868d334713e350786ae66dc73605715827ca255514fd81e0c1488fcba970b9",
-      "from": "Conj43"
+      "sha256": "dfeb9d26e4070b71001989d892f32080c5cce36782795833f5749d6269db0dd1",
+      "from": "derived"
     },
     {
       "path": "Conj43/Coloop.lean",
@@ -230,8 +295,8 @@
     },
     {
       "path": "Conj43/CyclicArc.lean",
-      "sha256": "74efe98b7e2d13e1d8e3dbbfdc9d52ef1a193396e47e7dbfad65c99809386cae",
-      "from": "Conj43"
+      "sha256": "6feca3c4761461e316a6c759947e944ab26e73abf07bb5c8ad6bc8a37c5a1722",
+      "from": "derived"
     },
     {
       "path": "Conj43/Defs.lean",
@@ -289,6 +354,16 @@
       "from": "Conj43"
     },
     {
+      "path": "Conj43/ExtensionsNonvacuous.lean",
+      "sha256": "4b7478094214720e7f0003369205dddd9c8bc92f666c4ddf16668ce01d515b39",
+      "from": "Conj43"
+    },
+    {
+      "path": "Conj43/ExtensionsNonvacuousCell.lean",
+      "sha256": "22f9aeea82a702eb869304929f74d577df483bf33c1daeb3d7e269a6e0842250",
+      "from": "Conj43"
+    },
+    {
       "path": "Conj43/ExtensionsSandwich.lean",
       "sha256": "c7e0788cbddbfbb89aaffac16734a4f467514aa3c241dd563313cfa72a399f8c",
       "from": "Conj43"
@@ -316,6 +391,36 @@
     {
       "path": "Conj43/ExtensionsTanPath.lean",
       "sha256": "1cbbdc2aada829c2fee215f1dda94aba0c50b8447ddedda258bfecbe6af192c5",
+      "from": "Conj43"
+    },
+    {
+      "path": "Conj43/ExtensionsUniversal.lean",
+      "sha256": "ee7fc28542721c29c0f55a31ae8a474126256440d3b580026eeb0c9dcd0a8082",
+      "from": "Conj43"
+    },
+    {
+      "path": "Conj43/ExtensionsUniversalBounds.lean",
+      "sha256": "733a617726d5b420a78fa2a6cf16aec24f5b7e2905723bacb95c6d34c6ec25a3",
+      "from": "Conj43"
+    },
+    {
+      "path": "Conj43/ExtensionsUniversalExact.lean",
+      "sha256": "53f5311ce9509e73416f904e222f13393d820a17e5bf1d7f4a5e2f2852bd6e31",
+      "from": "Conj43"
+    },
+    {
+      "path": "Conj43/ExtensionsUniversalKappa.lean",
+      "sha256": "ddc08a078bcb5bee7fcf6c35fdb699582c11ea3383a3ad8c113a63aa189e91ee",
+      "from": "Conj43"
+    },
+    {
+      "path": "Conj43/ExtensionsUniversalPair.lean",
+      "sha256": "eb8218dbf3b9e1df973b53cd5c4adf4ea59d2adfb1e8a3097e2988f4e0cb5b52",
+      "from": "Conj43"
+    },
+    {
+      "path": "Conj43/ExtensionsUniversalTriangle.lean",
+      "sha256": "cb03fa3a0184859e4e1de54463cb8113f7cc4fd5cc75df9b164ef4d9f32fa07f",
       "from": "Conj43"
     },
     {
@@ -400,12 +505,12 @@
     },
     {
       "path": "Conj43/L6Balance.lean",
-      "sha256": "4be75a0af55474e288fd4ee66ef9fefc4464fffec78d1a2c0081c7998d12bd0d",
+      "sha256": "a7feb8c83dcebcf854106200d952192973ce1406fa7125960a5970503ae5237d",
       "from": "Conj43"
     },
     {
       "path": "Conj43/L6Calculus.lean",
-      "sha256": "ac4012281d8c79e55d7831d7afa6edfa3e7a0cb1629bea8f4829506eb7291197",
+      "sha256": "f01c675c597467f7b9f13f88b005a2ef1881ac50cf2d8952749725dc9d1fbe5b",
       "from": "Conj43"
     },
     {
@@ -475,18 +580,18 @@
     },
     {
       "path": "Conj43/NecklaceStep.lean",
-      "sha256": "5be3fef945c4308d74b8c2edb06b3880b95a09915c38d0e309d36211369ef98c",
-      "from": "Conj43"
+      "sha256": "cae810908bc0cf2df4db4f803c4f08d6fd32d7ac5385dc4683b5e8abf8f909a7",
+      "from": "derived"
     },
     {
       "path": "Conj43/PairExponentClosed.lean",
-      "sha256": "aa2c9dd9f28928dc128ad830699815990698fcc68a8d463938d81aa5672805d8",
-      "from": "Conj43"
+      "sha256": "4b978e86dc9fcb8c71d6dc0ec73a5b00a9a3fb432a19eff7c021b26af5426eaa",
+      "from": "derived"
     },
     {
       "path": "Conj43/PairOrders.lean",
-      "sha256": "4176dd4b2c7fcbabb2a520146d66464d85bdc3ff9e9638c0d0f72053a4ea79e2",
-      "from": "Conj43"
+      "sha256": "13ddf448dc16dc5831af123487948d786bafd64f18daa4111134f11d64abaca5",
+      "from": "derived"
     },
     {
       "path": "Conj43/PartitionCountProofs.lean",
@@ -594,9 +699,14 @@
       "from": "Conj43"
     },
     {
-      "path": "Conj43/VariationalPreimage.lean",
-      "sha256": "be75245a82e3272cd21d0cd6c047f54faae3dd0febdac0492d6ac6893c49411e",
+      "path": "Conj43/UniversalDefs.lean",
+      "sha256": "a94669960833a4e909b678869676e4354e87cf4793a0bce3801014ce0ccab05b",
       "from": "Conj43"
+    },
+    {
+      "path": "Conj43/VariationalPreimage.lean",
+      "sha256": "92d5394b6fdfaccfc0317de726d182fddfeaf0cfadcd15ca8372c98801a6ebae",
+      "from": "derived"
     },
     {
       "path": "Conj43/Winding.lean",
@@ -654,6 +764,31 @@
       "from": "Conj43"
     },
     {
+      "path": "DimerRoute/Challenge/CrossingAdapter.lean",
+      "sha256": "680a3e482a2020fd5fea7ac6c3077e49f37cb32c6ee29fda57ed98686bc5a9b0",
+      "from": "LeanDimerRoute"
+    },
+    {
+      "path": "DimerRoute/Challenge/CrossingAdapterScaffold.lean",
+      "sha256": "680a3e482a2020fd5fea7ac6c3077e49f37cb32c6ee29fda57ed98686bc5a9b0",
+      "from": "LeanDimerRoute"
+    },
+    {
+      "path": "DimerRoute/Defs/CrossingAdapterDefs.lean",
+      "sha256": "7372b6d2b1f57c2b5d8e5a5c7f499cf6bb1a4f236b935e1fca3e8ccf8fd5f20a",
+      "from": "LeanDimerRoute"
+    },
+    {
+      "path": "DimerRoute/Proofs/Crossing.lean",
+      "sha256": "226de0a97023f11cb37e5a34bf1051d39fd11a11d0f6b9f33a722eaf4889c345",
+      "from": "LeanDimerRoute"
+    },
+    {
+      "path": "DimerRoute/Proofs/CrossingHelpers.lean",
+      "sha256": "4cc846cb0490e4caf106eec110509df597b2439fe734f609b340a8aa37169403",
+      "from": "LeanDimerRoute"
+    },
+    {
       "path": "LGV/Finite.lean",
       "sha256": "4f0f7099cbd461baadd1352573ef780ae22023f1b7ef2aed1ab3b109c8f7ff87",
       "from": "LeanTP"
@@ -670,12 +805,12 @@
     },
     {
       "path": "LGV/PORT_NOTE.md",
-      "sha256": "c13c5ee8309bddfc59fb1756ed100f73b6644a73575114a5620498a2c0bb412d",
-      "from": "LeanTP"
+      "sha256": "4fea6369cf841f4bada30db0507b3f10f1053747033b8cd527e88cd5fc791a77",
+      "from": "derived"
     },
     {
       "path": "LGV/Quiver/Network.lean",
-      "sha256": "10d2ca7ad15d9d644ac15ad5868bd0f386de5481b9a8af4ae2bc5ab03799cbe4",
+      "sha256": "a451c21c7627a6aacaceffaf586ddc0b8be73cc80ca753a07b3d27ef5d5c5893",
       "from": "LeanTP"
     },
     {
@@ -689,23 +824,18 @@
       "from": "Conj43"
     },
     {
-      "path": "TP/CrossingAdapterDefs.lean",
-      "sha256": "7372b6d2b1f57c2b5d8e5a5c7f499cf6bb1a4f236b935e1fca3e8ccf8fd5f20a",
-      "from": "LeanTP"
-    },
-    {
       "path": "TP/DecPerm.lean",
-      "sha256": "5f2b78edfbc0e005068afa603a34a19aab837d1af6e14ae4f68ed3d0e21cd77d",
+      "sha256": "84e3123d0c506ece9061dc6684d82661c85fc274e9359dd090bc7acc270acc0e",
       "from": "LeanTP"
     },
     {
       "path": "TP/DecPermAffine.lean",
-      "sha256": "bc042ab636c9817514ccb7ada1734808ded01559bf62343251112d092b6b482b",
+      "sha256": "d75486221486bfdc93dc9ca4db195f8338f62a5ed5f27ba7c139a57cec54a9a5",
       "from": "LeanTP"
     },
     {
       "path": "TP/Defs.lean",
-      "sha256": "39aeb3e072b017e1aebf9983cd77c93658c92260761cdc45c32fb355e22ce49b",
+      "sha256": "ed3e3424c297bfda08e11d57cf71addd2465c36abbcba85886050d32f50226a7",
       "from": "LeanTP"
     },
     {
@@ -735,22 +865,12 @@
     },
     {
       "path": "TP/NecklaceBasic.lean",
-      "sha256": "0846fc69fe94abea24778bfd27f94b27d85b0cef4a97ff58ce3e3043f442162b",
+      "sha256": "be47ca8a8a02b0c7245189c61a19c71b283b1fba6fb0407c685c1d711aa1323e",
       "from": "LeanTP"
     },
     {
       "path": "TP/NecklaceDefs.lean",
-      "sha256": "afc6acb618cfbef1948422e2f1b4942ea11bc08691ea5224d1ebd4756fe23e39",
-      "from": "LeanTP"
-    },
-    {
-      "path": "TPAdapter/Crossing.lean",
-      "sha256": "8ac61474ae08c7bb30ab6ea4e3fba931ce2f3b566f3a902ddbf6cdadc0c6c675",
-      "from": "LeanTP"
-    },
-    {
-      "path": "TPAdapter/CrossingHelpers.lean",
-      "sha256": "a8e617e8ba31c12186432bf00d8915716178838dd317d907cf1ff87c11c84f84",
+      "sha256": "de0b2eac71123bd224e76d1e3dc247f690fd866e3c7b00af582bcfc2c9e440c8",
       "from": "LeanTP"
     },
     {
@@ -765,27 +885,27 @@
     },
     {
       "path": "comparator.json",
-      "sha256": "e274fc9fb72d1cedab4a59cf6f053ec92456fae5d204732ad7157f3ed576dfd0",
+      "sha256": "47a934cde3f0e2b216e219a7d1db4269b52cb559dc07cb3975bf937954aed484",
       "from": "Conj43"
     },
     {
       "path": "comparator_adapter.json",
-      "sha256": "64d7309ab62b473afa8a292a2a27140225937594ac3d467e3bf7bd03d5d9578d",
+      "sha256": "a8fdce54299ecbd16205df51dcf11cfb3547895a5ff52d03be0bd45741c1269f",
       "from": "derived"
     },
     {
       "path": "comparator_interface.json",
-      "sha256": "02d06f4ea060aab5a24e328eecada066d4a20eac11bcb2e271a698a3a3a0202e",
+      "sha256": "ef34165653cf2240c97cd84e15bec43d99e66f241dbbc0047ffac8d2191dd42c",
       "from": "Conj43"
     },
     {
       "path": "comparator_loops.json",
-      "sha256": "6ecbfbafc70e777ee10a699b1a0aba4f55b5d12a4514faeacf27b829c7c1cb36",
+      "sha256": "4c68110e64b98a1bdfb516dbf0b5b7b9b865aa9c142711743fe83a6c7a8d625a",
       "from": "LeanTP"
     },
     {
       "path": "comparator_reduction.json",
-      "sha256": "968e2cda34f3b249779084b873b1fdce9e4a34ecc9f9ce4b4f9bc8c3def91b51",
+      "sha256": "2e0bd78742cb31c9810c8606c8ba432ce5d55561921468ae9b9280fa82d897d6",
       "from": "Conj43"
     },
     {
@@ -795,17 +915,17 @@
     },
     {
       "path": "lake-manifest.json",
-      "sha256": "3af61884022493a181c7e31ffdb7a36d584201f3839134c8ff90900a48b06c4b",
-      "from": "Conj43"
+      "sha256": "61dd60d23269de58fc4dabbb30df70ab98079ed1335e34800820ac877394f5d3",
+      "from": "derived"
     },
     {
       "path": "lakefile.toml",
-      "sha256": "1ebca6abcad23de532e22a7d9c0cc0ce3928ae1f05e0de87ebda8eedb8eee801",
-      "from": "Conj43"
+      "sha256": "6159c6a3898c93d90a92190497f4cd5bf32f191967489d959c5f32df0e6c0256",
+      "from": "derived"
     },
     {
       "path": "lean-toolchain",
-      "sha256": "62c2d9c0fc1ec4c67e151c11eff41ca004ef38e179cf9476c230406e6defedef",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
       "from": "Conj43"
     },
     {

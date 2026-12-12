@@ -10,13 +10,9 @@ variable {n : ℕ}
 
 theorem DecPerm.ext' {π π' : DecPerm n} (hp : ⇑π.perm = ⇑π'.perm) (hw : π.white = π'.white) :
     π = π' := by
-  obtain ⟨p, w, hpw⟩ := π
-  obtain ⟨p', w', hpw'⟩ := π'
-  simp only at hp hw
-  subst hw
-  have : p = p' := Equiv.ext (congrFun hp)
-  subst this
-  rfl
+  apply PaperLib.Matroid.DecoratedPerm.ext
+  · exact congrFun hp
+  · intro i; rw [DecPerm.col_eq π, DecPerm.col_eq π', hw, show π.perm i = π'.perm i from congrFun hp i]
 
 theorem perm_apply_inv_self (σ : Equiv.Perm (Fin n)) (x : Fin n) : σ (σ⁻¹ x) = x := by
   rw [Equiv.Perm.inv_def, Equiv.apply_symm_apply]
@@ -26,8 +22,7 @@ theorem perm_inv_apply_self (σ : Equiv.Perm (Fin n)) (x : Fin n) : σ⁻¹ (σ 
 
 theorem mem_necklaceOf {π : DecPerm n} {r i : Fin n} :
     i ∈ necklaceOf π r ↔ cycPos r i < cycPos r (π.perm⁻¹ i) ∨ i ∈ π.white := by
-  unfold necklaceOf
-  rw [Finset.mem_filter]
+  rw [necklaceOf_eq_old_body, Finset.mem_filter]
   exact ⟨fun h => h.2, fun h => ⟨Finset.mem_univ _, h⟩⟩
 
 theorem DecPerm.inv_eq_self_iff (π : DecPerm n) (i : Fin n) :
@@ -370,19 +365,20 @@ theorem necklaceOf_injective :
 /-- The bijection of Lemma 16.2. -/
 noncomputable def necklaceEquiv : DecPerm n ≃ {I : Fin n → Finset (Fin n) // IsNecklace I} where
   toFun π := ⟨necklaceOf π, necklaceOf_isNecklace π⟩
-  invFun I := ⟨Equiv.ofBijective _ (necklacePerm_bijective I.2), necklaceWhite I.1,
-    fun _ hi => necklaceWhite_fixed I.2 hi⟩
+  invFun I := DecPerm.mk' (Equiv.ofBijective _ (necklacePerm_bijective I.2)) (necklaceWhite I.1)
+    (fun _ hi => necklaceWhite_fixed I.2 hi)
   left_inv π := DecPerm.ext' (by
       show necklacePerm (necklaceOf π) = ⇑π.perm
-      exact necklacePerm_necklaceOf π) (necklaceWhite_necklaceOf π)
-  right_inv I := Subtype.ext (necklace_eq_necklaceOf I.2 _ rfl rfl)
+      exact necklacePerm_necklaceOf π) ((DecPerm.mk'_white _ _ _).trans (necklaceWhite_necklaceOf π))
+  right_inv I := Subtype.ext (necklace_eq_necklaceOf I.2 _ rfl
+    (DecPerm.mk'_white _ _ fun _ hi => necklaceWhite_fixed I.2 hi))
 
 /-- Lemma 16.2: decorated permutations ↔ necklaces, with both maps explicit. -/
 theorem lemma_16_2 :
     ∃ e : DecPerm n ≃ {I : Fin n → Finset (Fin n) // IsNecklace I},
       (∀ π, (e π : Fin n → Finset (Fin n)) = necklaceOf π) ∧
       (∀ I, ⇑(e.symm I).perm = necklacePerm I.1 ∧ (e.symm I).white = necklaceWhite I.1) :=
-  ⟨necklaceEquiv, fun _ => rfl, fun _ => ⟨rfl, rfl⟩⟩
+  ⟨necklaceEquiv, fun _ => rfl, fun I => ⟨rfl, DecPerm.mk'_white _ _ fun _ hi => necklaceWhite_fixed I.2 hi⟩⟩
 
 theorem antiExc_card_of_forall {π : DecPerm n} {k : ℕ} (hk : k ≤ n)
     (h : ∀ r, (necklaceOf π r).card = k) : π.antiExc.card = k := by

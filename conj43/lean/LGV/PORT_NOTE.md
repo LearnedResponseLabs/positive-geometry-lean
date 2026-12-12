@@ -5,4 +5,4 @@ Copyright (c) 2026 Per Alexandersson; the original notices are kept in every fil
 
 Modifications (2026-10-08): `Quiver/Path.lean` imports `Mathlib.Data.Finite.Prod` and `Mathlib.Data.Finite.Sigma`
 instead of `Mathlib.Basic.Finite.Prod` and `Mathlib.Basic.Finite.Sigma` (module names at this project's Mathlib pin),
-with a notice in that file. No other file is changed.
+with a notice in that file. `Quiver/Network.lean` also imports PaperLib and uses its vertex-disjointness predicates with equivalence lemmas for the previous definitions.

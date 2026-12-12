@@ -1,6 +1,6 @@
 /-
 Conj43/Clockwise4Forms.lean — two equivalent readings of `Clockwise4` on positions below
-the modulus (reading-edition note for statement S04).
+the modulus.
 
 `Clockwise4` asks for four positive steps that sum to `m`. Positivity is the distinctness
 condition: on positions below `m`, a step is zero exactly when its two endpoints coincide.

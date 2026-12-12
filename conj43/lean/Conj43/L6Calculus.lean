@@ -121,6 +121,6 @@ theorem admissible_open_core (F : LooplessBAP n) : IsOpen {θ | Admissible F θ}
   intro _
   have hc : Continuous (fun θ : Fin n → ℝ => delta θ (p, q)) := by
     unfold delta; fun_prop
-  exact (isOpen_lt continuous_const hc).inter (isOpen_lt hc continuous_const)
+  exact (isOpen_lt continuous_const hc).and (isOpen_lt hc continuous_const)
 
 end Conj43
