@@ -1,0 +1,14 @@
+{
+ "challenge_module": "Challenge.LaminarTrig1",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.consecutive_sine_ratio",
+  "Laminar.cyclic_value_irrational"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

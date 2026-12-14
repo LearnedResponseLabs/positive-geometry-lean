@@ -1,0 +1,22 @@
+{
+ "challenge_module": "Challenge.LaminarLayer6",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.separable_iff_strictlySeparates",
+  "Laminar.planeSection_eq_convexHull_crossings",
+  "Laminar.separable_iff_no_segment_triangle",
+  "Laminar.section_eq_convexHull_corners",
+  "Laminar.sectionCorners_extreme",
+  "Laminar.sectionCorners_ncard",
+  "Laminar.tile_section",
+  "Laminar.spine_separable",
+  "Laminar.six_point_blocked",
+  "Laminar.no_three_sections"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

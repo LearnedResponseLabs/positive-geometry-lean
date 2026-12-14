@@ -1,0 +1,24 @@
+{
+ "challenge_module": "Challenge.LaminarLayer3",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.stacking_card",
+  "Laminar.stacking_convex",
+  "Laminar.stacking_fill",
+  "Laminar.fill_eq_stacking",
+  "Laminar.simplex_fill_iff_stacking",
+  "Laminar.stacking_separators",
+  "Laminar.pieces_tree",
+  "Laminar.fill_any_first_split",
+  "Laminar.positive_stacking",
+  "Laminar.positive_fill",
+  "Laminar.StackFixtures.stack6_stacking",
+  "Laminar.StackFixtures.moment6_positive"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "challenge_module": "Challenge.LaminarLayer6b",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.tetStack_card",
+  "Laminar.tileGraph_isTree",
+  "Laminar.tile_edge_boundary",
+  "Laminar.boundaryFace_mixed_ncard",
+  "Laminar.boundary_cycle",
+  "Laminar.tileLevel_eq_convexHull",
+  "Laminar.tileLevel_inter",
+  "Laminar.section_boundary_minors",
+  "Laminar.planeSection_homeomorph_closedBall"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

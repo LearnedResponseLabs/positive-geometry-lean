@@ -1,0 +1,26 @@
+{
+ "challenge_module": "Challenge.LaminarLayer2a",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.hull_inter_eq_of_disjoint_interiors",
+  "Laminar.splitWitness_neg",
+  "Laminar.childPts_subset",
+  "Laminar.children_interiors_disjoint",
+  "Laminar.reached_inherited_supporting",
+  "Laminar.cellConfig_gp",
+  "Laminar.reached_cell_supporting",
+  "Laminar.reached_terminal_iff_frozen",
+  "Laminar.reached_terminal_iff",
+  "Laminar.BisectionFixtures.bipyramid_gp",
+  "Laminar.BisectionFixtures.bipyramid_contact",
+  "Laminar.BisectionFixtures.octo_gp",
+  "Laminar.BisectionFixtures.octo_reached",
+  "Laminar.BisectionFixtures.octo_terminal"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

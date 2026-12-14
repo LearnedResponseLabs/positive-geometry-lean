@@ -1,0 +1,24 @@
+{
+ "challenge_module": "Challenge.LaminarFiberDensity",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.seedBary_eq_bary",
+  "Laminar.seed_exit",
+  "Laminar.exitPoint_mem_sinkFace_iff",
+  "Laminar.fiberMeasure_sinkFace",
+  "Laminar.avgFiberDensity_eq",
+  "Laminar.avgFiberDensity_area_weights",
+  "Laminar.avgFiberDensity_lt_seed",
+  "Laminar.sinkPoint_image_paramTriangle",
+  "Laminar.fiberMeasure_sinkPatch",
+  "Laminar.fiberDensity_area_weights",
+  "Laminar.fiberDensity_exit_time",
+  "Laminar.fiberDensity_cornerTet"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

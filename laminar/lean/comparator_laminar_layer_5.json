@@ -1,0 +1,27 @@
+{
+ "challenge_module": "Challenge.LaminarLayer5",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.tetStack_of_stacking",
+  "Laminar.tetStack_edge_ncard",
+  "Laminar.tetStack_boundary_ncard",
+  "Laminar.balanced_ncard",
+  "Laminar.balanced_not",
+  "Laminar.mono_isTree",
+  "Laminar.class_two_iff_spine",
+  "Laminar.spine_balanced",
+  "Laminar.mixed_edge_ncard",
+  "Laminar.edge_mono_ncard",
+  "Laminar.thin_dual_path",
+  "Laminar.thin_ncard",
+  "Laminar.compositions_reversal_ncard",
+  "Laminar.thin_fill_classes_eq",
+  "Laminar.thin_fill_classes_ncard"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

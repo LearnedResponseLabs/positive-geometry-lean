@@ -1,0 +1,21 @@
+{
+ "challenge_module": "Challenge.LaminarLayer2b",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.section_iff_cover",
+  "Laminar.separatingIn_iff_section",
+  "Laminar.separating_avoids_supporting",
+  "Laminar.reached_separating_admissible",
+  "Laminar.separating_relint_disjoint",
+  "Laminar.child_separating_iff",
+  "Laminar.SeparatorFixtures.bipyramid_separating",
+  "Laminar.SeparatorFixtures.stack6_gp",
+  "Laminar.SeparatorFixtures.stack6_separating"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

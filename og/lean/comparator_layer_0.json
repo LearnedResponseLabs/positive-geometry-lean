@@ -1,0 +1,32 @@
+{
+ "challenge_module": "Challenge.Layer0",
+ "solution_module": "OG.Layer0",
+ "theorem_names": [
+  "OG.lift_eta_lift",
+  "OG.lift_isotropic",
+  "OG.facets_two",
+  "OG.pair_count_sum",
+  "OG.top_uniform",
+  "OG.plucker_eq_maxMinor",
+  "OG.eval_Z",
+  "OG.catalogue_complete_small",
+  "OG.matching_counts",
+  "OG.cover_counts",
+  "OG.rank_two_small",
+  "OG.closure_tables_small",
+  "OG.closures_agree_small",
+  "OG.gamma_small",
+  "OG.top_coatoms_corrected",
+  "OG.top_coatoms_one",
+  "OG.liftable_small",
+  "OG.shape_counts",
+  "OG.catalogue_valid_small",
+  "OG.gamma_connected_small"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

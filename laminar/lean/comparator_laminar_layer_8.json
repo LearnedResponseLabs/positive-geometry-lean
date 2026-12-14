@@ -1,0 +1,25 @@
+{
+ "challenge_module": "Challenge.LaminarLayer8",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.cell_tilings",
+  "Laminar.flipPairs_le",
+  "Laminar.planar_tiling_iff",
+  "Laminar.planar_flipPairs",
+  "Laminar.planar_flip_degree",
+  "Laminar.planar_flip_connected",
+  "Laminar.delta_exchange",
+  "Laminar.delta_pos_iff",
+  "Laminar.nonconvex_face",
+  "Laminar.fiveCell_sides",
+  "Laminar.delta3_exchange",
+  "Laminar.moment_upperLift_eq",
+  "Laminar.moment_fill"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "challenge_module": "Challenge.LaminarStackedFaces",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.hullGraph_adj_iff",
+  "Laminar.stackedBoundary_convex",
+  "Laminar.stacking_facets",
+  "Laminar.stacking_graph",
+  "Laminar.beyondOnly_of_degree",
+  "Laminar.stackedBoundary_of_stacking",
+  "Laminar.stacking_of_stackedBoundary",
+  "Laminar.stacking_iff_stackedBoundary",
+  "Laminar.separatingIn_iff_faces"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

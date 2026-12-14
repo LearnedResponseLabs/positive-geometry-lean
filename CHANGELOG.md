@@ -3,6 +3,30 @@
 This repository holds the Lean 4 formalizations of Learned Response Labs, one folder per project. This file records
 each addition, newest first. The papers' results are proof candidates pending external review.
 
+## 0.6.0 (2026-12-14): `laminar` and `og`
+
+Two projects, both on Lean 4.36.0 with Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (tag `v4.36.0`).
+Archived as [10.5281/zenodo.25213123](https://doi.org/10.5281/zenodo.25213123).
+
+- **`laminar/`** accompanies *Laminar Split Tilings: Canonical Forms, Fisher Fibers and Weighted Santaló Points*.
+  22 Comparator configurations compare 262 frozen statements, all proved. Up to the translation of definitions
+  they state in full Propositions 4.2, 4.3, 7.4, 7.5 and 7.10, Corollary 7.6 and Proposition 7.9 (b) of the paper
+  (which point sets admit a laminar fill, and the planar sections of stacked fills), and parts of further results,
+  among them the tetrahedron clauses of Proposition 5.1, the flow on one tetrahedron of Section 6, and Remarks 7.13
+  and 7.16. Theorems A, C and D as stated are not formalized. The library also holds 28 mathematical controls, each
+  proving that a weakened or altered statement fails on an explicit example.
+- **`og/`** accompanies *Matching Strata and Integral Models of the Orthogonal Grassmannian* and *Canonical Forms
+  and Deck Models for the Positive Orthogonal Grassmannian*. 7 configurations compare 105 frozen statements, all
+  proved: matching-order and pivot combinatorics, the paired-chart identities, the exponent support of the standard
+  chart's facet product with the normalization and Frobenius semilinearity of its trace splitting for every odd
+  prime and every `n ≥ 2`, and the staircase matching, trajectory and leading-monomial calculations. It fetches
+  Mathlib through PaperLib, as `conj43/` does, and carries unchanged copies of `conj43/`'s `TP/Defs.lean` and
+  `LGV/`.
+
+Every configuration of both projects was judged on Lean 4.36 with the six checkers bundled with the Comparator, and
+accepted by all six, except `og`'s `layer_0`, which five accepted; the sixth was not run on it for lack of memory.
+The papers' results remain proof candidates pending external review.
+
 ## 0.5.0 (2026-12-12): `conj43` on Lean 4.36
 
 The folder `conj43/` now holds exactly the files of the paper's source supplement version 2026-12-12

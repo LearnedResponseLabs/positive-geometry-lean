@@ -1,0 +1,24 @@
+{
+ "challenge_module": "Challenge.LaminarLayer2c",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.tiling_exists",
+  "Laminar.tiling_tile_reached",
+  "Laminar.tiling_laminar",
+  "Laminar.fill_split_separating",
+  "Laminar.fill_splits_eq",
+  "Laminar.piece_inh",
+  "Laminar.fill_tiles_eq_pieces",
+  "Laminar.fill_unique",
+  "Laminar.fill_iff_pieces_terminal",
+  "Laminar.pieces_ncard",
+  "Laminar.FillFixtures.stack6_fill",
+  "Laminar.FillFixtures.tetraPlus_no_fill"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

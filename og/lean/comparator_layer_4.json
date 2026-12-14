@@ -1,0 +1,36 @@
+{
+ "challenge_module": "Challenge.Layer4",
+ "solution_module": "OG.Layer4",
+ "theorem_names": [
+  "OG.L4.exchange_xing",
+  "OG.L4.staircase_build",
+  "OG.L4.build_consecutive",
+  "OG.L4.trajectory_transversal",
+  "OG.L4.record_count",
+  "OG.L4.V_staircase",
+  "OG.L4.cj_staircase",
+  "OG.L4.record_sum",
+  "OG.L4.staircase_positions",
+  "OG.L4.Z_monomials",
+  "OG.L4.leading_monomial",
+  "OG.L4.leading_matrix_det",
+  "OG.L4.staircase_bridges_pendant",
+  "OG.L4.staircase_pendant_record",
+  "OG.L4.exchange_partner_control",
+  "OG.L4.staircase_swap_control",
+  "OG.L4.V_after_control",
+  "OG.L4.V_arbitrary_control",
+  "OG.L4.cj_shift_control",
+  "OG.L4.leading_level0_control",
+  "OG.L4.prefix_bridge_control",
+  "OG.L4.consecutive_linear_control",
+  "OG.L4.transversal_top_control",
+  "OG.L4.Z_monomials_loop_control"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

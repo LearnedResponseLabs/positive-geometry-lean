@@ -1,0 +1,32 @@
+{
+ "challenge_module": "Challenge.LaminarLayer1",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.cellCircuit_ne_zero",
+  "Laminar.posSide_nonempty",
+  "Laminar.negSide_nonempty",
+  "Laminar.sideForm_affine",
+  "Laminar.sideForm_others",
+  "Laminar.sideForm_ne_zero",
+  "Laminar.circuit_side_relation",
+  "Laminar.splitPair_iff",
+  "Laminar.splitPairs_card",
+  "Laminar.split_covers_iff",
+  "Laminar.supporting_iff",
+  "Laminar.avoids_iff",
+  "Laminar.side_admissible_iff",
+  "Laminar.frozen_iff",
+  "Laminar.CellFixtures.tetraPlus_gp",
+  "Laminar.CellFixtures.tetraPlus_sides",
+  "Laminar.CellFixtures.tetraPlus_splits",
+  "Laminar.CellFixtures.tetraPlus_supporting",
+  "Laminar.CellFixtures.tetraPlus_frozen",
+  "Laminar.CellFixtures.tetraPlus_not_frozen"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "challenge_module": "Challenge.Controls",
+ "solution_module": "OG.Controls",
+ "theorem_names": [
+  "OG.Control.all_resolutions_count",
+  "OG.Control.minus_complement_fails",
+  "OG.Control.duplicate_identity_fails",
+  "OG.Control.glued_chart_fails",
+  "OG.Control.disconnected_plant"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "challenge_module": "Challenge.LaminarLayer0",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.convexPosition_iff_convexIndependent",
+  "Laminar.hull_isCompact",
+  "Laminar.generalPosition_iff_orient_ne_zero",
+  "Laminar.orient_continuous",
+  "Laminar.orient_sign_const",
+  "Laminar.gp_path_orient",
+  "Laminar.circuit_relation",
+  "Laminar.not_separable_of_circuit",
+  "Laminar.gp_path_keeps_block",
+  "Laminar.Fixtures.moment6_gp",
+  "Laminar.Fixtures.moment6_circuit",
+  "Laminar.Fixtures.moment6_blocked",
+  "Laminar.Fixtures.moment6_stays_blocked",
+  "Laminar.Fixtures.fillAB_gp",
+  "Laminar.Fixtures.fillAB_same_fill_orientations",
+  "Laminar.Fixtures.fillA_blocked",
+  "Laminar.Fixtures.fillB_separable",
+  "Laminar.Fixtures.no_gp_path_fillA_fillB",
+  "Laminar.Fixtures.zero_plus_control",
+  "Laminar.Fixtures.mixed_weights_control",
+  "Laminar.Fixtures.empty_family_control",
+  "Laminar.Fixtures.interval_feasible_iff",
+  "Laminar.Fixtures.interval_controls"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

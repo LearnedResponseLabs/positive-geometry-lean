@@ -1,0 +1,28 @@
+{
+ "challenge_module": "Challenge.LaminarDual1",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.volume_cornerSimplex",
+  "Laminar.volume_paramTriangle",
+  "Laminar.polarAt_convexHull",
+  "Laminar.volume_polarAt_lt_top",
+  "Laminar.dualVolume_pos",
+  "Laminar.dualVolume_simplex",
+  "Laminar.dualVolume_simplex_two",
+  "Laminar.dualVolume_simplex_three",
+  "Laminar.dualVolume_stack",
+  "Laminar.dualVolume_circuit_two",
+  "Laminar.dualVolume_circuit_three",
+  "Laminar.dualVolume_polygon_fan",
+  "Laminar.dualVolume_polygon_triangulation",
+  "Laminar.dualVolume_stacking",
+  "Laminar.DualFixtures.stdTriangle_centroid",
+  "Laminar.DualFixtures.lamQuad_dualVolume"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

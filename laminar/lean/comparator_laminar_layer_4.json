@@ -1,0 +1,28 @@
+{
+ "challenge_module": "Challenge.LaminarLayer4",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.simplex_points_terminal_iff",
+  "Laminar.simplex_point_admissible_iff",
+  "Laminar.simplex_point_admissible_card",
+  "Laminar.stacked_interior_separators",
+  "Laminar.stacked_interior_pieces",
+  "Laminar.stacked_interior_piece_inh",
+  "Laminar.stacked_interior_fill_iff",
+  "Laminar.stacked_interior_fill_tiles",
+  "Laminar.stacked_hull_facets_iff_neighbours",
+  "Laminar.one_point_fill",
+  "Laminar.one_point_piece_splits",
+  "Laminar.capping_fill",
+  "Laminar.frozen_tile_iff",
+  "Laminar.FrozenFixtures.tetraCaps_fill",
+  "Laminar.FrozenFixtures.octa4_edges_parity",
+  "Laminar.FrozenFixtures.octa4_fill"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

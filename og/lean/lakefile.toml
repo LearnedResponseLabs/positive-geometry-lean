@@ -1,0 +1,30 @@
+name = "LeanOG"
+version = "0.1.0"
+defaultTargets = ["OG"]
+
+# Mathlib comes through PaperLib at the pinned revision (tag v4.36.0), as in conj43/ since 0.5.0; see
+# lake-manifest.json (conj43/lean/lake-manifest.json with the root package renamed).
+[[require]]
+name = "PaperLib"
+git = "https://github.com/google-deepmind/formal-papers"
+rev = "e40841e338ca701766205118b02a9f4339ceef94"
+
+# `OG.lean` imports the layer 0 library; the other solution modules (OG.Layer1, OG.Layer1B, OG.Layer3, OG.Layer3B,
+# OG.Layer4, OG.Controls) are separate roots, so build every module under the folder.
+[[lean_lib]]
+name = "OG"
+globs = ["OG", "OG.+"]
+
+# There is no root module `Challenge`: build every module under the folder.
+[[lean_lib]]
+name = "Challenge"
+globs = ["Challenge.+"]
+
+# TP/Defs.lean and the four LGV modules it imports: unchanged copies of conj43/lean/TP/Defs.lean and
+# conj43/lean/LGV/ in positive-geometry-lean 0.5.0.
+[[lean_lib]]
+name = "TP"
+globs = ["TP.Defs"]
+
+[[lean_lib]]
+name = "LGV"

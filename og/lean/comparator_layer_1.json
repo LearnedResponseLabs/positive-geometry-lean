@@ -1,0 +1,23 @@
+{
+ "challenge_module": "Challenge.Layer1",
+ "solution_module": "OG.Layer1",
+ "theorem_names": [
+  "OG.necklace_liftable",
+  "OG.forced_pivot",
+  "OG.P_refutation",
+  "OG.plucker_three_term_rank_two",
+  "OG.nonbasis_comparability_control",
+  "OG.forced_pivot_stateB_control",
+  "OG.sync_uniform_control",
+  "OG.plucker_sign_control",
+  "OG.bc_chart_unconstrained_control",
+  "OG.forced_pivot_basis",
+  "OG.plucker_three_term_rows"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

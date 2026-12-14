@@ -1,0 +1,18 @@
+{
+ "challenge_module": "Challenge.LaminarLayer6b3",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.balanced_xor",
+  "Laminar.exists_realization_separable_pair_iff",
+  "Laminar.twoSections_iff_exists_thin",
+  "Laminar.twoSections_fill_classes_ncard",
+  "Laminar.separable_pairs_ncard",
+  "Laminar.exists_path_to_separable"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

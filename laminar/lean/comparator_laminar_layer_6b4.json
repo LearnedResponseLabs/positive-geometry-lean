@@ -1,0 +1,21 @@
+{
+ "challenge_module": "Challenge.LaminarLayer6b4",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.corner_plane_iff",
+  "Laminar.corner_separable_iff",
+  "Laminar.corner_separable_iff_crossings",
+  "Laminar.book_pages_angular",
+  "Laminar.book_separable_iff_pos",
+  "Laminar.book_separable_iff_neg",
+  "Laminar.book_sections_ncard",
+  "Laminar.book_crossing_mem",
+  "Laminar.book_crossing_order"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

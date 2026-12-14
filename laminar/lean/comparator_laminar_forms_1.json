@@ -1,0 +1,31 @@
+{
+ "challenge_module": "Challenge.LaminarForms1",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.simplexForm_three",
+  "Laminar.simplexForm_eq_bary",
+  "Laminar.simplexForm_eq_sign_mul",
+  "Laminar.simplexForm_pos",
+  "Laminar.simplexForm_perm",
+  "Laminar.signedForm_perm",
+  "Laminar.simplexForm_affine",
+  "Laminar.signedForm_stellar",
+  "Laminar.simplexForm_stellar_interior",
+  "Laminar.circuit_flip",
+  "Laminar.circuit_triangulation",
+  "Laminar.residueFn_clear",
+  "Laminar.residueFn_on_face",
+  "Laminar.residueFn_cancel",
+  "Laminar.positive_five_flip",
+  "Laminar.FormsFixtures.hexLift_gp",
+  "Laminar.FormsFixtures.pocketPoint_inside",
+  "Laminar.FormsFixtures.pocket_tile_values",
+  "Laminar.FormsFixtures.pocket_union_negative"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

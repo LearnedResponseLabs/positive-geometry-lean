@@ -1,0 +1,26 @@
+{
+ "challenge_module": "Challenge.LaminarLayer7",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.positive_sections_five",
+  "Laminar.positive_sections_six",
+  "Laminar.positive_sections_large",
+  "Laminar.positive_section_corners",
+  "Laminar.zigzag_rule_pos",
+  "Laminar.positive_tiles_inter",
+  "Laminar.positive_tiles_inter_five",
+  "Laminar.positive_bipyramid_symmetry",
+  "Laminar.no_spine_rule_five",
+  "Laminar.fill11_tetStack",
+  "Laminar.fill11_no_hamiltonian",
+  "Laminar.fill11_separable",
+  "Laminar.throughPlane_plucker",
+  "Laminar.throughPlane_tp"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

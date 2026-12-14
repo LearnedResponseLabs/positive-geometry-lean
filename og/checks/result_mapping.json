@@ -1,0 +1,574 @@
+{
+ "papers": {
+  "MS": "Matching Strata and Integral Models of the Orthogonal Grassmannian",
+  "CF": "Canonical Forms and Deck Models for the Positive Orthogonal Grassmannian"
+ },
+ "note": "A paper statement is given where a compared theorem corresponds to one; the correspondence is a reading of the frozen statement against the papers, made by hand. Theorems without one are finite tables, implementation identities or controls.",
+ "configurations": [
+  {
+   "name": "layer_0",
+   "challenge_module": "Challenge.Layer0",
+   "solution_module": "OG.Layer0",
+   "theorems": [
+    {
+     "name": "OG.lift_eta_lift",
+     "paper": "MS Section 1, the paired chart"
+    },
+    {
+     "name": "OG.lift_isotropic",
+     "paper": "MS Section 1, the paired chart"
+    },
+    {
+     "name": "OG.facets_two",
+     "paper": "MS Theorem 7.14 (the rank-two minor computation in its proof)"
+    },
+    {
+     "name": "OG.pair_count_sum",
+     "paper": "MS Lemma 3.1 (the count)"
+    },
+    {
+     "name": "OG.top_uniform",
+     "paper": "MS Lemma 2.3 (the matroid sentence)"
+    },
+    {
+     "name": "OG.plucker_eq_maxMinor",
+     "paper": null
+    },
+    {
+     "name": "OG.eval_Z",
+     "paper": null
+    },
+    {
+     "name": "OG.catalogue_complete_small",
+     "paper": null
+    },
+    {
+     "name": "OG.matching_counts",
+     "paper": null
+    },
+    {
+     "name": "OG.cover_counts",
+     "paper": null
+    },
+    {
+     "name": "OG.rank_two_small",
+     "paper": null
+    },
+    {
+     "name": "OG.closure_tables_small",
+     "paper": null
+    },
+    {
+     "name": "OG.closures_agree_small",
+     "paper": null
+    },
+    {
+     "name": "OG.gamma_small",
+     "paper": null
+    },
+    {
+     "name": "OG.top_coatoms_corrected",
+     "paper": "MS Lemma 7.5 (first sentence, ranks 2 to 4)"
+    },
+    {
+     "name": "OG.top_coatoms_one",
+     "paper": null
+    },
+    {
+     "name": "OG.liftable_small",
+     "paper": "MS Lemma 2.4 (finite check through rank four)"
+    },
+    {
+     "name": "OG.shape_counts",
+     "paper": null
+    },
+    {
+     "name": "OG.catalogue_valid_small",
+     "paper": null
+    },
+    {
+     "name": "OG.gamma_connected_small",
+     "paper": null
+    }
+   ]
+  },
+  {
+   "name": "layer_0_controls",
+   "challenge_module": "Challenge.Controls",
+   "solution_module": "OG.Controls",
+   "theorems": [
+    {
+     "name": "OG.Control.all_resolutions_count",
+     "paper": null
+    },
+    {
+     "name": "OG.Control.minus_complement_fails",
+     "paper": null
+    },
+    {
+     "name": "OG.Control.duplicate_identity_fails",
+     "paper": null
+    },
+    {
+     "name": "OG.Control.glued_chart_fails",
+     "paper": null
+    },
+    {
+     "name": "OG.Control.disconnected_plant",
+     "paper": null
+    }
+   ]
+  },
+  {
+   "name": "layer_1",
+   "challenge_module": "Challenge.Layer1",
+   "solution_module": "OG.Layer1",
+   "theorems": [
+    {
+     "name": "OG.necklace_liftable",
+     "paper": "MS Lemma 2.12"
+    },
+    {
+     "name": "OG.forced_pivot",
+     "paper": "MS Theorem 2.13 (the clauses about M_rho and M_{s_i rho})"
+    },
+    {
+     "name": "OG.P_refutation",
+     "paper": null
+    },
+    {
+     "name": "OG.plucker_three_term_rank_two",
+     "paper": null
+    },
+    {
+     "name": "OG.nonbasis_comparability_control",
+     "paper": null
+    },
+    {
+     "name": "OG.forced_pivot_stateB_control",
+     "paper": null
+    },
+    {
+     "name": "OG.sync_uniform_control",
+     "paper": null
+    },
+    {
+     "name": "OG.plucker_sign_control",
+     "paper": null
+    },
+    {
+     "name": "OG.bc_chart_unconstrained_control",
+     "paper": null
+    },
+    {
+     "name": "OG.forced_pivot_basis",
+     "paper": "MS Theorem 2.13 (the clauses about M_rho and M_{s_i rho})"
+    },
+    {
+     "name": "OG.plucker_three_term_rows",
+     "paper": null
+    }
+   ]
+  },
+  {
+   "name": "layer_1b",
+   "challenge_module": "Challenge.Layer1B",
+   "solution_module": "OG.Layer1B",
+   "theorems": [
+    {
+     "name": "OG.necklace_liftable",
+     "paper": "MS Lemma 2.12"
+    },
+    {
+     "name": "OG.forced_pivot",
+     "paper": "MS Theorem 2.13 (the clauses about M_rho and M_{s_i rho})"
+    },
+    {
+     "name": "OG.P_refutation",
+     "paper": null
+    },
+    {
+     "name": "OG.plucker_three_term_rank_two",
+     "paper": null
+    },
+    {
+     "name": "OG.nonbasis_comparability_control",
+     "paper": null
+    },
+    {
+     "name": "OG.forced_pivot_stateB_control",
+     "paper": null
+    },
+    {
+     "name": "OG.sync_uniform_control",
+     "paper": null
+    },
+    {
+     "name": "OG.plucker_sign_control",
+     "paper": null
+    },
+    {
+     "name": "OG.bc_chart_unconstrained_control",
+     "paper": null
+    },
+    {
+     "name": "OG.forced_pivot_basis",
+     "paper": "MS Theorem 2.13 (the clauses about M_rho and M_{s_i rho})"
+    },
+    {
+     "name": "OG.plucker_three_term_rows",
+     "paper": null
+    },
+    {
+     "name": "OG.plucker_three_term",
+     "paper": null
+    },
+    {
+     "name": "OG.resolution_drop",
+     "paper": "MS Lemma 2.5 (the formula)"
+    },
+    {
+     "name": "OG.trichotomy",
+     "paper": "MS Lemma 2.6 (without the state-C clause)"
+    },
+    {
+     "name": "OG.liftable_exists",
+     "paper": "MS Lemma 2.4"
+    },
+    {
+     "name": "OG.A_empty_iff_top",
+     "paper": "MS Lemma 2.4 (with its converse)"
+    },
+    {
+     "name": "OG.adjacent_crossing",
+     "paper": "MS Lemma 2.19"
+    },
+    {
+     "name": "OG.lowering_components",
+     "paper": "MS Lemma 2.20 (the reverse update)"
+    },
+    {
+     "name": "OG.sorted_sign_control",
+     "paper": null
+    },
+    {
+     "name": "OG.resolution_spectator_control",
+     "paper": null
+    },
+    {
+     "name": "OG.trichotomy_direction_control",
+     "paper": null
+    },
+    {
+     "name": "OG.liftable_top_control",
+     "paper": null
+    },
+    {
+     "name": "OG.A_empty_nontop_control",
+     "paper": null
+    },
+    {
+     "name": "OG.adjacent_rank_one_control",
+     "paper": null
+    },
+    {
+     "name": "OG.lowering_split_control",
+     "paper": null
+    },
+    {
+     "name": "OG.bc_nonbasis",
+     "paper": "MS Lemma 2.22"
+    },
+    {
+     "name": "OG.bc_upper_liftable_control",
+     "paper": null
+    },
+    {
+     "name": "OG.sync_residual_branch_control",
+     "paper": null
+    },
+    {
+     "name": "OG.bc_chart_scaled_control",
+     "paper": null
+    },
+    {
+     "name": "OG.sync_certificate",
+     "paper": null
+    },
+    {
+     "name": "OG.bc_chart_i",
+     "paper": null
+    },
+    {
+     "name": "OG.cover_lifting",
+     "paper": "MS Lemma 2.10 and Theorem 2.11"
+    },
+    {
+     "name": "OG.r4_stop_control",
+     "paper": null
+    },
+    {
+     "name": "OG.plucker_compl",
+     "paper": "MS Section 1, the paired chart (complementary minors)"
+    },
+    {
+     "name": "OG.complement_skew_control",
+     "paper": null
+    }
+   ]
+  },
+  {
+   "name": "layer_3",
+   "challenge_module": "Challenge.Layer3",
+   "solution_module": "OG.Layer3",
+   "theorems": [
+    {
+     "name": "OG.Layer3.cut_pairs_count",
+     "paper": "MS Lemma 3.3"
+    },
+    {
+     "name": "OG.Layer3.cut_pairs_location",
+     "paper": "MS Lemma 3.3"
+    },
+    {
+     "name": "OG.Layer3.cut_pairs_once",
+     "paper": "MS Lemma 3.3"
+    },
+    {
+     "name": "OG.Layer3.sum_class_partition",
+     "paper": "MS Lemma 3.9"
+    },
+    {
+     "name": "OG.Layer3.sum_class_card",
+     "paper": "MS Lemma 3.9"
+    },
+    {
+     "name": "OG.Layer3.sum_class_matching",
+     "paper": "MS Lemma 3.9"
+    },
+    {
+     "name": "OG.Layer3.minor_degrees",
+     "paper": "MS Lemma 3.5"
+    },
+    {
+     "name": "OG.Layer3.degree_profile",
+     "paper": "MS Lemma 3.6"
+    },
+    {
+     "name": "OG.Layer3.degree_dichotomy",
+     "paper": "MS Theorem 3.7"
+    },
+    {
+     "name": "OG.Layer3.trace_vacuity",
+     "paper": "MS Theorem 3.8"
+    },
+    {
+     "name": "OG.Layer3.frobTrace_add",
+     "paper": "MS Theorem 3.11 (an ingredient)"
+    },
+    {
+     "name": "OG.Layer3.frobTrace_frobenius",
+     "paper": "MS Theorem 3.11 (an ingredient)"
+    },
+    {
+     "name": "OG.Layer3.facets_compatible",
+     "paper": "MS Theorem 3.11 (compatibility with each cyclic facet F_j)"
+    }
+   ]
+  },
+  {
+   "name": "layer_3b",
+   "challenge_module": "Challenge.Layer3",
+   "solution_module": "OG.Layer3B",
+   "theorems": [
+    {
+     "name": "OG.Layer3.cut_pairs_count",
+     "paper": "MS Lemma 3.3"
+    },
+    {
+     "name": "OG.Layer3.cut_pairs_location",
+     "paper": "MS Lemma 3.3"
+    },
+    {
+     "name": "OG.Layer3.cut_pairs_once",
+     "paper": "MS Lemma 3.3"
+    },
+    {
+     "name": "OG.Layer3.sum_class_partition",
+     "paper": "MS Lemma 3.9"
+    },
+    {
+     "name": "OG.Layer3.sum_class_card",
+     "paper": "MS Lemma 3.9"
+    },
+    {
+     "name": "OG.Layer3.sum_class_matching",
+     "paper": "MS Lemma 3.9"
+    },
+    {
+     "name": "OG.Layer3.minor_degrees",
+     "paper": "MS Lemma 3.5"
+    },
+    {
+     "name": "OG.Layer3.minor_expansion",
+     "paper": "MS Proposition 3.4"
+    },
+    {
+     "name": "OG.Layer3.degree_profile",
+     "paper": "MS Lemma 3.6"
+    },
+    {
+     "name": "OG.Layer3.degree_dichotomy",
+     "paper": "MS Theorem 3.7"
+    },
+    {
+     "name": "OG.Layer3.trace_vacuity",
+     "paper": "MS Theorem 3.8"
+    },
+    {
+     "name": "OG.Layer3.newton_lowest",
+     "paper": "MS Theorem 3.10"
+    },
+    {
+     "name": "OG.Layer3.newton_unique_factorization",
+     "paper": "MS Theorem 3.10"
+    },
+    {
+     "name": "OG.Layer3.newton_coefficient",
+     "paper": "MS Theorem 3.10"
+    },
+    {
+     "name": "OG.Layer3.newton_vertex",
+     "paper": "MS Theorem 3.10"
+    },
+    {
+     "name": "OG.Layer3.newton_power_coefficient",
+     "paper": "MS Theorem 3.10"
+    },
+    {
+     "name": "OG.Layer3.frobTrace_add",
+     "paper": "MS Theorem 3.11 (an ingredient)"
+    },
+    {
+     "name": "OG.Layer3.frobTrace_frobenius",
+     "paper": "MS Theorem 3.11 (an ingredient)"
+    },
+    {
+     "name": "OG.Layer3.chart_splitting",
+     "paper": "MS Theorem 3.11"
+    },
+    {
+     "name": "OG.Layer3.splitting_map",
+     "paper": "MS Theorem 3.11"
+    },
+    {
+     "name": "OG.Layer3.facets_compatible",
+     "paper": "MS Theorem 3.11 (compatibility with each cyclic facet F_j)"
+    }
+   ]
+  },
+  {
+   "name": "layer_4",
+   "challenge_module": "Challenge.Layer4",
+   "solution_module": "OG.Layer4",
+   "theorems": [
+    {
+     "name": "OG.L4.exchange_xing",
+     "paper": "CF Lemma 4.12"
+    },
+    {
+     "name": "OG.L4.staircase_build",
+     "paper": "CF Theorem 4.13 (the matching part)"
+    },
+    {
+     "name": "OG.L4.build_consecutive",
+     "paper": "CF Lemma 4.11"
+    },
+    {
+     "name": "OG.L4.trajectory_transversal",
+     "paper": "CF Lemma 4.15"
+    },
+    {
+     "name": "OG.L4.record_count",
+     "paper": "CF Proposition 4.27 (the incidence count)"
+    },
+    {
+     "name": "OG.L4.V_staircase",
+     "paper": "CF Proposition 4.22 (the matching nonbasis form)"
+    },
+    {
+     "name": "OG.L4.cj_staircase",
+     "paper": "CF Proposition 4.28"
+    },
+    {
+     "name": "OG.L4.record_sum",
+     "paper": "CF Proposition 4.27 (the incidence count)"
+    },
+    {
+     "name": "OG.L4.staircase_positions",
+     "paper": "CF Lemma 4.31 (the move positions in its proof)"
+    },
+    {
+     "name": "OG.L4.Z_monomials",
+     "paper": "CF Lemma 4.29"
+    },
+    {
+     "name": "OG.L4.leading_monomial",
+     "paper": "CF Lemma 4.33"
+    },
+    {
+     "name": "OG.L4.leading_matrix_det",
+     "paper": "CF Proposition 4.34"
+    },
+    {
+     "name": "OG.L4.staircase_bridges_pendant",
+     "paper": "CF Lemma 4.10 (the staircase instance)"
+    },
+    {
+     "name": "OG.L4.staircase_pendant_record",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.exchange_partner_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.staircase_swap_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.V_after_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.V_arbitrary_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.cj_shift_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.leading_level0_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.prefix_bridge_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.consecutive_linear_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.transversal_top_control",
+     "paper": null
+    },
+    {
+     "name": "OG.L4.Z_monomials_loop_control",
+     "paper": null
+    }
+   ]
+  }
+ ]
+}

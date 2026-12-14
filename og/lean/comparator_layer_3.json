@@ -1,0 +1,25 @@
+{
+ "challenge_module": "Challenge.Layer3",
+ "solution_module": "OG.Layer3",
+ "theorem_names": [
+  "OG.Layer3.cut_pairs_count",
+  "OG.Layer3.cut_pairs_location",
+  "OG.Layer3.cut_pairs_once",
+  "OG.Layer3.sum_class_partition",
+  "OG.Layer3.sum_class_card",
+  "OG.Layer3.sum_class_matching",
+  "OG.Layer3.minor_degrees",
+  "OG.Layer3.degree_profile",
+  "OG.Layer3.degree_dichotomy",
+  "OG.Layer3.trace_vacuity",
+  "OG.Layer3.frobTrace_add",
+  "OG.Layer3.frobTrace_frobenius",
+  "OG.Layer3.facets_compatible"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "challenge_module": "Challenge.LaminarLayer6c",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.levelDisk_homeomorph_closedBall",
+  "Laminar.levelDisk_homeomorph_closedBall_rim"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

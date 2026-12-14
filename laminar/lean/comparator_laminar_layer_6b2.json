@@ -1,0 +1,16 @@
+{
+ "challenge_module": "Challenge.LaminarLayer6b2",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.tetStack_realizable",
+  "Laminar.exists_realization_separable",
+  "Laminar.separable_forall_iff_spineColouring",
+  "Laminar.exists_realization_blocking_iff"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "challenge_module": "Challenge.LaminarLayer9",
+ "solution_module": "Laminar",
+ "theorem_names": [
+  "Laminar.barrier_one_eq_log_simplexForm",
+  "Laminar.barrier_strictConvexOn",
+  "Laminar.barrier_min",
+  "Laminar.fisher_gradient",
+  "Laminar.fisherFlow_solution",
+  "Laminar.fisherFlow_cartesian",
+  "Laminar.xstar_not_mem",
+  "Laminar.fisherFlow_source_pos",
+  "Laminar.exit_rule",
+  "Laminar.catchment_eq_hull",
+  "Laminar.section_share",
+  "Laminar.source_area_lt",
+  "Laminar.bary_affine",
+  "Laminar.areaShares_not_affine",
+  "Laminar.torusOrbit_tendsto",
+  "Laminar.torusOrbit_from_source"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}
