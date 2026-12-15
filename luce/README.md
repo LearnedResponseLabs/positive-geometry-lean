@@ -2,7 +2,7 @@
 
 This library accompanies the cycles paper and the total-variation and excedances note. The papers present proof candidates pending external mathematical review.
 
-The two papers contain 63 numbered results: 58 in the cycles paper and five in the note. There are 62 Lean statement definitions. Proposition 3.5 of the note has a written proof but no Lean statement or proof here. The note's other four results (Theorems 2.1 and 3.1, Propositions 3.2 and 4.1) are statement coverage only: each is a Lean definition of the statement, as a proposition, with no proof or derivation in this library, and no comparison group selects it.
+The two papers contain 70 numbered results: 58 in the cycles paper and twelve in the note (theorems, lemmas, propositions, corollaries, the hypothesis and the conjecture; remarks are not counted). There are 62 Lean statement definitions. Eight results of the note have written proofs but no Lean statement or proof here: Proposition 3.5 and the seven results of its Subsection 3.1, Lemma 3.7 to Proposition 3.13. The note's other four results (Theorems 2.1 and 3.1, Propositions 3.2 and 4.1) are statement coverage only: each is a Lean definition of the statement, as a proposition, with no proof or derivation in this library, and no comparison group selects it.
 
 The Lean source contains proof terms for eighteen full numbered cycles statements, eight outright and ten from stated premises. It also derives Proposition 9.2(b) from Lemma 8.2. The derivation of Lemma 10.6 assumes the Lean statements of Lemmas 10.1 and 10.5. The latter packages the clock estimates together with singleton supply. Both premises remain unproved in this library. The main theorems are not fully machine-checked. The 36 supporting TwoPaths targets are internal proof structure, not 36 additional paper results.
 
@@ -78,4 +78,11 @@ Lean v4.33.0-rc1 and the dependency revisions in lean/lake-manifest.json are req
 | TV note | Theorem 3.1 | stated only |
 | TV note | Proposition 3.2 | stated only |
 | TV note | Proposition 3.5 | not formalized |
+| TV note | Lemma 3.7 | not formalized |
+| TV note | Theorem 3.8 | not formalized |
+| TV note | Theorem 3.9 | not formalized |
+| TV note | Corollary 3.10 | not formalized |
+| TV note | Proposition 3.11 | not formalized |
+| TV note | Proposition 3.12 | not formalized |
+| TV note | Proposition 3.13 | not formalized |
 | TV note | Proposition 4.1 | stated only |

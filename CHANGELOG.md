@@ -3,10 +3,25 @@
 This repository holds the Lean 4 formalizations of Learned Response Labs, one folder per project. This file records
 each addition, newest first. The papers' results are proof candidates pending external review.
 
+## 0.6.4 (2026-12-15): Luce result counts and the 0.6.3 archive DOI
+
+No Lean file, check or retained report changed.
+
+- Version 0.6.3 is archived as [10.5281/zenodo.25242583](https://doi.org/10.5281/zenodo.25242583). `CITATION.cff`, the README and the
+  0.6.3 entry below give that DOI where they said it was to be assigned.
+  [10.5281/zenodo.25099103](https://doi.org/10.5281/zenodo.25099103) resolves to the latest version.
+- **`luce/`**: the total-variation and excedances note now has twelve numbered results. Its Subsection 3.1 adds
+  Lemma 3.7, Theorems 3.8 and 3.9, Corollary 3.10 and Propositions 3.11 to 3.13, none of them formalized here. The
+  README, its result table and `checks/result_mapping.json` count 70 numbered results in the two papers (58 in the
+  cycles paper and twelve in the note) where they counted 63; `MANIFEST.json` records the two new digests. The cycles
+  paper's counts are unchanged: eight results proved outright, ten derived from stated premises, one partially proved
+  and 39 stated only. The result numbers in the README, the mapping and the Lean comments agree with the current
+  numbering of both papers.
+
 ## 0.6.3 (2026-12-15): Luce statement locator
 
 No Lean statement, definition or proof changed, and no check or retained report changed; only Lean comments were
-corrected. The archive DOI of this version is to be assigned.
+corrected. This version is archived as [10.5281/zenodo.25242583](https://doi.org/10.5281/zenodo.25242583).
 
 - **`luce/`**: the README, `checks/result_mapping.json` and the comment on `prop_mallows_tv` in
   `lean/LuceCycles/Statements/Section12.lean` identify the Mallows statement as Proposition 4.1 of the total-variation

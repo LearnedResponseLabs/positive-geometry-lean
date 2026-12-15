@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5432,
-      "sha256": "230d7c82a02fc4b40ad2728d2e92408e814ccde6742be3c3aedbb9f0f075e39d"
+      "bytes": 5947,
+      "sha256": "89edafd584e0495b3b9c3578664455fe4e52785c806d92a304d242d7926b0bcc"
     },
     {
       "path": "RIGHTS.md",
@@ -37,8 +37,8 @@
     },
     {
       "path": "checks/result_mapping.json",
-      "bytes": 25248,
-      "sha256": "9f8fa9a8ed456b86c1d3b3c874208e7fb96d2ab8bf666a53d126a74adc934b4d"
+      "bytes": 27703,
+      "sha256": "20fdaa377950197260eb4d030444a5c4fe79e2387a788c60b57d9e40c8153ca2"
     },
     {
       "path": "checks/validation.json",

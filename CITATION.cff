@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the archived version you used (its Zenodo DOI), together with the paper of the project you used."
 type: software
 title: "positive-geometry-lean: positive geometry and Luce permutations"
-version: "0.6.3"
+version: "0.6.4"
 authors:
   - family-names: Guetz
     given-names: Adam
@@ -15,9 +15,11 @@ identifiers:
     value: 10.5281/zenodo.25099103
     description: "All versions (resolves to the latest)"
   - type: doi
+    value: 10.5281/zenodo.25242583
+    description: "Version 0.6.3"
+  - type: doi
     value: 10.5281/zenodo.25213123
     description: "Version 0.6.2"
-  # Version 0.6.3: DOI to be assigned
   - type: doi
     value: 10.5281/zenodo.23676890
     description: "The conj43 source supplement, all versions; version 2026-12-15 is this version's conj43, as in 0.6.2"
