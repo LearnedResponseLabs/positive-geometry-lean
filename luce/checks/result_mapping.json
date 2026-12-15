@@ -851,7 +851,7 @@
       "label": "prop:mallows-tv",
       "paper": "tv_excedances",
       "kind": "proposition",
-      "number": "2.2",
+      "number": "4.1",
       "title": "Mallows",
       "lean_name": "LuceCycles.Statements.prop_mallows_tv",
       "status": "stated only",

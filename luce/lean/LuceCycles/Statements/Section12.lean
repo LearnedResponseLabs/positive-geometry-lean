@@ -27,7 +27,7 @@ def thm_tv : Prop :=
     (Tendsto (positiveSizes (tvScale β)) atTop atTop →
       Tendsto (fun k => plDistance (linearScores (n := k + 1)) (β (k + 1))) atTop (𝓝 1)))
 
-/-- Proposition 2.2 (Mallows) (TV and excedances note), prop:mallows-tv. -/
+/-- Proposition 4.1 (Mallows) (TV and excedances note), prop:mallows-tv. -/
 def prop_mallows_tv : Prop :=
   ∀ q : ℕ → ℝ,
     let scale := fun k : ℕ => Real.rpow (k + 1) (3 / 2) * (1 - q (k + 1))

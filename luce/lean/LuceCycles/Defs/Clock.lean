@@ -73,7 +73,7 @@ noncomputable def permLaw (n : ℕ) (a : Arrangement) (d : ℝ) :
     Measure (Equiv.Perm (Fin n)) :=
   ∑ σ : Equiv.Perm (Fin n), ENNReal.ofReal (plMass (rate a d) σ.symm) • Measure.dirac σ
 
-/-- Section 12. The uniform law on a finite type. -/
+/-- TV and excedances note, Sections 2 and 4, and throughout. The uniform law on a finite type. -/
 noncomputable def uniformFinite (α : Type*) [MeasurableSpace α] : Measure α :=
   uniformOn Set.univ
 

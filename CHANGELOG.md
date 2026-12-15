@@ -3,6 +3,21 @@
 This repository holds the Lean 4 formalizations of Learned Response Labs, one folder per project. This file records
 each addition, newest first. The papers' results are proof candidates pending external review.
 
+## 0.6.3 (2026-12-15): Luce statement locator
+
+No Lean statement, definition or proof changed, and no check or retained report changed; only Lean comments were
+corrected. The archive DOI of this version is to be assigned.
+
+- **`luce/`**: the README, `checks/result_mapping.json` and the comment on `prop_mallows_tv` in
+  `lean/LuceCycles/Statements/Section12.lean` identify the Mallows statement as Proposition 4.1 of the total-variation
+  and excedances note. Version 0.6.2 called it Proposition 2.2, its number in an earlier revision of the note.
+  The comments of six definition files in `lean/LuceCycles/Defs/` (`Clock`, `Displacement`, `NoClosure`, `Profiles`,
+  `WindowPaths`, `WindowStops`) cited an earlier revision of the cycles paper, before its total-variation and
+  excedance sections became the note and its critical-window two-point analysis and numerical sections were moved
+  out. They now cite the current result of either paper where one corresponds, and otherwise say what the definition
+  is for. `MANIFEST.json` records the new digests of the nine changed files. The other result numbers in the README,
+  the result mapping and the Lean comments agree with the current numbering of both papers.
+
 ## 0.6.2 (2026-12-15): conj43 README numbering
 
 No Lean file, check or retained report changed.

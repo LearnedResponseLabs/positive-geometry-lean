@@ -5,11 +5,11 @@ open MeasureTheory
 
 namespace LuceCycles
 
-/-- Lemma 10.14. A primary query carries its rank, and a secondary query
+/-- Section 10.3. A primary query carries its rank, and a secondary query
 carries the cut's primary rank and the row being queried. -/
 abbrev WindowQuery (n : ℕ) := Fin n × Option (Fin n)
 
-/-- Lemma 10.14. The top-down query schedule for H cuts, with fixed label order
+/-- Section 10.3. The top-down query schedule for H cuts, with fixed label order
 within each secondary batch. -/
 def shortWindowQueries {n : ℕ} (arr : Arrangement) (b rows : Fin n → ℕ)
     (start H : ℕ) : List (WindowQuery n) :=
@@ -20,13 +20,13 @@ def shortWindowQueries {n : ℕ} (arr : Arrangement) (b rows : Fin n → ℕ)
         decide (rows i = 1 ∧ b i = n + 1 - index j)) else []
     (j, none) :: secondary.map (fun i => (j, some i))
 
-/-- Lemma 10.14. The initial schedule test from stop (iv).
+/-- Lemma 10.6, stop (iv) of its proof. The initial schedule test.
 The number of secondary queries is measurable from the deadlines and allotment. -/
 def ShortSchedulePass {n : ℕ} (arr : Arrangement) (w : ℝ) (H : ℕ)
     (queries : List (WindowQuery n)) : Prop :=
   arr = .fastFirst ∨ (queries.filter fun query => query.2.isSome).length ≤ ⌈H + 2 * w⌉₊
 
-/-- Lemma 10.14. Entering a query reveals its actual edge, as a row
+/-- Section 10.3. Entering a query reveals its actual edge, as a row
 or column query according to the scheduled part. -/
 noncomputable def revealWindowQuery {n : ℕ} (σ : Equiv.Perm (Fin n)) (G : PartialGraph n)
     (query : WindowQuery n) : PartialGraph n :=
@@ -34,7 +34,7 @@ noncomputable def revealWindowQuery {n : ℕ} (σ : Equiv.Perm (Fin n)) (G : Par
   | none => extendGraph G σ (fun _ r => r = query.1)
   | some i => extendGraph G σ (fun i' _ => i' = i)
 
-/-- Lemma 10.14. The local supply checks and the fast-last tests from stop (iv).
+/-- Lemma 10.6, stop (iv) of its proof. The local supply checks and the fast-last tests.
 The checkpoint is the marked-path checkpoint from the ambient exposure. -/
 def WindowQueryPass {n : ℕ} (arr : Arrangement) (w p₀ : ℝ) (b rows : Fin n → ℕ)
     (mark : Fin n) (checkpoint : ℕ) (G : PartialGraph n) (query : WindowQuery n) : Prop :=
@@ -55,8 +55,8 @@ def WindowQueryPass {n : ℕ} (arr : Arrangement) (w p₀ : ℝ) (b rows : Fin n
     ∀ h, openHead G mark = some h →
       (index h ≤ n / 2 ∧ rows h = 0) ∨ (n - n / 2 < index h ∧ rows h = 1))
 
-/-- Lemma 10.14. Closure during the query sequence, with every test before
-and including the closing query passing. -/
+/-- For a bound on closures in a short window. Closure during the query sequence,
+with every test before and including the closing query passing. -/
 def ClosesBeforeWindowStop {n : ℕ} (arr : Arrangement) (w p₀ : ℝ)
     (b rows : Fin n → ℕ) (mark : Fin n) (checkpoint H : ℕ)
     (G : PartialGraph n) (queries : List (WindowQuery n)) (σ : Equiv.Perm (Fin n)) : Prop :=

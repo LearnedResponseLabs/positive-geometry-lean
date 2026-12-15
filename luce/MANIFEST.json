@@ -13,7 +13,7 @@
     {
       "path": "README.md",
       "bytes": 5432,
-      "sha256": "fef3743eba1a67e70c04a1f3f779c48cc877a4458220df1be7d4179e139f4d9d"
+      "sha256": "230d7c82a02fc4b40ad2728d2e92408e814ccde6742be3c3aedbb9f0f075e39d"
     },
     {
       "path": "RIGHTS.md",
@@ -38,7 +38,7 @@
     {
       "path": "checks/result_mapping.json",
       "bytes": 25248,
-      "sha256": "18f8c26f3e83b42f6b1af856898ee86bbd8f910f7212c15891a88140a6df8cb3"
+      "sha256": "9f8fa9a8ed456b86c1d3b3c874208e7fb96d2ab8bf666a53d126a74adc934b4d"
     },
     {
       "path": "checks/validation.json",
@@ -92,8 +92,8 @@
     },
     {
       "path": "lean/LuceCycles/Defs/Clock.lean",
-      "bytes": 4760,
-      "sha256": "b45bc43c50dbf7964d753f32a87f395fd348e02cf614f365e64fb19b245232a7"
+      "bytes": 4806,
+      "sha256": "f40389c8ea67d16ce10fa37d994986fc49224536925b769c159e772cce477e31"
     },
     {
       "path": "lean/LuceCycles/Defs/Comparison.lean",
@@ -117,8 +117,8 @@
     },
     {
       "path": "lean/LuceCycles/Defs/Displacement.lean",
-      "bytes": 2725,
-      "sha256": "fe88f43368634646ae1f9d7f551d0e68e6d341d09a893fd26254e9a2a2fe555c"
+      "bytes": 2958,
+      "sha256": "dc0c9956e4f8fbf40f0b3092cfe4059ec38634731df65142ca8778fceef1a0a4"
     },
     {
       "path": "lean/LuceCycles/Defs/Dust.lean",
@@ -152,8 +152,8 @@
     },
     {
       "path": "lean/LuceCycles/Defs/NoClosure.lean",
-      "bytes": 8561,
-      "sha256": "3ae3753c1dcda90dbcca7586fd880797f5b3c61d054a9cd83276d488693e9acd"
+      "bytes": 8931,
+      "sha256": "79f3c916205adc291c6713b3bd66c484e2691403360af319ce4bd62dc4ebe59f"
     },
     {
       "path": "lean/LuceCycles/Defs/Parity.lean",
@@ -167,8 +167,8 @@
     },
     {
       "path": "lean/LuceCycles/Defs/Profiles.lean",
-      "bytes": 3167,
-      "sha256": "a5695e29dfd1a6c12f47e0a19825e605977ba42b117f65fe344e9ebf72dfa84b"
+      "bytes": 3493,
+      "sha256": "b628084fbe09f99a860090a86eaeac6a945af5430582db91824e771dc70234f5"
     },
     {
       "path": "lean/LuceCycles/Defs/Window.lean",
@@ -177,13 +177,13 @@
     },
     {
       "path": "lean/LuceCycles/Defs/WindowPaths.lean",
-      "bytes": 3713,
-      "sha256": "0508d2fd4721dbd8a20cbc98d62e7f3d06bde2e5f9364f9e1387ea665fbd1ad5"
+      "bytes": 3874,
+      "sha256": "8ad6f850f19480a1ed986ce0f6830409f8fa5f69ecb4adcb5043cc265befc47e"
     },
     {
       "path": "lean/LuceCycles/Defs/WindowStops.lean",
-      "bytes": 3453,
-      "sha256": "f6a937985e3dcc1b6e4df2c9a402948f5bd13789954f80fe33ea6914b9a7befa"
+      "bytes": 3502,
+      "sha256": "8528d7667145f5e80375492f788444b8421fe99b0cecd2c306cf9c72025033ff"
     },
     {
       "path": "lean/LuceCycles/Restatements.lean",
@@ -248,7 +248,7 @@
     {
       "path": "lean/LuceCycles/Statements/Section12.lean",
       "bytes": 2081,
-      "sha256": "633126981ee2e0cd257ecf7be884bc8ac90a83e271de6f1bbbc25082e058ce79"
+      "sha256": "fd5e7021f5c5f74d050e1732f4235c93ba7c5bb41c67289710309a3c23fb5ec8"
     },
     {
       "path": "lean/LuceCycles/Statements/Section13.lean",
