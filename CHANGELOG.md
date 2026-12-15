@@ -3,11 +3,21 @@
 This repository holds the Lean 4 formalizations of Learned Response Labs, one folder per project. This file records
 each addition, newest first. The papers' results are proof candidates pending external review.
 
+## 0.6.2 (2026-12-15): conj43 README numbering
+
+No Lean file, check or retained report changed.
+
+- **`conj43/`**, also the paper's source supplement, version 2026-12-15: the README cites the paper's statements by the
+  numbering of its version of 11 December 2026. Version 0.6.1 used an earlier revision's numbers for some of them:
+  Corollaries 15 and 16 (were 31 and 32), Lemma 11 (was 14), Lemmas 29–33 (were 17–21) and Lemma 37 (was 5). The
+  repository README's tables follow, and its `conj43/` row cites that version of the paper
+  ([10.5281/zenodo.25139932](https://doi.org/10.5281/zenodo.25139932)) in place of the version of 26 October 2026.
+
 ## 0.6.1 (2026-12-14): corrections after an outside review
 
 No frozen statement, definition or proof changed; only the comments of two `og/` Lean files were reworded. Version
-0.6.0 was tagged but not archived; its reserved archive DOI,
-[10.5281/zenodo.25213123](https://doi.org/10.5281/zenodo.25213123), holds this version. The entries for earlier
+0.6.0 and version 0.6.1 were tagged without separate archives. The reserved DOI
+[10.5281/zenodo.25213123](https://doi.org/10.5281/zenodo.25213123) is assigned to version 0.6.2. The entries for earlier
 versions keep the paper numbers and titles of their time.
 
 - **`conj43/`**, also the paper's source supplement, version 2026-12-14:
@@ -50,7 +60,7 @@ The papers' results remain proof candidates pending external review.
 ## 0.6.0 (2026-12-14): `laminar` and `og`
 
 Two projects, both on Lean 4.36.0 with Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (tag `v4.36.0`).
-Archived as [10.5281/zenodo.25213123](https://doi.org/10.5281/zenodo.25213123).
+Tagged without a separate archive.
 
 - **`laminar/`** accompanies *Laminar Split Tilings: Canonical Forms, Fisher Fibers and Weighted Santaló Points*.
   22 Comparator configurations compare 262 frozen statements, all proved. Up to the translation of definitions

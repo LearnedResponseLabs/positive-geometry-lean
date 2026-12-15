@@ -1,6 +1,7 @@
 # Source supplement to Galashin's Conjecture 4.3 via a convex gradient
 
-Adam Guetz. Source supplement version 2026-12-14.
+Adam Guetz. Source supplement version 2026-12-15. The paper's statements are cited by the numbering of its version of
+11 December 2026 (10.5281/zenodo.25139932).
 
 This is the coloop-inclusive Lean source accompanying the revised proof candidate *Galashin's Conjecture 4.3 via a
 convex gradient* (the revision whose Appendix A names this supplement), together with two standalone finite checks. It
@@ -8,15 +9,16 @@ replaces the unpublished 2026-09-23 snapshot, which predates the analytic statem
 frozen challenge files that the paper's Appendix A names, the 2026-10-16 snapshot, which predates the fourteen
 statements of the sharp modulus, the first form of the cycle count and the shift, and the 2026-10-18 snapshot, which
 predates the two statements of the inverse-Lipschitz bound and the three of loop deletion, and the 2026-10-22b snapshot,
-whose statement of Corollary 31 was weaker (uniqueness only among the preimages that minimize) and in no Comparator
+whose statement of Corollary 15 was weaker (uniqueness only among the preimages that minimize) and in no Comparator
 configuration, the 2026-10-23 snapshot, which predates the thirty-two statements of the window lemmas, the ordinary
 necklace minors and the component reduction, and the 2026-10-26 snapshot, which was written for Lean 4.33.0-rc1 and
 predates the three non-vacuity witnesses of the extensions and the ten statements of the partition-free sandwich,
 and the 2026-12-12 version, whose first finite check stopped before writing its report on a fresh extraction and whose
 Comparator configurations were not all in the one-group form that Lean 4.36's `lake comparator` reads (see *Changes in
-version 2026-12-14*). It differs from the fixed-point-free formalization in the earlier certificate archive
-(10.5281/zenodo.21664478). The earlier manuscript is identified by 10.5281/zenodo.21650342. Neither earlier
-identifier locates this supplement.
+version 2026-12-14*), and the 2026-12-14 version, whose README cited several of the paper's statements by the numbers
+of an earlier revision (see *Changes in version 2026-12-15*). It differs from the fixed-point-free formalization in the
+earlier certificate archive (10.5281/zenodo.21664478). The earlier manuscript is identified by 10.5281/zenodo.21650342.
+Neither earlier identifier locates this supplement.
 
 The proofs are machine-checked by Lean. The paper and its formal statements were reviewed internally before release;
 external review is pending, and the paper's claims remain proof candidates until it has occurred. Packaging does not
@@ -50,7 +52,7 @@ is the adapter's entry of LeanDimerRoute's Comparator configuration. The files t
 repository is unnecessary.
 
 - `lean/Conj43/` holds the modules and proofs of the Lake package `Conj43`. One of them, `Conj43/VariationalPreimage.lean`,
-  proves Corollary 31 of the paper: `Conj43.variational_gradient_preimage` states that every point of the gradient's
+  proves Corollary 15 of the paper: `Conj43.variational_gradient_preimage` states that every point of the gradient's
   image on a gauge slice has exactly one preimage there, and that it is the unique minimizer of the linearly tilted
   potential (with $a=0$ it is the corollary). It is not imported by the root module; its statement is frozen in
   `Challenge/GradientPreimage.lean`.
@@ -60,9 +62,9 @@ repository is unnecessary.
 - Two more groups of `lean/Conj43/`, outside the root module's imports: `ExtensionsNonvacuous*.lean` proves the three
   non-vacuity witnesses below, and `ExtensionsUniversal*.lean`, with the definitions in `UniversalDefs.lean`, proves
   the statements for Proposition 22, Corollary 23, Proposition 24 and Remark 25 listed in item 16 below.
-- Three further groups of `lean/Conj43/`, also outside the root module's imports: `WindowLemmas*.lean` proves Lemma 14
-  and Lemmas 17–21 of the paper as stated there; `NecklaceEmbedding*.lean` proves Theorem 1 and Corollary 32 in the
-  ordinary necklace minors, conditionally; `Reduction*.lean` proves Lemma 5, its measurement half conditionally.
+- Three further groups of `lean/Conj43/`, also outside the root module's imports: `WindowLemmas*.lean` proves Lemma 11
+  and Lemmas 29–33 of the paper as stated there; `NecklaceEmbedding*.lean` proves Theorem 1 and Corollary 16 in the
+  ordinary necklace minors, conditionally; `Reduction*.lean` proves Lemma 37, its measurement half conditionally.
 - `lean/TP/` and `lean/LGV/` hold, from the companion package `LeanTP` at the same revision, the definitions of
   decorated permutations and necklaces with the modules they import. Four of them, in `lean/LGV/`, are `LeanTP`'s vendored
   port of LeanLGV by Per Alexandersson (Apache-2.0); see `RIGHTS.md`. Several of these modules import PaperLib, a Lean
@@ -78,10 +80,10 @@ repository is unnecessary.
   - `ExtensionsCount.lean`, `ExtensionsSharp.lean`, `ExtensionsSandwich.lean`, `ExtensionsShift.lean` and
     `ExtensionsLipschitz.lean`, the 16 statements of the extensions;
   - `Loops.lean`, the 3 statements of loop deletion;
-  - `GradientPreimage.lean`, the statement of Corollary 31;
-  - `WindowLemmas.lean`, the 11 statements of Lemma 14 and Lemmas 17–21, two of them controls;
-  - `NecklaceEmbedding.lean`, the 6 statements of the ordinary-minor form of Theorem 1 and Corollary 32;
-  - `Reduction.lean` and `ReductionSquare.lean`, the 14 statements of Lemma 5 and the 1 of its measurement half;
+  - `GradientPreimage.lean`, the statement of Corollary 15;
+  - `WindowLemmas.lean`, the 11 statements of Lemma 11 and Lemmas 29–33, two of them controls;
+  - `NecklaceEmbedding.lean`, the 6 statements of the ordinary-minor form of Theorem 1 and Corollary 16;
+  - `Reduction.lean` and `ReductionSquare.lean`, the 14 statements of Lemma 37 and the 1 of its measurement half;
   - `ExtensionsNonvacuous.lean`, the 3 non-vacuity witnesses of the extensions;
   - `ExtensionsUniversal.lean`, the 10 statements of the partition-free sandwich and its sharpness.
 
@@ -95,7 +97,7 @@ repository is unnecessary.
   `Classical.choice`. `lean/comparator/` holds them one group per file, the form that the Comparator for Lean reads
   (see *Running the Comparator*): 21 groups, 136 statements. The five files directly under `lean/` hold the same groups
   in the author's grouping: `comparator.json` the 43, `comparator_interface.json` the interface, the cycle count, the
-  extensions and their non-vacuity witnesses, Corollary 31, the window lemmas, the ordinary necklace minors and the
+  extensions and their non-vacuity witnesses, Corollary 15, the window lemmas, the ordinary necklace minors and the
   partition-free sandwich (sixteen groups, 72 statements), `comparator_reduction.json` the component reduction (two
   groups, 15 statements), `comparator_adapter.json` the adapter's 3 and `comparator_loops.json` the 3 of loop deletion.
   `lake comparator` rejects `comparator_reduction.json` and `comparator_loops.json` as malformed (exit code 2), since
@@ -180,10 +182,10 @@ does not name (item 15). In the order they were added:
     permutation `f` of period `n + 1` leaves a bounded affine permutation `f'` of period `n` (`TP.deleteLoop_bdd`) of the
     same rank `k` (`TP.affRank_deleteLoop`), and lowers the length by exactly `k`: `l(f) = l(f') + k`
     (`TP.affLength_deleteLoop`), the bookkeeping identity of the paper's remark on loops.
-11. **The gradient preimage** (1 statement; Corollary 31 of the paper). On every gauge slice, each point of the gradient's
+11. **The gradient preimage** (1 statement; Corollary 15 of the paper). On every gauge slice, each point of the gradient's
     image has exactly one preimage, and that preimage is the unique minimizer of the potential tilted by the point
     (`Conj43.variational_gradient_preimage`).
-12. **The window lemmas** (11 statements; Lemma 14 and Lemmas 17–21 of the paper). A closed walk of at least two labels
+12. **The window lemmas** (11 statements; Lemma 11 and Lemmas 29–33 of the paper). A closed walk of at least two labels
     whose consecutive labels differ has total advance a positive multiple of `n`, and if that advance is `n` it repeats
     no label (`walk_advance_multiple`, `walk_simple_of_advance`). On a decorated bounded window: the residue
     permutation preserves the active positions; an adjacent active ascent exists, with the bounds of the paper, and
@@ -191,14 +193,14 @@ does not name (item 15). In the order they were added:
     (`swap_measure_drop`); the edge set changes by the identity, a subdivision or a triangle, in the paper's three
     regimes; and the triangle winds once. Two controls show that the advance must be exactly `n` and that the swapped
     positions must be adjacent.
-13. **The ordinary necklace minors** (6 statements; Theorem 1 and Corollary 32 of the paper, conditionally). Under the
+13. **The ordinary necklace minors** (6 statements; Theorem 1 and Corollary 16 of the paper, conditionally). Under the
     continuity and surjectivity of the measurement map, continuity and positivity of the ordinary necklace minors, and
     the logarithmic form of Proposition 5.12 for them up to a common constant, the measurement map is a homeomorphism
     with inverse `G^{-1}(-P D log Delta)` (`untwisted_measurement_homeomorphism`), and the necklace map into positive
     vectors modulo positive rescaling is a topological embedding, with that inverse for every positive representative
     (`necklace_conditional_embedding`). No hypothesis mentions the twist. The hypotheses are jointly satisfiable, and
     the logarithmic hypothesis cannot be dropped (`necklace_log_needed`).
-14. **The component reduction** (15 statements; Lemma 5 of the paper). Erasing the strands outside a connected
+14. **The component reduction** (15 statements; Lemma 37 of the paper). Erasing the strands outside a connected
     component of the crossing graph and relabeling the survivors in order gives a loopless bounded affine permutation
     whose crossings are those of the component, whose crossing graph is connected, and which has no fixed point when the
     component has two or more labels; admissibility splits over the components, and the gauge slice is homeomorphic to
@@ -281,7 +283,7 @@ expansion of the gradient distance and resulting asymptotic lower bound).
 
 ### Two differences from the paper's text
 
-In the window induction the paper counts inversions (`mu(w) = C(n,2) - inv(w)`, Lemma 19 of the paper), while
+In the window induction the paper counts inversions (`mu(w) = C(n,2) - inv(w)`, Lemma 31 of the paper), while
 the construction of the partition in `Conj43/WindowAscent.lean` terminates on the position-weighted lift sum
 `sum_i i w_i` (`Window.measure`), which an `(a,b)`-swap with `a < b` and `w_a < w_b` lowers by `(b-a)(w_b - w_a)`. The
 paper's measure and its drop are proved separately (`swap_measure_drop`). And `Conj43/SeedCover.lean` represents a
@@ -411,6 +413,15 @@ archive against the separately supplied `SHA256SUMS`, then run `python3 verify_m
 checks every listed file and reports any file that is not listed, apart from what building and checking create
 (directories named `.lake` or `__pycache__`, and `checks/out/`); it exits 1 on any difference. See `RIGHTS.md` for
 the code/documentation license split.
+
+## Changes in version 2026-12-15
+
+Only this README changed (and `MANIFEST.json`, which records its digest). It now cites the paper's statements by the
+numbering of the paper's version of 11 December 2026; version 2026-12-14 used the numbers of an earlier revision for
+some of them. The renumbered references are Corollary 15 (was 31) and Corollary 16 (was 32), Lemma 11 (was 14), Lemmas
+29–33 (were 17–21; Lemma 31, the measure, was 19) and Lemma 37 (was 5). Theorem 1, Proposition 22, Corollary 23,
+Proposition 24, Remark 25 and Appendix A were already cited by their current numbers. No Lean file, check or retained
+report changed.
 
 ## Changes in version 2026-12-14
 
