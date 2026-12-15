@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "66babbb5340d5986dd69cf35ed2c58215c3952abbe976e7fb97918465e98a05a",
-      "bytes": 10389
+      "sha256": "680d2e6018d090fe1fbff6a07d3785f20d5655fa9045136c307f1d32356394b8",
+      "bytes": 15402
     },
     {
       "path": "RIGHTS.md",
@@ -13,8 +13,8 @@
     },
     {
       "path": "checks/result_mapping.json",
-      "sha256": "870a60222391bf28eaed437da3aa6c9278dc7e92c8a9e39bfe20c562a6e74541",
-      "bytes": 12358
+      "sha256": "52760670a2616538aca588a2183b9756ae6dadbf86f3460ba27c9ff679ccd952",
+      "bytes": 12603
     },
     {
       "path": "lean/Challenge/Controls.lean",
@@ -48,8 +48,8 @@
     },
     {
       "path": "lean/Challenge/Layer4.lean",
-      "sha256": "f836e179c17d14805d6d529a9a12f86a7cbf980dcc53ef434d92b694e6f77dd1",
-      "bytes": 11196
+      "sha256": "21c11d18ee92cc34f7c74213552fcf161cafceb59d248b7fa797fbbb55483fce",
+      "bytes": 11153
     },
     {
       "path": "lean/Challenge/OG.lean",
@@ -843,8 +843,8 @@
     },
     {
       "path": "lean/OG/Layer4Defs.lean",
-      "sha256": "cf646cae43a9122a9cdc89955c9d0351d396d14cc13e4e83d1c3eae9207a1892",
-      "bytes": 12263
+      "sha256": "9f42d49f12c3e1530d4f5675ea8992f8fec092b616c331722ede5932f0222cbb",
+      "bytes": 12254
     },
     {
       "path": "lean/OG/LiftableExists.lean",
@@ -1183,8 +1183,8 @@
     },
     {
       "path": "verify_manifest.py",
-      "sha256": "8c560a6f5efe51b9dbfcc887b407823db9830bf9f747bdac2c7fce4ccb321a5a",
-      "bytes": 651
+      "sha256": "8cc1937ee6f09509c3c4a90c961cb0ac35d99e10c7697d6bab03f29f04d41656",
+      "bytes": 2716
     }
   ]
 }

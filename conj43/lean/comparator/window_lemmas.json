@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge.WindowLemmas",
+  "solution_module": "Conj43.WindowLemmasProofs",
+  "theorem_names": [
+    "Conj43.WindowLemmas.walk_advance_multiple",
+    "Conj43.WindowLemmas.walk_simple_of_advance",
+    "Conj43.WindowLemmas.active_set_restriction",
+    "Conj43.WindowLemmas.adjacent_active_ascent",
+    "Conj43.WindowLemmas.adjacent_ascent_bounds",
+    "Conj43.WindowLemmas.swap_measure_drop",
+    "Conj43.WindowLemmas.local_transition_identity",
+    "Conj43.WindowLemmas.local_transition",
+    "Conj43.WindowLemmas.winding_arithmetic",
+    "Conj43.WindowLemmas.control_two_laps",
+    "Conj43.WindowLemmas.control_nonadjacent_swap"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge.GradientPreimage",
+  "solution_module": "Conj43.VariationalPreimage",
+  "theorem_names": [
+    "Conj43.variational_gradient_preimage"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

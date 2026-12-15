@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge.InterfaceChords",
+  "solution_module": "Conj43.InterfaceChordsProofs",
+  "theorem_names": [
+    "Conj43.crossEdge_irrefl",
+    "Conj43.chord_endpoints_distinct",
+    "Conj43.crossEdge_iff_interleave"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

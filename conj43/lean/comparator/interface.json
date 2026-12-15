@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge.Interface",
+  "solution_module": "Conj43.InterfaceProofs",
+  "theorem_names": [
+    "Conj43.galashin_isLooplessBAP",
+    "Conj43.galashin_residues",
+    "Conj43.galashin_injective",
+    "Conj43.galashin_surjective",
+    "Conj43.galashin_coloop",
+    "Conj43.galashin_no_loops",
+    "Conj43.galashin_rank_range",
+    "Conj43.galashin_necklace"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

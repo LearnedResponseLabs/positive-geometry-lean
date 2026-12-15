@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge.ExtensionsShift",
+  "solution_module": "Conj43.ExtensionsShift",
+  "theorem_names": [
+    "Conj43.rank_sum",
+    "Conj43.shift_bounds",
+    "Conj43.shift_periodic",
+    "Conj43.shift_bijective",
+    "Conj43.shift_rank",
+    "Conj43.shift_self_le_iff",
+    "Conj43.elec_shift_eq_ising"
+  ],
+  "definition_names": [
+    "Conj43.shiftF",
+    "Conj43.elecBAP",
+    "Conj43.isingBAP"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

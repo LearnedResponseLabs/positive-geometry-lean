@@ -97,4 +97,6 @@ for n in range(1, 8):
                 if cw4(m, 2*sp+1, 2*q+1, 2*p, 2*q): fails4 += 1   # fixed snd
                 if cw4(m, 2*q+1, 2*sp+1, 2*q, 2*p): fails4 += 1   # fixed fst
 print("fixed-label tuples:", cnt4, "fails:", fails4)
-print("ALL DONE")
+failed = bool(fails) or bool(fails2) or fails3 != 0 or fails4 != 0
+print("FAILED" if failed else "ALL DONE")
+sys.exit(1 if failed else 0)

@@ -1,7 +1,7 @@
 /- SPDX-License-Identifier: Apache-2.0
-   Layer 4 definitions: the ambient-form combinatorics along the staircase build. Frozen by the parent on
-   2026-11-02, before any proof, against the OG manuscript as it stands after the (Z-gen) appendix move.
-   Conventions are lean_og's, zero-based: rank N, positions 0..2N-1, labels 0..N-1. Gap g exchanges the positions
+   Layer 4 definitions: the ambient-form combinatorics along the staircase build. Frozen on 2026-11-02,
+   before any proof, against the OG manuscript as it stands after the (Z-gen) appendix move.
+   Conventions are this library's, zero-based: rank N, positions 0..2N-1, labels 0..N-1. Gap g exchanges the positions
    g and g+1 mod 2N. An even gap g is the boundary spike at label g/2; an odd gap g is the boundary edge between the
    labels (g-1)/2 and (g+1)/2 mod N. The paper's gap j is g = j-1, its label k is k-1, and its move position q
    (eq:positions) is the list index q-1. The functions mu, posE, posS and rowSupport keep the paper's one-based

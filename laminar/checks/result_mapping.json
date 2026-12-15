@@ -1,5 +1,5 @@
 {
- "paper": "Laminar Tilings and Canonical Forms",
+ "paper": "Laminar Split Tilings, Stacked Polytopes and Canonical Forms",
  "note": "Each theorem's place in the paper is a reading of the frozen statement against the paper, made by hand; it is not machine-checked.",
  "configurations": [
   {
@@ -89,98 +89,98 @@
     {
      "name": "Laminar.volume_cornerSimplex",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.volume_paramTriangle",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.polarAt_convexHull",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.volume_polarAt_lt_top",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_pos",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_simplex",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_simplex_two",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_simplex_three",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity",
+      "Section 7: the imported canonical-function dual-volume identity",
       "Exact tetrahedron check and separate numerical polytope comparisons"
      ]
     },
     {
      "name": "Laminar.dualVolume_stack",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_circuit_two",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_circuit_three",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_polygon_fan",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_polygon_triangulation",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.dualVolume_stacking",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.DualFixtures.stdTriangle_centroid",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     },
     {
      "name": "Laminar.DualFixtures.lamQuad_dualVolume",
      "paper": [
-      "Section 8: the imported canonical-function dual-volume identity"
+      "Section 7: the imported canonical-function dual-volume identity"
      ]
     }
    ]
@@ -249,13 +249,13 @@
     {
      "name": "Laminar.circuit_flip",
      "paper": [
-      "Remark 7.16: flip identity and uncovered parts"
+      "Remark 4.12: flip identity and uncovered parts"
      ]
     },
     {
      "name": "Laminar.circuit_triangulation",
      "paper": [
-      "Remark 7.16: flip identity and uncovered parts"
+      "Remark 4.12: flip identity and uncovered parts"
      ]
     },
     {
@@ -280,7 +280,7 @@
      "name": "Laminar.positive_five_flip",
      "paper": [
       "Corollary 4.4: totally positive configurations",
-      "Remark 7.16: flip identity and uncovered parts"
+      "Remark 4.12: flip identity and uncovered parts"
      ]
     },
     {
@@ -341,31 +341,31 @@
     {
      "name": "Laminar.orient_sign_const",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
      "name": "Laminar.gp_path_orient",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
      "name": "Laminar.circuit_relation",
      "paper": [
-      "Proposition 4.10(a): circuit and inherited-pair proof"
+      "Proposition 4.8(a): circuit and inherited-pair proof"
      ]
     },
     {
      "name": "Laminar.not_separable_of_circuit",
      "paper": [
-      "Proposition 7.9(c): circuit obstruction in the proof"
+      "Proposition 10.2(c): circuit obstruction in the proof"
      ]
     },
     {
      "name": "Laminar.gp_path_keeps_block",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
@@ -377,55 +377,55 @@
     {
      "name": "Laminar.Fixtures.moment6_circuit",
      "paper": [
-      "Proposition 7.9(c): circuit obstruction in the proof"
+      "Proposition 10.2(c): circuit obstruction in the proof"
      ]
     },
     {
      "name": "Laminar.Fixtures.moment6_blocked",
      "paper": [
-      "Proposition 7.9(c): circuit obstruction in the proof"
+      "Proposition 10.2(c): circuit obstruction in the proof"
      ]
     },
     {
      "name": "Laminar.Fixtures.moment6_stays_blocked",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
      "name": "Laminar.Fixtures.fillAB_gp",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
      "name": "Laminar.Fixtures.fillAB_same_fill_orientations",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
      "name": "Laminar.Fixtures.fillA_blocked",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
      "name": "Laminar.Fixtures.fillB_separable",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
      "name": "Laminar.Fixtures.no_gp_path_fillA_fillB",
      "paper": [
-      "Proposition 7.9 (sections across realizations)"
+      "Proposition 10.2 (sections across realizations)"
      ]
     },
     {
      "name": "Laminar.Fixtures.zero_plus_control",
      "paper": [
-      "Proposition 7.4: maximum variation in the proof"
+      "Proposition 9.4: maximum variation in the proof"
      ]
     },
     {
@@ -443,13 +443,13 @@
     {
      "name": "Laminar.Fixtures.interval_feasible_iff",
      "paper": [
-      "Proposition 7.5 (sections through a corner)"
+      "Proposition 9.5 (sections through a corner)"
      ]
     },
     {
      "name": "Laminar.Fixtures.interval_controls",
      "paper": [
-      "Proposition 7.5 (sections through a corner)"
+      "Proposition 9.5 (sections through a corner)"
      ]
     }
    ]
@@ -462,121 +462,121 @@
     {
      "name": "Laminar.cellCircuit_ne_zero",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.posSide_nonempty",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.negSide_nonempty",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.sideForm_affine",
      "paper": [
-      "Proposition 4.10(a): circuit and inherited-pair proof"
+      "Proposition 4.8(a): circuit and inherited-pair proof"
      ]
     },
     {
      "name": "Laminar.sideForm_others",
      "paper": [
-      "Proposition 4.10(a): circuit and inherited-pair proof"
+      "Proposition 4.8(a): circuit and inherited-pair proof"
      ]
     },
     {
      "name": "Laminar.sideForm_ne_zero",
      "paper": [
-      "Proposition 4.10(a): circuit and inherited-pair proof"
+      "Proposition 4.8(a): circuit and inherited-pair proof"
      ]
     },
     {
      "name": "Laminar.circuit_side_relation",
      "paper": [
-      "Proposition 4.10(a): circuit and inherited-pair proof"
+      "Proposition 4.8(a): circuit and inherited-pair proof"
      ]
     },
     {
      "name": "Laminar.splitPair_iff",
      "paper": [
-      "Remark 7.16: same-side pairs and filling splits"
+      "Remark 4.12: same-side pairs and filling splits"
      ]
     },
     {
      "name": "Laminar.splitPairs_card",
      "paper": [
-      "Remark 7.16: same-side pairs and filling splits"
+      "Remark 4.12: same-side pairs and filling splits"
      ]
     },
     {
      "name": "Laminar.split_covers_iff",
      "paper": [
-      "Remark 7.16: same-side pairs and filling splits"
+      "Remark 4.12: same-side pairs and filling splits"
      ]
     },
     {
      "name": "Laminar.supporting_iff",
      "paper": [
-      "Proposition 4.10(a): circuit and inherited-pair proof"
+      "Proposition 4.8(a): circuit and inherited-pair proof"
      ]
     },
     {
      "name": "Laminar.avoids_iff",
      "paper": [
-      "Proposition 4.10(a): circuit and inherited-pair proof"
+      "Proposition 4.8(a): circuit and inherited-pair proof"
      ]
     },
     {
      "name": "Laminar.side_admissible_iff",
      "paper": [
-      "Proposition 4.10(a): circuit and inherited-pair proof"
+      "Proposition 4.8(a): circuit and inherited-pair proof"
      ]
     },
     {
      "name": "Laminar.frozen_iff",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.CellFixtures.tetraPlus_gp",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.CellFixtures.tetraPlus_sides",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.CellFixtures.tetraPlus_splits",
      "paper": [
-      "Remark 7.16: same-side pairs and filling splits"
+      "Remark 4.12: same-side pairs and filling splits"
      ]
     },
     {
      "name": "Laminar.CellFixtures.tetraPlus_supporting",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.CellFixtures.tetraPlus_frozen",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.CellFixtures.tetraPlus_not_frozen",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     }
    ]
@@ -619,25 +619,25 @@
     {
      "name": "Laminar.cellConfig_gp",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.reached_cell_supporting",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.reached_terminal_iff_frozen",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.reached_terminal_iff",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
@@ -655,19 +655,19 @@
     {
      "name": "Laminar.BisectionFixtures.octo_gp",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.BisectionFixtures.octo_reached",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     },
     {
      "name": "Laminar.BisectionFixtures.octo_terminal",
      "paper": [
-      "Proposition 4.10 (frozen cells of k+2 points)"
+      "Proposition 4.8 (frozen cells of k+2 points)"
      ]
     }
    ]
@@ -692,43 +692,43 @@
     {
      "name": "Laminar.separating_avoids_supporting",
      "paper": [
-      "Proposition 4.9: separator geometry in the proof"
+      "Proposition 4.7: separator geometry in the proof"
      ]
     },
     {
      "name": "Laminar.reached_separating_admissible",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.separating_relint_disjoint",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.child_separating_iff",
      "paper": [
-      "Proposition 4.9: separator geometry in the proof"
+      "Proposition 4.7: separator geometry in the proof"
      ]
     },
     {
      "name": "Laminar.SeparatorFixtures.bipyramid_separating",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.SeparatorFixtures.stack6_gp",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.SeparatorFixtures.stack6_separating",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     }
    ]
@@ -759,55 +759,55 @@
     {
      "name": "Laminar.fill_split_separating",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.fill_splits_eq",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.piece_inh",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.fill_tiles_eq_pieces",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.fill_unique",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.fill_iff_pieces_terminal",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.pieces_ncard",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.FillFixtures.stack6_fill",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     },
     {
      "name": "Laminar.FillFixtures.tetraPlus_no_fill",
      "paper": [
-      "Proposition 4.9(a) (fills of any hull)"
+      "Proposition 4.7(a) (fills of any hull)"
      ]
     }
    ]
@@ -861,13 +861,13 @@
     {
      "name": "Laminar.pieces_tree",
      "paper": [
-      "Proposition 4.9: pieces, tree and capping criterion"
+      "Proposition 4.7: pieces, tree and capping criterion"
      ]
     },
     {
      "name": "Laminar.fill_any_first_split",
      "paper": [
-      "Proposition 4.9: pieces, tree and capping criterion"
+      "Proposition 4.7: pieces, tree and capping criterion"
      ]
     },
     {
@@ -904,97 +904,97 @@
     {
      "name": "Laminar.simplex_points_terminal_iff",
      "paper": [
-      "Proposition 4.7: inherited facets and the binomial count"
+      "Proposition 4.5: inherited facets and the binomial count"
      ]
     },
     {
      "name": "Laminar.simplex_point_admissible_iff",
      "paper": [
-      "Proposition 4.7: inherited facets and the binomial count"
+      "Proposition 4.5: inherited facets and the binomial count"
      ]
     },
     {
      "name": "Laminar.simplex_point_admissible_card",
      "paper": [
-      "Proposition 4.7: inherited facets and the binomial count"
+      "Proposition 4.5: inherited facets and the binomial count"
      ]
     },
     {
      "name": "Laminar.stacked_interior_separators",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.stacked_interior_pieces",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.stacked_interior_piece_inh",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.stacked_interior_fill_iff",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.stacked_interior_fill_tiles",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.stacked_hull_facets_iff_neighbours",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.one_point_fill",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.one_point_piece_splits",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.capping_fill",
      "paper": [
-      "Proposition 4.9: pieces, tree and capping criterion"
+      "Proposition 4.7: pieces, tree and capping criterion"
      ]
     },
     {
      "name": "Laminar.frozen_tile_iff",
      "paper": [
-      "Proposition 4.9: pieces, tree and capping criterion"
+      "Proposition 4.7: pieces, tree and capping criterion"
      ]
     },
     {
      "name": "Laminar.FrozenFixtures.tetraCaps_fill",
      "paper": [
-      "Proposition 4.7: frozen tiles under a stacked boundary"
+      "Proposition 4.5: frozen tiles under a stacked boundary"
      ]
     },
     {
      "name": "Laminar.FrozenFixtures.octa4_edges_parity",
      "paper": [
-      "Remark 4.8: frozen tiles without a stacked boundary"
+      "Remark 4.6: frozen tiles without a stacked boundary"
      ]
     },
     {
      "name": "Laminar.FrozenFixtures.octa4_fill",
      "paper": [
-      "Remark 4.8: frozen tiles without a stacked boundary"
+      "Remark 4.6: frozen tiles without a stacked boundary"
      ]
     }
    ]
@@ -1007,91 +1007,91 @@
     {
      "name": "Laminar.tetStack_of_stacking",
      "paper": [
-      "Section 7: stacked fills, balanced colourings and spines"
+      "Section 9: stacked fills, balanced colourings and spines"
      ]
     },
     {
      "name": "Laminar.tetStack_edge_ncard",
      "paper": [
-      "Section 7: stacked fills, balanced colourings and spines"
+      "Section 9: stacked fills, balanced colourings and spines"
      ]
     },
     {
      "name": "Laminar.tetStack_boundary_ncard",
      "paper": [
-      "Section 7: stacked fills, balanced colourings and spines"
+      "Section 9: stacked fills, balanced colourings and spines"
      ]
     },
     {
      "name": "Laminar.balanced_ncard",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.balanced_not",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.mono_isTree",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.class_two_iff_spine",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.spine_balanced",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.mixed_edge_ncard",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.edge_mono_ncard",
      "paper": [
-      "Proposition 7.10: two sections at once"
+      "Proposition 10.3: two sections at once"
      ]
     },
     {
      "name": "Laminar.thin_dual_path",
      "paper": [
-      "Proposition 7.11: fills that allow two sections"
+      "Proposition 10.4: fills that allow two sections"
      ]
     },
     {
      "name": "Laminar.thin_ncard",
      "paper": [
-      "Proposition 7.11: fills that allow two sections"
+      "Proposition 10.4: fills that allow two sections"
      ]
     },
     {
      "name": "Laminar.compositions_reversal_ncard",
      "paper": [
-      "Proposition 7.11: fills that allow two sections"
+      "Proposition 10.4: fills that allow two sections"
      ]
     },
     {
      "name": "Laminar.thin_fill_classes_eq",
      "paper": [
-      "Proposition 7.11: fills that allow two sections"
+      "Proposition 10.4: fills that allow two sections"
      ]
     },
     {
      "name": "Laminar.thin_fill_classes_ncard",
      "paper": [
-      "Proposition 7.11: fills that allow two sections"
+      "Proposition 10.4: fills that allow two sections"
      ]
     }
    ]
@@ -1104,61 +1104,61 @@
     {
      "name": "Laminar.separable_iff_strictlySeparates",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.planeSection_eq_convexHull_crossings",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.separable_iff_no_segment_triangle",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.section_eq_convexHull_corners",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.sectionCorners_extreme",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.sectionCorners_ncard",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.tile_section",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.spine_separable",
      "paper": [
-      "Proposition 7.9: sections across realizations"
+      "Proposition 10.2: sections across realizations"
      ]
     },
     {
      "name": "Laminar.six_point_blocked",
      "paper": [
-      "Proposition 7.9: sections across realizations"
+      "Proposition 10.2: sections across realizations"
      ]
     },
     {
      "name": "Laminar.no_three_sections",
      "paper": [
-      "Proposition 7.9: sections across realizations"
+      "Proposition 10.2: sections across realizations"
      ]
     }
    ]
@@ -1171,55 +1171,55 @@
     {
      "name": "Laminar.tetStack_card",
      "paper": [
-      "Section 7: stacked fills, balanced colourings and spines"
+      "Section 9: stacked fills, balanced colourings and spines"
      ]
     },
     {
      "name": "Laminar.tileGraph_isTree",
      "paper": [
-      "Section 7: stacked fills, balanced colourings and spines"
+      "Section 9: stacked fills, balanced colourings and spines"
      ]
     },
     {
      "name": "Laminar.tile_edge_boundary",
      "paper": [
-      "Section 7: stacked fills, balanced colourings and spines"
+      "Section 9: stacked fills, balanced colourings and spines"
      ]
     },
     {
      "name": "Laminar.boundaryFace_mixed_ncard",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.boundary_cycle",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.tileLevel_eq_convexHull",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.tileLevel_inter",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.section_boundary_minors",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     },
     {
      "name": "Laminar.planeSection_homeomorph_closedBall",
      "paper": [
-      "Proposition 7.2: planar sections"
+      "Proposition 9.2: planar sections"
      ]
     }
    ]
@@ -1232,25 +1232,25 @@
     {
      "name": "Laminar.tetStack_realizable",
      "paper": [
-      "Proposition 7.9: sections across realizations"
+      "Proposition 10.2: sections across realizations"
      ]
     },
     {
      "name": "Laminar.exists_realization_separable",
      "paper": [
-      "Proposition 7.9: sections across realizations"
+      "Proposition 10.2: sections across realizations"
      ]
     },
     {
      "name": "Laminar.separable_forall_iff_spineColouring",
      "paper": [
-      "Proposition 7.9: sections across realizations"
+      "Proposition 10.2: sections across realizations"
      ]
     },
     {
      "name": "Laminar.exists_realization_blocking_iff",
      "paper": [
-      "Proposition 7.9: sections across realizations"
+      "Proposition 10.2: sections across realizations"
      ]
     }
    ]
@@ -1263,39 +1263,39 @@
     {
      "name": "Laminar.balanced_xor",
      "paper": [
-      "Proposition 7.10: two sections at once"
+      "Proposition 10.3: two sections at once"
      ]
     },
     {
      "name": "Laminar.exists_realization_separable_pair_iff",
      "paper": [
-      "Proposition 7.10: two sections at once"
+      "Proposition 10.3: two sections at once"
      ]
     },
     {
      "name": "Laminar.twoSections_iff_exists_thin",
      "paper": [
-      "Proposition 7.11: fills that allow two sections"
+      "Proposition 10.4: fills that allow two sections"
      ]
     },
     {
      "name": "Laminar.twoSections_fill_classes_ncard",
      "paper": [
-      "Proposition 7.11: fills that allow two sections"
+      "Proposition 10.4: fills that allow two sections"
      ]
     },
     {
      "name": "Laminar.separable_pairs_ncard",
      "paper": [
-      "Proposition 7.11: fills that allow two sections"
+      "Proposition 10.4: fills that allow two sections"
      ]
     },
     {
      "name": "Laminar.exists_path_to_separable",
      "paper": [
-      "Proposition 7.9: sections across realizations",
-      "Lemma 7.8: connected sub-fill restriction",
-      "Lemma 7.8: connected sub-fill restriction"
+      "Proposition 10.2: sections across realizations",
+      "Lemma 10.1: connected sub-fill restriction",
+      "Lemma 10.1: connected sub-fill restriction"
      ]
     }
    ]
@@ -1308,55 +1308,55 @@
     {
      "name": "Laminar.corner_plane_iff",
      "paper": [
-      "Proposition 7.5: sections through a corner"
+      "Proposition 9.5: sections through a corner"
      ]
     },
     {
      "name": "Laminar.corner_separable_iff",
      "paper": [
-      "Proposition 7.5: sections through a corner"
+      "Proposition 9.5: sections through a corner"
      ]
     },
     {
      "name": "Laminar.corner_separable_iff_crossings",
      "paper": [
-      "Proposition 7.5: sections through a corner"
+      "Proposition 9.5: sections through a corner"
      ]
     },
     {
      "name": "Laminar.book_pages_angular",
      "paper": [
-      "Corollary 7.6: books"
+      "Corollary 9.6: books"
      ]
     },
     {
      "name": "Laminar.book_separable_iff_pos",
      "paper": [
-      "Corollary 7.6: books"
+      "Corollary 9.6: books"
      ]
     },
     {
      "name": "Laminar.book_separable_iff_neg",
      "paper": [
-      "Corollary 7.6: books"
+      "Corollary 9.6: books"
      ]
     },
     {
      "name": "Laminar.book_sections_ncard",
      "paper": [
-      "Corollary 7.6: books"
+      "Corollary 9.6: books"
      ]
     },
     {
      "name": "Laminar.book_crossing_mem",
      "paper": [
-      "Corollary 7.6: books"
+      "Corollary 9.6: books"
      ]
     },
     {
      "name": "Laminar.book_crossing_order",
      "paper": [
-      "Corollary 7.6: books"
+      "Corollary 9.6: books"
      ]
     }
    ]
@@ -1369,13 +1369,13 @@
     {
      "name": "Laminar.levelDisk_homeomorph_closedBall",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     },
     {
      "name": "Laminar.levelDisk_homeomorph_closedBall_rim",
      "paper": [
-      "Proposition 7.1: three quadrilateral disks"
+      "Proposition 9.1: three quadrilateral disks"
      ]
     }
    ]
@@ -1388,85 +1388,85 @@
     {
      "name": "Laminar.positive_sections_five",
      "paper": [
-      "Proposition 7.4: positive sections"
+      "Proposition 9.4: positive sections"
      ]
     },
     {
      "name": "Laminar.positive_sections_six",
      "paper": [
-      "Proposition 7.4: positive sections"
+      "Proposition 9.4: positive sections"
      ]
     },
     {
      "name": "Laminar.positive_sections_large",
      "paper": [
-      "Proposition 7.4: positive sections"
+      "Proposition 9.4: positive sections"
      ]
     },
     {
      "name": "Laminar.positive_section_corners",
      "paper": [
-      "Proposition 7.4: positive sections"
+      "Proposition 9.4: positive sections"
      ]
     },
     {
      "name": "Laminar.zigzag_rule_pos",
      "paper": [
-      "Remark 7.7: zigzag and symmetry"
+      "Remark 9.7: zigzag and symmetry"
      ]
     },
     {
      "name": "Laminar.positive_tiles_inter",
      "paper": [
-      "Remark 7.7: zigzag and symmetry"
+      "Remark 9.7: zigzag and symmetry"
      ]
     },
     {
      "name": "Laminar.positive_tiles_inter_five",
      "paper": [
-      "Remark 7.7: zigzag and symmetry"
+      "Remark 9.7: zigzag and symmetry"
      ]
     },
     {
      "name": "Laminar.positive_bipyramid_symmetry",
      "paper": [
-      "Remark 7.7: zigzag and symmetry"
+      "Remark 9.7: zigzag and symmetry"
      ]
     },
     {
      "name": "Laminar.no_spine_rule_five",
      "paper": [
-      "Remark 7.7: zigzag and symmetry"
+      "Remark 9.7: zigzag and symmetry"
      ]
     },
     {
      "name": "Laminar.fill11_tetStack",
      "paper": [
-      "Remark 7.18: the m=1 picture"
+      "Remark 10.6: the m=1 picture"
      ]
     },
     {
      "name": "Laminar.fill11_no_hamiltonian",
      "paper": [
-      "Remark 7.18: the m=1 picture"
+      "Remark 10.6: the m=1 picture"
      ]
     },
     {
      "name": "Laminar.fill11_separable",
      "paper": [
-      "Remark 7.18: the m=1 picture"
+      "Remark 10.6: the m=1 picture"
      ]
     },
     {
      "name": "Laminar.throughPlane_plucker",
      "paper": [
-      "Remark 7.18: the m=1 picture"
+      "Remark 10.6: the m=1 picture"
      ]
     },
     {
      "name": "Laminar.throughPlane_tp",
      "paper": [
-      "Remark 7.18: the m=1 picture"
+      "Remark 10.6: the m=1 picture"
      ]
     }
    ]
@@ -1479,79 +1479,79 @@
     {
      "name": "Laminar.cell_tilings",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.flipPairs_le",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.planar_tiling_iff",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.planar_flipPairs",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.planar_flip_degree",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.planar_flip_connected",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.delta_exchange",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.delta_pos_iff",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.nonconvex_face",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.fiveCell_sides",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.delta3_exchange",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.moment_upperLift_eq",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     },
     {
      "name": "Laminar.moment_fill",
      "paper": [
-      "Remark 7.16: flips and exchange algebra"
+      "Remark 4.12: flips and exchange algebra"
      ]
     }
    ]
@@ -1733,13 +1733,13 @@
     {
      "name": "Laminar.consecutive_sine_ratio",
      "paper": [
-      "Remark 7.13: symmetry and rational data"
+      "Remark 11.2: symmetry and rational data"
      ]
     },
     {
      "name": "Laminar.cyclic_value_irrational",
      "paper": [
-      "Remark 7.13: symmetry and rational data"
+      "Remark 11.2: symmetry and rational data"
      ]
     }
    ]

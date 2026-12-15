@@ -160,6 +160,7 @@ def main():
         "failures": failures, "wall_seconds": time.monotonic() - start,
         "records": records,
     }
+    OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps({k: v for k, v in report.items() if k not in {"records", "failures"}}, indent=2))
     return 1 if failures else 0

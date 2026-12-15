@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.InterfaceCrossing",
+  "solution_module": "Conj43.InterfaceCrossingProofs",
+  "theorem_names": [
+    "Conj43.crossEdge_iff_affine",
+    "Conj43.alignment_iff_affine"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

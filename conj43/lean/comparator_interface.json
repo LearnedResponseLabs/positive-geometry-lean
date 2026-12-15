@@ -1,6 +1,6 @@
 {
   "challenge_module": "Challenge.Interface",
-  "solution_module": "Conj43.Interface",
+  "solution_module": "Conj43.InterfaceProofs",
   "theorem_names": [
     "Conj43.galashin_isLooplessBAP",
     "Conj43.galashin_residues",
@@ -33,7 +33,6 @@
     ],
     "enable_nanoda": true
   },
-  "solution_module_v2": "Conj43.InterfaceProofs",
   "chords": {
     "challenge_module": "Challenge.InterfaceChords",
     "solution_module": "Conj43.InterfaceChordsProofs",

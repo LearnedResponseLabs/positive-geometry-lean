@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge.Loops",
+  "solution_module": "TPLoops",
+  "theorem_names": [
+    "TP.deleteLoop_bdd",
+    "TP.affRank_deleteLoop",
+    "TP.affLength_deleteLoop"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

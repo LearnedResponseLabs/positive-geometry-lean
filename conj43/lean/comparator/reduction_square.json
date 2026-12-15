@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge.ReductionSquare",
+  "solution_module": "Conj43.ReductionSquareProof",
+  "theorem_names": [
+    "Conj43.reduction_homeomorphism_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

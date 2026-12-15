@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "b9273356e4118eda58147b2b30f6abe213d400d2931de2be40f253eb3040fd1d",
-      "bytes": 13538
+      "sha256": "876fe7384bddacaac6912d0d3858106423acd23c4ab0b576c8ac31b526bac620",
+      "bytes": 15977
     },
     {
       "path": "RIGHTS.md",
@@ -12,9 +12,24 @@
       "bytes": 332
     },
     {
+      "path": "checks/certificates/README.md",
+      "sha256": "36079eb4b366bf4a2cfe7588e996069746fe37549db1be78fe74b43c46bd5b61",
+      "bytes": 1365
+    },
+    {
+      "path": "checks/certificates/checker.py",
+      "sha256": "d14fbdcc1c8c2b21c8a58002c313dc176ad3925f1ced4fea5fd1333c5e36a96b",
+      "bytes": 10686
+    },
+    {
+      "path": "checks/certificates/classification.json",
+      "sha256": "2d16f96e93e99511a7b444a23b2042e0d8d42e51dbe135c53917d15b842c3308",
+      "bytes": 120931
+    },
+    {
       "path": "checks/result_mapping.json",
-      "sha256": "fceec94ba490725a057157a4d3a08b098ee2e1631332da41be54b1ac4b38025f",
-      "bytes": 39409
+      "sha256": "9c901fa2b53a4d7c7102cfc884d63456db8b5b33b055efabe8baf56e3f267c55",
+      "bytes": 39432
     },
     {
       "path": "lean/Challenge/LaminarDual1.lean",
@@ -2333,8 +2348,8 @@
     },
     {
       "path": "verify_manifest.py",
-      "sha256": "8c560a6f5efe51b9dbfcc887b407823db9830bf9f747bdac2c7fce4ccb321a5a",
-      "bytes": 651
+      "sha256": "8cc1937ee6f09509c3c4a90c961cb0ac35d99e10c7697d6bab03f29f04d41656",
+      "bytes": 2716
     }
   ]
 }

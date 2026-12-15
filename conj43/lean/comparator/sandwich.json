@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge.ExtensionsSandwich",
+  "solution_module": "Conj43.ExtensionsSandwich",
+  "theorem_names": [
+    "Conj43.sharp_laplacian_sandwich"
+  ],
+  "definition_names": [
+    "Conj43.graphLaplacian",
+    "Conj43.kappaStarZ",
+    "Conj43.kappaStar"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "source_commit": "92eda165f9d2384873dc02c999a01f4742fea535",
-  "export_scope": "From the Lake package Conj43: all Lean modules (including the frozen statement files), the Comparator configurations, driver, axiom-report entry point, toolchain file, license, and the retained coloop definition-check report. From the companion package LeanTP: the vendored port of LeanLGV (Apache-2.0, Per Alexandersson) with its license and port note, the definitions of decorated permutations and necklaces, and the loop deletion (five modules, the root module TPLoops, frozen statement file and scaffold, Comparator configuration). From the companion package LeanDimerRoute: the decorated-permutation adapter (definitions, two proof modules, frozen statement file and scaffold). All are exactly as at the source commit except the files listed under export_edits.",
+  "export_scope": "From the Lake package Conj43: all Lean modules (including the frozen statement files), the Comparator configurations, driver, axiom-report entry point, toolchain file, license, and the retained coloop definition-check report. From the companion package LeanTP: the vendored port of LeanLGV (Apache-2.0, Per Alexandersson) with its license and port note, the definitions of decorated permutations and necklaces, and the loop deletion (five modules, the root module TPLoops, frozen statement file and scaffold, Comparator configuration). From the companion package LeanDimerRoute: the decorated-permutation adapter (definitions, two proof modules, frozen statement file and scaffold). All are exactly as at the source commit except the files listed under export_edits. Version 2026-12-14 adds the folder comparator/ (one Comparator configuration per group) and axioms_all.lean, and corrects comparator_interface.json; these are listed under export_edits.",
   "export_edits": [
     {
       "path": "lakefile.toml",
@@ -70,6 +70,19 @@
       "sha256_at_source_commit": "4176dd4b2c7fcbabb2a520146d66464d85bdc3ff9e9638c0d0f72053a4ea79e2",
       "from_package": "Conj43",
       "change": "comment or documentation text only"
+    },
+    {
+      "path": "axioms_all.lean",
+      "change": "added: #print axioms for all 136 configured names, importing every solution module"
+    },
+    {
+      "path": "comparator/",
+      "change": "added in version 2026-12-14: one Comparator configuration per group, 21 files, each with the group's challenge_module, solution_module, theorem_names, definition_names and permitted_axioms as in the grouped files comparator.json, comparator_interface.json (as corrected), comparator_reduction.json, comparator_loops.json and comparator_adapter.json"
+    },
+    {
+      "path": "comparator_interface.json",
+      "change": "the top-level group's solution_module names Conj43.InterfaceProofs, the module with the eight interface proofs, in place of the definitions-only Conj43.Interface; the solution_module_v2 field, which the Comparator does not read, is removed",
+      "sha256_in_version_2026-12-12": "ef34165653cf2240c97cd84e15bec43d99e66f241dbbc0047ffac8d2191dd42c"
     }
   ],
   "files": [
@@ -884,6 +897,116 @@
       "from": "Conj43"
     },
     {
+      "path": "axioms_all.lean",
+      "sha256": "f7cab9a544bfd5db7894ad5ec429b3d76446bfb7247dacc24919ed4efda290d4",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/adapter.json",
+      "sha256": "e5074ce1a305a4c35257eeb849b1059ab2b8449a453edc22ea50fb31a1f665e2",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/chords.json",
+      "sha256": "6beab0536db845a1bc5ba12ef49bed001f6c827bea817a3755e64ebea2fb7326",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/count.json",
+      "sha256": "e2fb77811491b02307baeddaf5a6c032bd6a01c63ea22d62942c6a44b5db9585",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/count_advance.json",
+      "sha256": "94966adf3c1b502e75aad939238567bf96f14190625738d62046afce8acc33ad",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/crossing.json",
+      "sha256": "eeeca687be713b9c18588f6251f5ec94dd2c738e88b54a5907fe32904e5ef4d6",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/exponent.json",
+      "sha256": "84cb9c31eefe942e10e4a13063837b2c308f8d887fcdf134976e98988a5412f5",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/extensions_lipschitz.json",
+      "sha256": "d893e35b25b64b3015893aae7473ad164243c3a510c115541472443a11f2d829",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/extensions_nonvacuous.json",
+      "sha256": "58fa015ce2b0d89a3812f5d623196ab04d6ca23fad982cfc5c3546f324df4aac",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/extensions_universal.json",
+      "sha256": "aa3525bf856869ee0d64f57519a7102925422cf0f3960ad23ca5b53f8cf66d9e",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/gradient_preimage.json",
+      "sha256": "788e55dd3a736e2f80cd9f0022d61bc52f30b8a3e25f34f7fc53aab962a81e96",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/interface.json",
+      "sha256": "88a9d28250a97b8f3a1c0c7dd8732e4d9d419617445f932be51b873b578a6d72",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/loops.json",
+      "sha256": "e7db99d5bf9e4603afd906ffb6b8cfb59b3de25a892f3a442b8fbaf6d16f74da",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/main.json",
+      "sha256": "6855b42936856fa0bf2109da8b5172c28314b0e6658a8a18fc3c60f5b133816d",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/necklace_embedding.json",
+      "sha256": "abc2480d39b4371b906779a141c361b7b41f09f8495f1cfb36df1f50ecba4d0e",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/reduction.json",
+      "sha256": "3a081132eafb9f6b05570f980f9585e0cd7bf62135b4a9335ef8cda35d827144",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/reduction_square.json",
+      "sha256": "ca104d94a4f7bf469803ddf2c88bfccf80ca0e18931b6c0fd5a6d0fe7fec0011",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/refined.json",
+      "sha256": "7693df8d97a84a6f7773bd1d99b8860fea4fde43c31b97865c7d79e1d7315a76",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/sandwich.json",
+      "sha256": "c32dcd71622a43bd2705b4294bf2e996a41df42ab298e28822e81f49153f0b8a",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/sharp_cot.json",
+      "sha256": "af0c3d57ac953beeed5ecf1b001d0a275c54222f6d6b9cdb80325dbbbff5092c",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/shift.json",
+      "sha256": "81fd9faa660722e14de459dffddfa6c40ab9524d97a2e8227f8af9215d8b1d3b",
+      "from": "derived"
+    },
+    {
+      "path": "comparator/window_lemmas.json",
+      "sha256": "56d9627988f4b8583f8d79cdaf6872255b741b707063f348be0829bb712b54b3",
+      "from": "derived"
+    },
+    {
       "path": "comparator.json",
       "sha256": "47a934cde3f0e2b216e219a7d1db4269b52cb559dc07cb3975bf937954aed484",
       "from": "Conj43"
@@ -895,8 +1018,8 @@
     },
     {
       "path": "comparator_interface.json",
-      "sha256": "ef34165653cf2240c97cd84e15bec43d99e66f241dbbc0047ffac8d2191dd42c",
-      "from": "Conj43"
+      "sha256": "6b14a4c1fa8678ab778491dea6d1436b75df49550697e097e7f6c062cbd0534f",
+      "from": "derived"
     },
     {
       "path": "comparator_loops.json",

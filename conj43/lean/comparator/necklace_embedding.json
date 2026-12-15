@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge.NecklaceEmbedding",
+  "solution_module": "Conj43.NecklaceEmbedding",
+  "theorem_names": [
+    "Conj43.untwisted_recovery_ratio",
+    "Conj43.untwisted_recovery_rescale",
+    "Conj43.untwisted_measurement_homeomorphism",
+    "Conj43.necklace_conditional_embedding",
+    "Conj43.necklace_hypotheses_nonvacuous",
+    "Conj43.necklace_log_needed"
+  ],
+  "definition_names": [
+    "Conj43.posRescale",
+    "Conj43.posClass",
+    "Conj43.fixtureCycle",
+    "Conj43.PosVec",
+    "Conj43.PosProj"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

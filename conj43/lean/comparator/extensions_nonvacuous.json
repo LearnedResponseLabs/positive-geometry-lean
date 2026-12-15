@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge.ExtensionsNonvacuous",
+  "solution_module": "Conj43.ExtensionsNonvacuous",
+  "theorem_names": [
+    "Conj43.shift_hypotheses_nonvacuous",
+    "Conj43.sandwich_hypotheses_nonvacuous",
+    "Conj43.lipschitz_hypotheses_nonvacuous"
+  ],
+  "definition_names": [
+    "Conj43.crossEdges",
+    "Conj43.CrossEdge",
+    "Conj43.cycleEdges",
+    "Conj43.winding",
+    "Conj43.delta",
+    "Conj43.graphLaplacian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

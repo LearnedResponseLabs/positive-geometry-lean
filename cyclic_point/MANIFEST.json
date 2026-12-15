@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
+  "version": "0.6.1",
   "source_commit": "17796556ac86d22acc3ec42e7afd2610d0b14e8e",
   "files": [
     {
       "path": "README.md",
-      "sha256": "a0897d3e5f00a7e5393d7e44d01b488c6f633003db193314968f328a5deb4405",
-      "bytes": 10019
+      "sha256": "cd68e075c6427fe383d2c8bcd43b52e90098ef0662661b624d3cc58fd1d6f41c",
+      "bytes": 10299
     },
     {
       "path": "RIGHTS.md",
@@ -14,8 +14,8 @@
     },
     {
       "path": "checks/README.md",
-      "sha256": "e5c9222e1aaddbfa26a6dc2847e7689521e01cbf390378ba75ed7750c0620c37",
-      "bytes": 2195
+      "sha256": "c6c62edcadebaea471191bb8ded4efaa65ee2c873416ed57c27a04e31f313713",
+      "bytes": 4987
     },
     {
       "path": "checks/check.py",

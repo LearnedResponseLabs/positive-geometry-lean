@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge.ExtensionsLipschitz",
+  "solution_module": "Conj43.ExtensionsLipschitz",
+  "theorem_names": [
+    "Conj43.sharp_strong_monotone",
+    "Conj43.sharp_inverse_lipschitz"
+  ],
+  "definition_names": [
+    "Conj43.necklaceGradient",
+    "Conj43.euclidNorm",
+    "Conj43.ComponentShift",
+    "Conj43.quotNorm",
+    "Conj43.graphLaplacian",
+    "Conj43.kappaStarZ",
+    "Conj43.kappaStar"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

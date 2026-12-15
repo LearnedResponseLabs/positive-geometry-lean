@@ -1,0 +1,15 @@
+{
+  "challenge_module": "DimerRoute.Challenge.CrossingAdapter",
+  "solution_module": "DimerRoute.Proofs.Crossing",
+  "theorem_names": [
+    "TP.decCrossEdge_iff",
+    "TP.decCrossEdges_eq",
+    "TP.dec_winding_one_partition"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,6 +1,6 @@
 # Source supplement to Galashin's Conjecture 4.3 via a convex gradient
 
-Adam Guetz. Source supplement version 2026-12-12.
+Adam Guetz. Source supplement version 2026-12-14.
 
 This is the coloop-inclusive Lean source accompanying the revised proof candidate *Galashin's Conjecture 4.3 via a
 convex gradient* (the revision whose Appendix A names this supplement), together with two standalone finite checks. It
@@ -11,7 +11,10 @@ predates the two statements of the inverse-Lipschitz bound and the three of loop
 whose statement of Corollary 31 was weaker (uniqueness only among the preimages that minimize) and in no Comparator
 configuration, the 2026-10-23 snapshot, which predates the thirty-two statements of the window lemmas, the ordinary
 necklace minors and the component reduction, and the 2026-10-26 snapshot, which was written for Lean 4.33.0-rc1 and
-predates the three non-vacuity witnesses of the extensions and the ten statements of the partition-free sandwich. It differs from the fixed-point-free formalization in the earlier certificate archive
+predates the three non-vacuity witnesses of the extensions and the ten statements of the partition-free sandwich,
+and the 2026-12-12 version, whose first finite check stopped before writing its report on a fresh extraction and whose
+Comparator configurations were not all in the one-group form that Lean 4.36's `lake comparator` reads (see *Changes in
+version 2026-12-14*). It differs from the fixed-point-free formalization in the earlier certificate archive
 (10.5281/zenodo.21664478). The earlier manuscript is identified by 10.5281/zenodo.21650342. Neither earlier
 identifier locates this supplement.
 
@@ -25,9 +28,11 @@ change that status.
 |---|---|
 | `lean/` | The Lean project: modules, the frozen statement files, the Comparator configurations, build files, license; with the loop deletion and the definitions it rests on from the companion package LeanTP, and the decorated-permutation adapter from the companion package LeanDimerRoute |
 | `lean/SOURCE_MANIFEST.json` | Every Lean-tree file with its SHA-256 and origin, the pinned source revision, and the export changes |
+| `lean/comparator/` | The 21 Comparator configurations, one group per file, in the form `lake comparator` reads |
+| `lean/axioms_all.lean` | `#print axioms` for all 136 configured names |
 | `checks/scripts/check_measurement_gradient.py` | Standalone NumPy checker of the measurement-to-gradient convention |
 | `checks/scripts/validate_table_abstractions.py` | Standalone exhaustive check of the arithmetic abstractions behind the window-induction proof |
-| `checks/retained/` | The retained receipt of the first checker |
+| `checks/retained/` | The retained receipt of the first checker, and the logs of the 2026-12-14 Comparator run |
 | `MANIFEST.json`, `verify_manifest.py` | Payload digests and a read-only integrity check |
 | `RIGHTS.md` | The code and documentation license split |
 
@@ -49,6 +54,9 @@ repository is unnecessary.
   image on a gauge slice has exactly one preimage there, and that it is the unique minimizer of the linearly tilted
   potential (with $a=0$ it is the corollary). It is not imported by the root module; its statement is frozen in
   `Challenge/GradientPreimage.lean`.
+- `lean/Conj43/Interface.lean` holds the interface definitions only (through `Conj43/InterfaceDefs.lean`); the eight
+  interface proofs are in `Conj43/InterfaceProofs.lean`. The header comment of `Interface.lean` predates those proofs
+  and is historical.
 - Two more groups of `lean/Conj43/`, outside the root module's imports: `ExtensionsNonvacuous*.lean` proves the three
   non-vacuity witnesses below, and `ExtensionsUniversal*.lean`, with the definitions in `UniversalDefs.lean`, proves
   the statements for Proposition 22, Corollary 23, Proposition 24 and Remark 25 listed in item 16 below.
@@ -84,25 +92,34 @@ repository is unnecessary.
   challenge files have none. Their proof placeholders (`sorry`, one per statement) are by design; the libraries prove all 136
   statements with no `sorry` (the word occurs there only in historical comments).
 - The Comparator configurations name the statements and permit only the axioms `propext`, `Quot.sound` and
-  `Classical.choice`: `lean/comparator.json` the 43, `lean/comparator_interface.json` the interface, the cycle
-  count, the extensions and their non-vacuity witnesses, Corollary 31, the window lemmas, the ordinary necklace minors
-  and the partition-free sandwich (sixteen groups, 72 statements), `lean/comparator_reduction.json` the component reduction (two groups, 15 statements),
-  `lean/comparator_adapter.json` the adapter's 3 and `lean/comparator_loops.json` the 3 of loop deletion. They are for use with the
-  Comparator tool for Lean (installed separately; it is not part of this archive). The author's Comparator run of
-  2026-12-12 on this revision, with Lean 4.36.0, over all twenty-one groups (136 statements), passed: for every group,
-  each of the six checkers bundled with the Comparator (the Lean kernel in its paranoid and default modes, lean4lean,
-  nanoda, con-leche and con-ron) accepted the proofs. In the same run a deliberately changed statement in each of the
-  three source packages was rejected. In a separate run on Lean 4.36.0, the partition-free sandwich's challenge, submitted as its own
-  solution, was rejected for its `sorry`. Earlier runs on Lean 4.33.0-rc1 rejected the 43-statement, adapter,
-  loop-deletion, five extension, gradient-preimage, window-lemma, ordinary-minor and two component-reduction challenges
-  submitted as their own solutions, and a deliberately changed statement in several groups. The run records are not part of this archive.
+  `Classical.choice`. `lean/comparator/` holds them one group per file, the form that the Comparator for Lean reads
+  (see *Running the Comparator*): 21 groups, 136 statements. The five files directly under `lean/` hold the same groups
+  in the author's grouping: `comparator.json` the 43, `comparator_interface.json` the interface, the cycle count, the
+  extensions and their non-vacuity witnesses, Corollary 31, the window lemmas, the ordinary necklace minors and the
+  partition-free sandwich (sixteen groups, 72 statements), `comparator_reduction.json` the component reduction (two
+  groups, 15 statements), `comparator_adapter.json` the adapter's 3 and `comparator_loops.json` the 3 of loop deletion.
+  `lake comparator` rejects `comparator_reduction.json` and `comparator_loops.json` as malformed (exit code 2), since
+  they have no group at the top level, and reads only the top-level group of `comparator_interface.json`. In that
+  file the top-level group's solution is `Conj43.InterfaceProofs`; in version 2026-12-12 it was `Conj43.Interface`,
+  which holds no proofs, and the proof module was named in a second field that the Comparator does not read.
+- The author's Comparator run of 2026-12-12 on this revision, with Lean 4.36.0, over all twenty-one groups (136
+  statements), passed: for every group, each of the six checkers bundled with the Comparator (the Lean kernel in its
+  paranoid and default modes, lean4lean, nanoda, con-leche and con-ron) accepted the proofs. In the same run a
+  deliberately changed statement in each of the three source packages was rejected. In a separate run on Lean 4.36.0,
+  the partition-free sandwich's challenge, submitted as its own solution, was rejected for its `sorry`. Earlier runs
+  on Lean 4.33.0-rc1 rejected the 43-statement, adapter, loop-deletion, five extension, gradient-preimage,
+  window-lemma, ordinary-minor and two component-reduction challenges submitted as their own solutions, and a
+  deliberately changed statement in several groups. Those run records are not part of this archive. The run of
+  2026-12-14, with the files of `lean/comparator/` as they stand, is described under *Running the Comparator*, and its
+  logs are part of this archive.
 - Comments in several modules cite scripts, notes or a manuscript section file that are not included; they are
   historical. The census and cross-validation producers read an exact-rational census outside this archive and are
   omitted. The retained report `lean/out/crossval_coloop.json` is their output, not a fresh run.
 
 ### What is proved
 
-The 136 statements, in the order they were added:
+The 136 configured statements are the paper's 133 frozen statements and three non-vacuity witnesses that the paper
+does not name (item 15). In the order they were added:
 
 1. **Combinatorial spine.** The cotangent cycle inequality; the row-difference identity on crossing columns; the
    cover of the crossing edges by cycles and the winding-one partition (by a window induction, not the paper's
@@ -300,7 +317,8 @@ which the root module does not import, and the third `lake build` command builds
 `v4.36.0`). Fetching the toolchain and dependencies requires network access. Mathlib has a prebuilt cache; the PaperLib
 modules that the companion modules import are compiled from source on the first build. Do not run
 `lake update` to reproduce this snapshot. `axioms.lean` prints the axioms of the four original spine theorems and four coloop statements; the
-expected report contains only `propext`, `Classical.choice` and `Quot.sound`.
+expected report contains only `propext`, `Classical.choice` and `Quot.sound`. For all 136 configured names, run
+`lake env lean axioms_all.lean` after the three builds; every name must depend on no other axiom.
 
 A fresh extraction was tested on 2026-12-12 with Lean 4.36.0 and the pinned dependencies, before the
 documentation and comment edits for this release. The cache command exited successfully despite
@@ -309,6 +327,47 @@ respectively. In a separate check, `#print axioms` covered all 136 configured na
 outside `propext`, `Classical.choice` and `Quot.sound`. These checks are separate from the Comparator run.
 The frozen statement files are not
 part of the default build target.
+
+## Running the Comparator
+
+The Comparator for Lean ships with the Lean 4.36 toolchain as `lake comparator`. It reads one configuration per file,
+which is the form of `lean/comparator/`: 21 files, one per group, 136 statements in all (`main` 43, `interface` 8,
+`crossing` 2, `chords` 3, `refined` 7, `exponent` 3, `count` 2, `count_advance` 2, `sharp_cot` 4, `sandwich` 1, `shift`
+7, `extensions_lipschitz` 2, `gradient_preimage` 1, `window_lemmas` 11, `necklace_embedding` 6,
+`extensions_nonvacuous` 3, `extensions_universal` 10, `reduction` 14, `reduction_square` 1, `loops` 3, `adapter` 3).
+
+After the builds above, run from `lean/`:
+
+```sh
+mkdir -p .lake/comparator-logs
+for f in comparator/*.json; do
+  g=$(basename "$f" .json)
+  lake comparator --config "$f" --paranoid > ".lake/comparator-logs/$g.log" 2>&1
+  echo "$g: exit $?"
+done
+```
+
+Each configuration should print `exit 0`, and its log should end with `Your solution is okay!`. With `--paranoid`, the
+proofs must satisfy Lean's kernel and the five other checkers bundled with the toolchain (`leanchecker-paranoid`,
+`lean4lean`, `nanoda`, `con-leche` and `con-ron`), and the log has six lines ending in `kernel accepts the solution`,
+from `Lean paranoid` to `Lean default`; without `--paranoid`, only Lean's kernel runs. Exit code 1 means rejected, and
+2 that the run could not start (for example, no `bwrap`, or a configuration it cannot read). `lake comparator` builds
+and exports the two modules itself, inside a `bwrap` sandbox that hides the home directories, so the dependencies must
+lie inside the project, in `lean/.lake/packages`, where `lake exe cache get` puts them. `lake comparator --help`
+describes the sandbox and the options `--challenge-from-export` and `--solution-from-export`, which judge exports made
+beforehand with the toolchain's `leanexport`.
+
+On 2026-12-14 the 21 files of `lean/comparator/`, exactly as they stand, were judged with Lean 4.36.0's `lake
+comparator --paranoid`, on exports of the challenge and solution modules made with the toolchain's `leanexport` from a
+build of this tree: all 21 were accepted by all six checkers (136 statements), and `axioms_all.lean`, run against the
+same build, reported only the three permitted axioms for all 136 names. The checkers ran one thread each. In the same
+run a solution that stated `Conj43.cot_cycle_inequality`, the first theorem of `comparator/main.json`, as `True` was
+rejected because the statements do not match; the challenge of `comparator/main.json` (43 frozen statements, each
+proved by `sorry`), submitted as its own solution, was rejected for `sorryAx`; `lake comparator` reported
+`comparator_loops.json` and `comparator_reduction.json` as malformed (exit code 2), and the selection of version
+2026-12-12's `comparator_interface.json` (solution `Conj43.Interface`) was rejected because that module has none of
+the eight theorems. `checks/retained/comparator_2026-12-14/` holds the 21 logs and a summary. The route above, in
+which `lake comparator` builds the modules inside its own sandbox, was not part of that run.
 
 ## Finite checks
 
@@ -323,7 +382,7 @@ python3 -m pip install -r checks/requirements.txt
 OPENBLAS_NUM_THREADS=1 python3 checks/scripts/check_measurement_gradient.py
 ```
 
-This writes `checks/out/measurement_gradient.json`; the original receipt remains in
+This writes `checks/out/measurement_gradient.json` (creating `checks/out/`) and exits 1 if any point fails; the original receipt remains in
 `checks/retained/measurement_gradient.json`. The recorded run used Python 3.14.6 and NumPy 2.4.6. Its elapsed time and
 floating-point values need not reproduce byte-for-byte on another platform. It checked 11,770 points on 5,885 cells; all
 10,546 points with crossing edges rejected both convention controls. These are finite floating-point checks, not theorem
@@ -338,8 +397,8 @@ python3 checks/scripts/validate_table_abstractions.py
 It checks, over hypothesis pools rather than only real windows, the arithmetic abstractions that the omega steps of the
 window-induction proof rely on: 2,772 and 336 tuples for the two transition-table pools (`n` from 2 to 8), 274,456 for
 the move lemma (moduli 2 to 14) and 784 for the fixed-label lemmas (`n` from 1 to 7); 278,348 tuples in all. It prints
-`fails: 0` four times. It finishes in under
-a second. It is finite corroboration of what Lean proves, not an addition to it.
+`fails: 0` four times and then `ALL DONE`, and exits 0; if any pool fails it prints `FAILED` and exits 1. It finishes
+in under a second. It is finite corroboration of what Lean proves, not an addition to it.
 
 `lean/out/crossval_coloop.json` is a retained definition-check report (5,912 loopless cells with `2 <= n <= 7`, 3,737 of
 them with a coloop, all bit-identical to an exact-integer mirror), not a fresh run. Its producer is not included. It does
@@ -348,5 +407,26 @@ not establish the geometric interpretation of the formal predicates.
 ## Scope and integrity
 
 `MANIFEST.json` records the SHA-256 and size of every payload file other than the manifest itself. Verify the downloaded
-archive against the separately supplied `SHA256SUMS`, then run `python3 verify_manifest.py` in a fresh extraction. See
-`RIGHTS.md` for the code/documentation license split.
+archive against the separately supplied `SHA256SUMS`, then run `python3 verify_manifest.py` in a fresh extraction. It
+checks every listed file and reports any file that is not listed, apart from what building and checking create
+(directories named `.lake` or `__pycache__`, and `checks/out/`); it exits 1 on any difference. See `RIGHTS.md` for
+the code/documentation license split.
+
+## Changes in version 2026-12-14
+
+The Lean modules, the frozen statement files and the proofs are those of version 2026-12-12; the changes are to the
+configurations, the checks and the documentation, after an outside review.
+
+- `checks/scripts/check_measurement_gradient.py` creates `checks/out/` before writing its report. Version 2026-12-12
+  checked every point and then stopped with an error, since a fresh extraction has no `checks/out/`.
+- `checks/scripts/validate_table_abstractions.py` exits 1 if any of its four pools fails; before, it reported the
+  failures and exited 0.
+- `lean/comparator/` holds the 21 groups one per file, the form `lake comparator` reads (see *Running the Comparator*),
+  and `lean/comparator_interface.json` names `Conj43.InterfaceProofs` as the interface group's solution, in place of
+  the definitions-only `Conj43.Interface`.
+- `lean/axioms_all.lean` prints the axioms of all 136 configured names; `lean/axioms.lean` prints eight.
+- This README states the count as 136 configured statements, the paper's 133 and three non-vacuity witnesses, gives
+  the commands that run the Comparator, and records the run of 2026-12-14, whose logs are in `checks/retained/`.
+- `verify_manifest.py` reports unlisted files as well as changed or missing ones, and its checks are explicit tests
+  that also run under `python3 -O`.
+- `lean/SOURCE_MANIFEST.json` lists the new and changed Lean-tree files under its export changes.

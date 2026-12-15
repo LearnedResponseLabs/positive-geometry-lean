@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.ExtensionsCount",
+  "solution_module": "Conj43.ExtensionsCount",
+  "theorem_names": [
+    "Conj43.partition_advance",
+    "Conj43.crossEdges_advance"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

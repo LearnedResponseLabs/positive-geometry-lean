@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge.PartitionCount",
+  "solution_module": "Conj43.PartitionCountProofs",
+  "theorem_names": [
+    "Conj43.winding_eq_wrapped",
+    "Conj43.partition_card"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

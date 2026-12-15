@@ -3,6 +3,50 @@
 This repository holds the Lean 4 formalizations of Learned Response Labs, one folder per project. This file records
 each addition, newest first. The papers' results are proof candidates pending external review.
 
+## 0.6.1 (2026-12-14): corrections after an outside review
+
+No frozen statement, definition or proof changed; only the comments of two `og/` Lean files were reworded. Version
+0.6.0 was tagged but not archived; its reserved archive DOI,
+[10.5281/zenodo.25213123](https://doi.org/10.5281/zenodo.25213123), holds this version. The entries for earlier
+versions keep the paper numbers and titles of their time.
+
+- **`conj43/`**, also the paper's source supplement, version 2026-12-14:
+  - `checks/scripts/check_measurement_gradient.py` creates `checks/out/` before writing its report. On a fresh
+    extraction it used to check every point and then stop with an error. `checks/scripts/validate_table_abstractions.py`
+    now exits 1 when a pool fails; it used to print the failures and exit 0.
+  - `lean/comparator/` holds the 21 comparison groups one per file, the form that Lean 4.36's `lake comparator` reads;
+    it rejects the grouped files `comparator_loops.json` and `comparator_reduction.json` as malformed. In
+    `comparator_interface.json` the interface group's solution is now `Conj43.InterfaceProofs`, which holds its eight
+    proofs, in place of the definitions-only `Conj43.Interface`. On 2026-12-14 all 21 files were judged with
+    `lake comparator --paranoid` and accepted by all six checkers; the logs are in `checks/retained/`.
+  - The count is 136 configured statements: the paper's 133 and three non-vacuity witnesses that the paper does not
+    name. The 0.5.0 entry below and the table of the README said 133.
+  - `lean/axioms_all.lean` prints the axioms of all 136 names.
+- **`og/`**: the README separates what is proved from what is not formalized, states that the partner assignments of
+  `OG.resolution_drop` are hypotheses, and keeps the `layer_0` exception (five checkers) next to the counts. It maps
+  `OG.bc_chart_i` to the identity in the proof of Theorem 7.2 of OG I, states Lemma 4.34 of OG II for the weight
+  constant `K = C(n,2)^2 + 1` that Lean uses, and gives the combinatorial content of Lemmas 4.13 and 4.16 and
+  Proposition 4.28 of OG II that Lean states; `checks/result_mapping.json` follows. The README and the mapping now use
+  the papers' new titles, *The Positive Orthogonal Grassmannian I: Matching Strata, Frobenius Splittings and Rational
+  Singularities* and *II: Positive Geometry and Canonical Forms of Planar Ising Models*, and their numbering after the
+  restructuring of 14 December 2026. The header comments of `lean/Challenge/Layer4.lean` and `lean/OG/Layer4Defs.lean`
+  no longer use internal working terms; no Lean token outside the comments changed, and `layer_4` was judged again.
+- **`laminar/`**: the README and `checks/result_mapping.json` use the paper's new title, *Laminar Split Tilings,
+  Stacked Polytopes and Canonical Forms*, and its numbering after the restructuring of 14 December 2026.
+  `checks/certificates/` holds the classification of the paper's appendix on six points with a rank-two Gale dual (its
+  64-row table and an exact checker), which the paper's record also distributes.
+- **`conj43/`, `laminar/`, `og/`**: `verify_manifest.py` compares the complete file set of an extraction, and its
+  checks are explicit tests, which `python3 -O` does not remove. Each README gives the `lake comparator --paranoid`
+  commands.
+- **`cyclic_point/`**: `checks/README.md` pins the Comparator, lean4export and nanoda revisions, states the checker's
+  100 GB free-disk requirement, its 50 GB output stop and its other limits, and says that the checker sets
+  `NANODA_BIN` itself.
+- **`luce/`**: the README states that the total-variation note's four Lean statements are statement coverage only.
+- **This README** states, project by project, what is proved outright, what is proved from stated hypotheses, and what
+  is stated only or not formalized, and how each project's configurations become runs.
+
+The papers' results remain proof candidates pending external review.
+
 ## 0.6.0 (2026-12-14): `laminar` and `og`
 
 Two projects, both on Lean 4.36.0 with Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (tag `v4.36.0`).
@@ -34,7 +78,8 @@ The folder `conj43/` now holds exactly the files of the paper's source supplemen
 
 - **Lean 4.36.0.** The project moves from Lean 4.33.0-rc1 to Lean 4.36.0 and fetches Mathlib through the PaperLib
   library; `lean/lake-manifest.json` pins the exact revisions.
-- **133 frozen statements, all proved** (123 before). The ten new ones formalize the additions to the paper's section
+- **136 frozen statements, all proved** (123 before): the paper's 133 and three non-vacuity witnesses. (This line
+  said 133 until 0.6.1.) The ten new ones formalize the additions to the paper's section
   6: the sharp constant grows with the cycle length, so it is at least $\tan\eta/3$; a Laplacian sandwich and an
   inverse-Lipschitz bound that name no partition; and, for the directed triangle, that both constants are attained,
   that the inverse bound is exact, and that the inverse is not uniformly continuous on the gradient image of the

@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge.InterfaceRefined",
+  "solution_module": "Conj43.InterfaceRefinedProofs",
+  "theorem_names": [
+    "Conj43.encode_clockwise4",
+    "Conj43.halfopen_a",
+    "Conj43.halfopen_b",
+    "Conj43.halfopen_L1",
+    "Conj43.halfopen_L2",
+    "Conj43.halfopen_L3",
+    "Conj43.necklace_iff_refinedArc"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

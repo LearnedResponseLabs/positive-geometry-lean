@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-14",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "command": "lake comparator --config comparator.json --paranoid --challenge-from-export challenge.export --solution-from-export solution.export, in a directory holding the configuration file unchanged as comparator.json; the exports made with the toolchain's leanexport from a build of this tree, naming the configuration's theorems and axioms and the kernel's primitive constants; each checker run with one thread",
+  "groups": [
+    {
+      "configuration": "lean/comparator/adapter.json",
+      "configuration_sha256": "e5074ce1a305a4c35257eeb849b1059ab2b8449a453edc22ea50fb31a1f665e2",
+      "challenge_module": "DimerRoute.Challenge.CrossingAdapter",
+      "solution_module": "DimerRoute.Proofs.Crossing",
+      "theorems": 3,
+      "challenge_export_sha256": "56a2eda64b5c99637e9857ab697dc7eb78270a94d191309c559c92807ce03956",
+      "solution_export_sha256": "ad602767301f909eb0c02894b12014116b44aaaa0a0468af1c3393756a267765",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/chords.json",
+      "configuration_sha256": "6beab0536db845a1bc5ba12ef49bed001f6c827bea817a3755e64ebea2fb7326",
+      "challenge_module": "Challenge.InterfaceChords",
+      "solution_module": "Conj43.InterfaceChordsProofs",
+      "theorems": 3,
+      "challenge_export_sha256": "e49090423b4b92bd44ffc702ee2f441b241cbfe9808af3c008b2cc07be896b56",
+      "solution_export_sha256": "505611ea453211da1868ba1fb83403bc17969f6f63631186029988fd4b0af939",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/count.json",
+      "configuration_sha256": "e2fb77811491b02307baeddaf5a6c032bd6a01c63ea22d62942c6a44b5db9585",
+      "challenge_module": "Challenge.PartitionCount",
+      "solution_module": "Conj43.PartitionCountProofs",
+      "theorems": 2,
+      "challenge_export_sha256": "d58222fcf090857d700ce83e1200d13c817afb1e5d4429766382e2893be96d06",
+      "solution_export_sha256": "c497d080b388d7c5944f60a1844a39bba08df402c629faafb3395da8468b0fff",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/count_advance.json",
+      "configuration_sha256": "94966adf3c1b502e75aad939238567bf96f14190625738d62046afce8acc33ad",
+      "challenge_module": "Challenge.ExtensionsCount",
+      "solution_module": "Conj43.ExtensionsCount",
+      "theorems": 2,
+      "challenge_export_sha256": "b3abbb5cafeba80f1f7fd22c931c49538684c9b51d1f616ff6dcc8b08c03630e",
+      "solution_export_sha256": "5ffa1a8eb42557838ae78ae7446eb82c0c99fb9f8276118a0eb883c6a3c7b9e5",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/crossing.json",
+      "configuration_sha256": "eeeca687be713b9c18588f6251f5ec94dd2c738e88b54a5907fe32904e5ef4d6",
+      "challenge_module": "Challenge.InterfaceCrossing",
+      "solution_module": "Conj43.InterfaceCrossingProofs",
+      "theorems": 2,
+      "challenge_export_sha256": "b3fa6678165a2a1e2ae6badec53f21783135f3791b337951c78655e9c32056b5",
+      "solution_export_sha256": "edf1ef0c177ccaaa64b1d20e57f1cb64e4dc86daafac0e4e99b67fc36f7ff125",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/exponent.json",
+      "configuration_sha256": "84cb9c31eefe942e10e4a13063837b2c308f8d887fcdf134976e98988a5412f5",
+      "challenge_module": "Challenge.InterfaceExponent",
+      "solution_module": "Conj43.InterfaceExponentProofs",
+      "theorems": 3,
+      "challenge_export_sha256": "4297d7f9d4c9be4a713fe53ad877f08d1fafc569d19fdc93d20143667370d46c",
+      "solution_export_sha256": "537e5edf459ae3bb51697c60758dbcf4ee81feacd5882554f21ec89474b519e2",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/extensions_lipschitz.json",
+      "configuration_sha256": "d893e35b25b64b3015893aae7473ad164243c3a510c115541472443a11f2d829",
+      "challenge_module": "Challenge.ExtensionsLipschitz",
+      "solution_module": "Conj43.ExtensionsLipschitz",
+      "theorems": 2,
+      "challenge_export_sha256": "4415af622024f435d18dff8d1c018f8338bb6275b48be6c84cf97ca0d71c8297",
+      "solution_export_sha256": "1e648890bf5f1ae32880443a830a09ae7b569416fd2578a1775f192b48c6ed1b",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/extensions_nonvacuous.json",
+      "configuration_sha256": "58fa015ce2b0d89a3812f5d623196ab04d6ca23fad982cfc5c3546f324df4aac",
+      "challenge_module": "Challenge.ExtensionsNonvacuous",
+      "solution_module": "Conj43.ExtensionsNonvacuous",
+      "theorems": 3,
+      "challenge_export_sha256": "3a90f17384c3274cad0211a9cba6f3effe247e2bdd08cf1a0012e03b354fe6a7",
+      "solution_export_sha256": "1f8e816f4cbcf988bb20b1ac009f123ff0ada5eb28e872254bf671b0d1ab3083",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/extensions_universal.json",
+      "configuration_sha256": "aa3525bf856869ee0d64f57519a7102925422cf0f3960ad23ca5b53f8cf66d9e",
+      "challenge_module": "Challenge.ExtensionsUniversal",
+      "solution_module": "Conj43.ExtensionsUniversal",
+      "theorems": 10,
+      "challenge_export_sha256": "a0383e3ef308d105fb413bb88db9ebc1fd90dddef0fbdc8d8062ca49d310ce18",
+      "solution_export_sha256": "b986331136a69caefa4d7d6bef47a05419dc3a87ce3a6e77a0f136124aaa8f02",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/gradient_preimage.json",
+      "configuration_sha256": "788e55dd3a736e2f80cd9f0022d61bc52f30b8a3e25f34f7fc53aab962a81e96",
+      "challenge_module": "Challenge.GradientPreimage",
+      "solution_module": "Conj43.VariationalPreimage",
+      "theorems": 1,
+      "challenge_export_sha256": "754087aba9f8e954d750741151074cbf046cf55aacf20eab5ec1270537b0e499",
+      "solution_export_sha256": "eea2ed4fea3872a027b2434078bcf51ad04a220c9758d87a6240b292ec01afd9",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/interface.json",
+      "configuration_sha256": "88a9d28250a97b8f3a1c0c7dd8732e4d9d419617445f932be51b873b578a6d72",
+      "challenge_module": "Challenge.Interface",
+      "solution_module": "Conj43.InterfaceProofs",
+      "theorems": 8,
+      "challenge_export_sha256": "fda877cd05497f08e842742680a45584630dfbef57302a09f0a85332dfdcedf7",
+      "solution_export_sha256": "85d4451c64bf4943489f6f1f31c0b2125e853b979bfedcedb4108f70a7160f2e",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/loops.json",
+      "configuration_sha256": "e7db99d5bf9e4603afd906ffb6b8cfb59b3de25a892f3a442b8fbaf6d16f74da",
+      "challenge_module": "Challenge.Loops",
+      "solution_module": "TPLoops",
+      "theorems": 3,
+      "challenge_export_sha256": "9b623e254cdecd733aec55731bcfef69713ca2c3aedf23b9846e70cbe9c6822c",
+      "solution_export_sha256": "a61ed55231eb2b644c284f954f15016eb455929a0bdbf7a24ce55d80ecae0c72",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/main.json",
+      "configuration_sha256": "6855b42936856fa0bf2109da8b5172c28314b0e6658a8a18fc3c60f5b133816d",
+      "challenge_module": "Challenge",
+      "solution_module": "Conj43",
+      "theorems": 43,
+      "challenge_export_sha256": "9d2a98025993f34ae60967dd14cb0f20b28651688d6b1d9fa6b5260ccd8e7166",
+      "solution_export_sha256": "8e25066e01fa6daa08ec87590bdfbe3e109666ae630ba33041282cb0d8d0904d",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/necklace_embedding.json",
+      "configuration_sha256": "abc2480d39b4371b906779a141c361b7b41f09f8495f1cfb36df1f50ecba4d0e",
+      "challenge_module": "Challenge.NecklaceEmbedding",
+      "solution_module": "Conj43.NecklaceEmbedding",
+      "theorems": 6,
+      "challenge_export_sha256": "64072152edf08231f9541266e5f998545ab2ca3c96a0ab1edb7df4e494b5e178",
+      "solution_export_sha256": "c368c8a8b08e2eefb580c698a38614325419f6c0c774fefd3b7e2f9662484564",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/reduction.json",
+      "configuration_sha256": "3a081132eafb9f6b05570f980f9585e0cd7bf62135b4a9335ef8cda35d827144",
+      "challenge_module": "Challenge.Reduction",
+      "solution_module": "Conj43.Reduction",
+      "theorems": 14,
+      "challenge_export_sha256": "409ae9e0cdc48b79ad29c978f674c93ada403a869985aa2ade6c1794abd09df2",
+      "solution_export_sha256": "90659f416f98e92182e4fe7b8d367c6f9a921acee6e000e092f0c0115b481b06",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/reduction_square.json",
+      "configuration_sha256": "ca104d94a4f7bf469803ddf2c88bfccf80ca0e18931b6c0fd5a6d0fe7fec0011",
+      "challenge_module": "Challenge.ReductionSquare",
+      "solution_module": "Conj43.ReductionSquareProof",
+      "theorems": 1,
+      "challenge_export_sha256": "08905046566ca62ed0d6236b187304fc886c044613950f4739b1aeb6d3e24991",
+      "solution_export_sha256": "d85720ab76ab50912766190205ce64d0e06f2a072d613e8d593936fa7f593067",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/refined.json",
+      "configuration_sha256": "7693df8d97a84a6f7773bd1d99b8860fea4fde43c31b97865c7d79e1d7315a76",
+      "challenge_module": "Challenge.InterfaceRefined",
+      "solution_module": "Conj43.InterfaceRefinedProofs",
+      "theorems": 7,
+      "challenge_export_sha256": "d490e6d5401950e95cf7ec387f986d47f95d06f5a20891dfc13810b92a248e9e",
+      "solution_export_sha256": "bc4179cce8418b4760077e0ac68bca2cc6be07729688a6c3e4533ac5480dd4df",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/sandwich.json",
+      "configuration_sha256": "c32dcd71622a43bd2705b4294bf2e996a41df42ab298e28822e81f49153f0b8a",
+      "challenge_module": "Challenge.ExtensionsSandwich",
+      "solution_module": "Conj43.ExtensionsSandwich",
+      "theorems": 1,
+      "challenge_export_sha256": "3e290662627b03037fe4724807a050b86c133b69ac82e5cbd093597905faa71d",
+      "solution_export_sha256": "39809c39318b0a0f242cf03967ce54e56696d786243ee840127303532ff91138",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/sharp_cot.json",
+      "configuration_sha256": "af0c3d57ac953beeed5ecf1b001d0a275c54222f6d6b9cdb80325dbbbff5092c",
+      "challenge_module": "Challenge.ExtensionsSharp",
+      "solution_module": "Conj43.ExtensionsSharp",
+      "theorems": 4,
+      "challenge_export_sha256": "007ec2a43cb163a0ae7f23df7a42aed59b054bbabe844406bc4195310ef73122",
+      "solution_export_sha256": "7f4ea72c4aabbec23a3896f605c1d6c628064f0c68d68deda65605559b2e0a5b",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/shift.json",
+      "configuration_sha256": "81fd9faa660722e14de459dffddfa6c40ab9524d97a2e8227f8af9215d8b1d3b",
+      "challenge_module": "Challenge.ExtensionsShift",
+      "solution_module": "Conj43.ExtensionsShift",
+      "theorems": 7,
+      "challenge_export_sha256": "deb401ad51cd5ee238ab622b0f73761ec81cb628d4cdb240297d50a1ae9d48a0",
+      "solution_export_sha256": "cf4978e7d850271052d3c9f732b37e8660db11a4f33821d08c9b263bebd69931",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    },
+    {
+      "configuration": "lean/comparator/window_lemmas.json",
+      "configuration_sha256": "56d9627988f4b8583f8d79cdaf6872255b741b707063f348be0829bb712b54b3",
+      "challenge_module": "Challenge.WindowLemmas",
+      "solution_module": "Conj43.WindowLemmasProofs",
+      "theorems": 11,
+      "challenge_export_sha256": "4a7fb6cb8f062edb5eebd0549a06cad17e325c90a14452bbe1d3624093651932",
+      "solution_export_sha256": "5e359032310691184495e5b932d5a63b0895b1a7e6c942befc2c388252bdda63",
+      "exit_code": 0,
+      "checkers": {
+        "Lean paranoid": "ACCEPTED",
+        "lean4lean": "ACCEPTED",
+        "nanoda": "ACCEPTED",
+        "con-leche": "ACCEPTED",
+        "con-ron": "ACCEPTED",
+        "Lean default": "ACCEPTED"
+      },
+      "verdict": "accepted"
+    }
+  ],
+  "statements": 136,
+  "axioms_all": {
+    "names": 136,
+    "only_standard_axioms": true
+  },
+  "controls": [
+    {
+      "control": "grouped_loops",
+      "exit_code": 2,
+      "result": "as expected"
+    },
+    {
+      "control": "grouped_reduction",
+      "exit_code": 2,
+      "result": "as expected"
+    },
+    {
+      "control": "grouped_main",
+      "exit_code": 0,
+      "result": "as expected"
+    },
+    {
+      "control": "grouped_interface_fixed",
+      "exit_code": 0,
+      "result": "as expected"
+    },
+    {
+      "control": "grouped_adapter",
+      "exit_code": 0,
+      "result": "as expected"
+    },
+    {
+      "control": "interface_v060_selection",
+      "exit_code": 1,
+      "result": "as expected"
+    },
+    {
+      "control": "statement_mismatch",
+      "exit_code": 1,
+      "result": "as expected"
+    },
+    {
+      "control": "sorry_as_solution",
+      "exit_code": 1,
+      "result": "as expected"
+    }
+  ]
+}

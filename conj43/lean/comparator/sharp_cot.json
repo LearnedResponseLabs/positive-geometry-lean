@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge.ExtensionsSharp",
+  "solution_module": "Conj43.ExtensionsSharp",
+  "theorem_names": [
+    "Conj43.kappaStar_pos",
+    "Conj43.kappaStar_lt_tan",
+    "Conj43.sharp_cot_cycle",
+    "Conj43.sharp_cot_extremizer"
+  ],
+  "definition_names": [
+    "Conj43.kappaStar",
+    "Conj43.sharpAngles",
+    "Conj43.sharpVelocity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

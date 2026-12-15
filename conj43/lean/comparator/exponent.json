@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge.InterfaceExponent",
+  "solution_module": "Conj43.InterfaceExponentProofs",
+  "theorem_names": [
+    "Conj43.misUD_iff_galashin",
+    "Conj43.misDU_iff_galashin",
+    "Conj43.pairExponent_eq_galashin"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

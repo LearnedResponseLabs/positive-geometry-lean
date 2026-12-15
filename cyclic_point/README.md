@@ -1,6 +1,6 @@
 # Regular cyclic point: formal source
 
-This source accompanies the two proof candidates on Plucker participation at the regular cyclic point and on collision cells. It is the `cyclic_point/` component of `positive-geometry-lean` 0.2.0. External mathematical review remains pending.
+This source accompanies the two proof candidates on Plucker participation at the regular cyclic point and on collision cells. It is the `cyclic_point/` component of `positive-geometry-lean`, added in version 0.2.0; version 0.6.1 revised its checking instructions only. External mathematical review remains pending.
 
 **Status.** The reading edition's check of these statements against the paper is in progress (internal certification pending).
 
@@ -73,6 +73,8 @@ The source manifest pins the source revision and every source file. `TP.Defs`, `
 ## Build and check
 
 With the pinned compiler and cached dependencies, link the existing package directory to `lean/.lake/packages`. Do not update dependencies. Run the shipped `checks/check.py` command in `checks/README.md` for the full build and checks. For separate phases, run that command with `--phase build` before `--phase axioms`. The build compiles `verification.Layer7Controls` after the comparison roots and `Release`. Use that same build phase before any direct `lean axioms.lean` invocation described in `checks/README.md`, with the compiled libraries on `LEAN_PATH`.
+
+The checker needs more than 100 GB of free disk on the file system that holds the extraction, and pinned revisions of Comparator, lean4export and nanoda; `checks/README.md` lists them with its other limits.
 
 Run `python3 verify_manifest.py` before building. Generated `.lake/`, `out/` and Python cache directories are outside the source manifest.
 

@@ -1,7 +1,7 @@
 /- SPDX-License-Identifier: Apache-2.0
-   Frozen layer_4 statements (parent, 2026-11-02), each tested by the parent's exact Python mirror before this
-   freeze (parent_controls/checks_layer4.py). Only this file may contain proof placeholders. Statement names follow
-   the manuscript's labels; the controls at the end are false statements, stated as their negations. -/
+   Frozen layer 4 statements (2026-11-02), each tested against an exact Python mirror before this freeze. Only
+   this file may contain proof placeholders. Statement names follow the manuscript's labels; the controls at the end
+   are false statements, stated as their negations. -/
 import OG.Layer4Defs
 
 open BigOperators
@@ -48,7 +48,7 @@ theorem record_count {N : ℕ} (gs : List (Fin (2 * N))) (J : Finset (Fin (2 * N
   sorry
 
 /-- prop:V-staircase, as the statement about matching positroids that its proof establishes (the cyclic-rank
-    criterion of Lemma cyclic-rank is lean_og's IsBasis): along B_n, at every move at which the trajectory set of
+    criterion of Lemma cyclic-rank is this library's IsBasis): along B_n, at every move at which the trajectory set of
     a facet interval I_j, j in [2n], splits the gap, that set is not a basis of the matching before the move. -/
 theorem V_staircase (N : ℕ) (hN : 3 ≤ N) (j : Fin (2 * N)) (m : ℕ) (hm : m < (staircase N).length)
     (hsplit : Splits (trajAt (staircase N) (facetSet N j) (m + 1)) (staircase N)[m]) :

@@ -1,7 +1,7 @@
 {
  "papers": {
-  "MS": "Matching Strata and Integral Models of the Orthogonal Grassmannian",
-  "CF": "Canonical Forms and Deck Models for the Positive Orthogonal Grassmannian"
+  "MS": "The Positive Orthogonal Grassmannian I: Matching Strata, Frobenius Splittings and Rational Singularities",
+  "CF": "The Positive Orthogonal Grassmannian II: Positive Geometry and Canonical Forms of Planar Ising Models"
  },
  "note": "A paper statement is given where a compared theorem corresponds to one; the correspondence is a reading of the frozen statement against the papers, made by hand. Theorems without one are finite tables, implementation identities or controls.",
  "configurations": [
@@ -20,15 +20,15 @@
     },
     {
      "name": "OG.facets_two",
-     "paper": "MS Theorem 7.14 (the rank-two minor computation in its proof)"
+     "paper": "MS Theorem 7.16 (the rank-two minor computation in its proof)"
     },
     {
      "name": "OG.pair_count_sum",
-     "paper": "MS Lemma 3.1 (the count)"
+     "paper": "MS Lemma 6.1 (the count)"
     },
     {
      "name": "OG.top_uniform",
-     "paper": "MS Lemma 2.3 (the matroid sentence)"
+     "paper": "MS Lemma 2.5 (the matroid sentence)"
     },
     {
      "name": "OG.plucker_eq_maxMinor",
@@ -68,7 +68,7 @@
     },
     {
      "name": "OG.top_coatoms_corrected",
-     "paper": "MS Lemma 7.5 (first sentence, ranks 2 to 4)"
+     "paper": "MS Lemma 7.6 (first sentence, ranks 2 to 4)"
     },
     {
      "name": "OG.top_coatoms_one",
@@ -76,7 +76,7 @@
     },
     {
      "name": "OG.liftable_small",
-     "paper": "MS Lemma 2.4 (finite check through rank four)"
+     "paper": "MS Lemma 2.6 (finite check through rank four)"
     },
     {
      "name": "OG.shape_counts",
@@ -126,11 +126,11 @@
    "theorems": [
     {
      "name": "OG.necklace_liftable",
-     "paper": "MS Lemma 2.12"
+     "paper": "MS Lemma 2.14"
     },
     {
      "name": "OG.forced_pivot",
-     "paper": "MS Theorem 2.13 (the clauses about M_rho and M_{s_i rho})"
+     "paper": "MS Theorem 2.15 (the clauses about M_rho and M_{s_i rho})"
     },
     {
      "name": "OG.P_refutation",
@@ -162,7 +162,7 @@
     },
     {
      "name": "OG.forced_pivot_basis",
-     "paper": "MS Theorem 2.13 (the clauses about M_rho and M_{s_i rho})"
+     "paper": "MS Theorem 2.15 (the clauses about M_rho and M_{s_i rho})"
     },
     {
      "name": "OG.plucker_three_term_rows",
@@ -177,11 +177,11 @@
    "theorems": [
     {
      "name": "OG.necklace_liftable",
-     "paper": "MS Lemma 2.12"
+     "paper": "MS Lemma 2.14"
     },
     {
      "name": "OG.forced_pivot",
-     "paper": "MS Theorem 2.13 (the clauses about M_rho and M_{s_i rho})"
+     "paper": "MS Theorem 2.15 (the clauses about M_rho and M_{s_i rho})"
     },
     {
      "name": "OG.P_refutation",
@@ -213,7 +213,7 @@
     },
     {
      "name": "OG.forced_pivot_basis",
-     "paper": "MS Theorem 2.13 (the clauses about M_rho and M_{s_i rho})"
+     "paper": "MS Theorem 2.15 (the clauses about M_rho and M_{s_i rho})"
     },
     {
      "name": "OG.plucker_three_term_rows",
@@ -225,27 +225,27 @@
     },
     {
      "name": "OG.resolution_drop",
-     "paper": "MS Lemma 2.5 (the formula)"
+     "paper": "MS Lemma 2.7 (the formula; the partner assignments are hypotheses)"
     },
     {
      "name": "OG.trichotomy",
-     "paper": "MS Lemma 2.6 (without the state-C clause)"
+     "paper": "MS Lemma 2.8 (without the state-C clause)"
     },
     {
      "name": "OG.liftable_exists",
-     "paper": "MS Lemma 2.4"
+     "paper": "MS Lemma 2.6"
     },
     {
      "name": "OG.A_empty_iff_top",
-     "paper": "MS Lemma 2.4 (with its converse)"
+     "paper": "MS Lemma 2.6 (with its converse)"
     },
     {
      "name": "OG.adjacent_crossing",
-     "paper": "MS Lemma 2.19"
+     "paper": "MS Lemma 2.21"
     },
     {
      "name": "OG.lowering_components",
-     "paper": "MS Lemma 2.20 (the reverse update)"
+     "paper": "MS Lemma 2.22 (the reverse update)"
     },
     {
      "name": "OG.sorted_sign_control",
@@ -277,7 +277,7 @@
     },
     {
      "name": "OG.bc_nonbasis",
-     "paper": "MS Lemma 2.22"
+     "paper": "MS Lemma 2.24"
     },
     {
      "name": "OG.bc_upper_liftable_control",
@@ -297,11 +297,11 @@
     },
     {
      "name": "OG.bc_chart_i",
-     "paper": null
+     "paper": "MS Theorem 7.2 (the identity A1 C1 = B1 D1 in its proof)"
     },
     {
      "name": "OG.cover_lifting",
-     "paper": "MS Lemma 2.10 and Theorem 2.11"
+     "paper": "MS Lemma 2.12 and Theorem 2.13"
     },
     {
      "name": "OG.r4_stop_control",
@@ -324,55 +324,55 @@
    "theorems": [
     {
      "name": "OG.Layer3.cut_pairs_count",
-     "paper": "MS Lemma 3.3"
+     "paper": "MS Lemma 6.3"
     },
     {
      "name": "OG.Layer3.cut_pairs_location",
-     "paper": "MS Lemma 3.3"
+     "paper": "MS Lemma 6.3"
     },
     {
      "name": "OG.Layer3.cut_pairs_once",
-     "paper": "MS Lemma 3.3"
+     "paper": "MS Lemma 6.3"
     },
     {
      "name": "OG.Layer3.sum_class_partition",
-     "paper": "MS Lemma 3.9"
+     "paper": "MS Lemma 6.9"
     },
     {
      "name": "OG.Layer3.sum_class_card",
-     "paper": "MS Lemma 3.9"
+     "paper": "MS Lemma 6.9"
     },
     {
      "name": "OG.Layer3.sum_class_matching",
-     "paper": "MS Lemma 3.9"
+     "paper": "MS Lemma 6.9"
     },
     {
      "name": "OG.Layer3.minor_degrees",
-     "paper": "MS Lemma 3.5"
+     "paper": "MS Lemma 6.5"
     },
     {
      "name": "OG.Layer3.degree_profile",
-     "paper": "MS Lemma 3.6"
+     "paper": "MS Lemma 6.6"
     },
     {
      "name": "OG.Layer3.degree_dichotomy",
-     "paper": "MS Theorem 3.7"
+     "paper": "MS Theorem 6.7"
     },
     {
      "name": "OG.Layer3.trace_vacuity",
-     "paper": "MS Theorem 3.8"
+     "paper": "MS Theorem 6.8"
     },
     {
      "name": "OG.Layer3.frobTrace_add",
-     "paper": "MS Theorem 3.11 (an ingredient)"
+     "paper": "MS Theorem 6.11 (an ingredient)"
     },
     {
      "name": "OG.Layer3.frobTrace_frobenius",
-     "paper": "MS Theorem 3.11 (an ingredient)"
+     "paper": "MS Theorem 6.11 (an ingredient)"
     },
     {
      "name": "OG.Layer3.facets_compatible",
-     "paper": "MS Theorem 3.11 (compatibility with each cyclic facet F_j)"
+     "paper": "MS Theorem 6.11 (compatibility with each cyclic facet F_j)"
     }
    ]
   },
@@ -383,87 +383,87 @@
    "theorems": [
     {
      "name": "OG.Layer3.cut_pairs_count",
-     "paper": "MS Lemma 3.3"
+     "paper": "MS Lemma 6.3"
     },
     {
      "name": "OG.Layer3.cut_pairs_location",
-     "paper": "MS Lemma 3.3"
+     "paper": "MS Lemma 6.3"
     },
     {
      "name": "OG.Layer3.cut_pairs_once",
-     "paper": "MS Lemma 3.3"
+     "paper": "MS Lemma 6.3"
     },
     {
      "name": "OG.Layer3.sum_class_partition",
-     "paper": "MS Lemma 3.9"
+     "paper": "MS Lemma 6.9"
     },
     {
      "name": "OG.Layer3.sum_class_card",
-     "paper": "MS Lemma 3.9"
+     "paper": "MS Lemma 6.9"
     },
     {
      "name": "OG.Layer3.sum_class_matching",
-     "paper": "MS Lemma 3.9"
+     "paper": "MS Lemma 6.9"
     },
     {
      "name": "OG.Layer3.minor_degrees",
-     "paper": "MS Lemma 3.5"
+     "paper": "MS Lemma 6.5"
     },
     {
      "name": "OG.Layer3.minor_expansion",
-     "paper": "MS Proposition 3.4"
+     "paper": "MS Proposition 6.4"
     },
     {
      "name": "OG.Layer3.degree_profile",
-     "paper": "MS Lemma 3.6"
+     "paper": "MS Lemma 6.6"
     },
     {
      "name": "OG.Layer3.degree_dichotomy",
-     "paper": "MS Theorem 3.7"
+     "paper": "MS Theorem 6.7"
     },
     {
      "name": "OG.Layer3.trace_vacuity",
-     "paper": "MS Theorem 3.8"
+     "paper": "MS Theorem 6.8"
     },
     {
      "name": "OG.Layer3.newton_lowest",
-     "paper": "MS Theorem 3.10"
+     "paper": "MS Theorem 6.10"
     },
     {
      "name": "OG.Layer3.newton_unique_factorization",
-     "paper": "MS Theorem 3.10"
+     "paper": "MS Theorem 6.10"
     },
     {
      "name": "OG.Layer3.newton_coefficient",
-     "paper": "MS Theorem 3.10"
+     "paper": "MS Theorem 6.10"
     },
     {
      "name": "OG.Layer3.newton_vertex",
-     "paper": "MS Theorem 3.10"
+     "paper": "MS Theorem 6.10"
     },
     {
      "name": "OG.Layer3.newton_power_coefficient",
-     "paper": "MS Theorem 3.10"
+     "paper": "MS Theorem 6.10"
     },
     {
      "name": "OG.Layer3.frobTrace_add",
-     "paper": "MS Theorem 3.11 (an ingredient)"
+     "paper": "MS Theorem 6.11 (an ingredient)"
     },
     {
      "name": "OG.Layer3.frobTrace_frobenius",
-     "paper": "MS Theorem 3.11 (an ingredient)"
+     "paper": "MS Theorem 6.11 (an ingredient)"
     },
     {
      "name": "OG.Layer3.chart_splitting",
-     "paper": "MS Theorem 3.11"
+     "paper": "MS Theorem 6.11"
     },
     {
      "name": "OG.Layer3.splitting_map",
-     "paper": "MS Theorem 3.11"
+     "paper": "MS Theorem 6.11"
     },
     {
      "name": "OG.Layer3.facets_compatible",
-     "paper": "MS Theorem 3.11 (compatibility with each cyclic facet F_j)"
+     "paper": "MS Theorem 6.11 (compatibility with each cyclic facet F_j)"
     }
    ]
   },
@@ -474,55 +474,55 @@
    "theorems": [
     {
      "name": "OG.L4.exchange_xing",
-     "paper": "CF Lemma 4.12"
+     "paper": "CF Lemma 4.13 (the change of the crossing number)"
     },
     {
      "name": "OG.L4.staircase_build",
-     "paper": "CF Theorem 4.13 (the matching part)"
+     "paper": "CF Theorem 4.14 (the matching part)"
     },
     {
      "name": "OG.L4.build_consecutive",
-     "paper": "CF Lemma 4.11"
+     "paper": "CF Lemma 4.12"
     },
     {
      "name": "OG.L4.trajectory_transversal",
-     "paper": "CF Lemma 4.15"
+     "paper": "CF Lemma 4.16 (the transversal clause)"
     },
     {
      "name": "OG.L4.record_count",
-     "paper": "CF Proposition 4.27 (the incidence count)"
+     "paper": "CF Proposition 4.28 (the incidence count)"
     },
     {
      "name": "OG.L4.V_staircase",
-     "paper": "CF Proposition 4.22 (the matching nonbasis form)"
+     "paper": "CF Proposition 4.23 (the matching nonbasis form)"
     },
     {
      "name": "OG.L4.cj_staircase",
-     "paper": "CF Proposition 4.28"
+     "paper": "CF Proposition 4.29"
     },
     {
      "name": "OG.L4.record_sum",
-     "paper": "CF Proposition 4.27 (the incidence count)"
+     "paper": "CF Proposition 4.28 (the incidence count)"
     },
     {
      "name": "OG.L4.staircase_positions",
-     "paper": "CF Lemma 4.31 (the move positions in its proof)"
+     "paper": "CF Lemma 4.32 (the move positions in its proof)"
     },
     {
      "name": "OG.L4.Z_monomials",
-     "paper": "CF Lemma 4.29"
+     "paper": "CF Lemma 4.30"
     },
     {
      "name": "OG.L4.leading_monomial",
-     "paper": "CF Lemma 4.33"
+     "paper": "CF Lemma 4.34 (for K = C(n,2)^2 + 1)"
     },
     {
      "name": "OG.L4.leading_matrix_det",
-     "paper": "CF Proposition 4.34"
+     "paper": "CF Proposition 4.35"
     },
     {
      "name": "OG.L4.staircase_bridges_pendant",
-     "paper": "CF Lemma 4.10 (the staircase instance)"
+     "paper": "CF Lemma 4.11 (the staircase instance)"
     },
     {
      "name": "OG.L4.staircase_pendant_record",
